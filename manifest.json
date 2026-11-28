@@ -1,7 +1,7 @@
 {
   "server": "Dav OT",
-  "version": "15.25.261128.1332",
-  "updated_at": "2026-11-28T13:32:25",
+  "version": "15.25.261128.1638",
+  "updated_at": "2026-11-28T16:38:09",
   "changelog": "Atualizacao automatica Dav OT 15.25",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "launcher_version": "1.2.1",
@@ -20,7 +20,7 @@
       "size": 6137
     },
     "otclient.exe": {
-      "sha256": "eb7b4051b4df26a45310fb1bd26ae722d21b9c82cdd988cad9eeeef2eb4ac2e1",
+      "sha256": "755a05c2558e8d47e2713b2a4f706826ce2491f278b4521c7a78ab3209825022",
       "size": 34314752
     },
     "data/minimap_default.otmm": {
@@ -58768,8 +58768,8 @@
       "size": 1833
     },
     "modules/game_walk/walk.lua": {
-      "sha256": "f12f4b5c4b639274ca3c8e2b893e77a32b1258a5396664d0e093490bb174529c",
-      "size": 12694
+      "sha256": "4626d5e59320c2c7179c31af6890ef721cb006f24656fce1c430d8d6692286fe",
+      "size": 12822
     },
     "modules/game_walk/walk.otmod": {
       "sha256": "4d6d1a0393e6b8964e6ee68e5105243a8640f5c6b3b94e6fcace9d68132bc3df",
