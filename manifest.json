@@ -1,7 +1,7 @@
 {
   "server": "Dav OT",
-  "version": "15.25.261128.1638",
-  "updated_at": "2026-11-28T16:38:09",
+  "version": "15.25.261129.1335",
+  "updated_at": "2026-11-29T13:35:24",
   "changelog": "Atualizacao automatica Dav OT 15.25",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "launcher_version": "1.2.1",
@@ -53948,8 +53948,8 @@
       "size": 23267
     },
     "mods/game_helper/helper.lua": {
-      "sha256": "552b649b4371160f8d140524e66996aef811ba3611a5d8e04fc068db1dc8af0e",
-      "size": 23396
+      "sha256": "776e74815739358c28148700cad81ba3e0f253efba9af6d8858a1be3b97a26c0",
+      "size": 23152
     },
     "mods/game_helper/helper.otmod": {
       "sha256": "08a59a6b903c3c93db7c657be06edaafcc52af7519f6f289879b5a4371ff11a8",
@@ -54196,8 +54196,8 @@
       "size": 233
     },
     "mods/game_helper/modules/cavebot.lua": {
-      "sha256": "49a3f07617902ea7cf9e1fcbc715fdb0027696bff92c99d31fc25725cd04c44e",
-      "size": 94398
+      "sha256": "37cd8908eee4ff60cbb07b41f93bb3936de75ae45315a015a0273d4607992853",
+      "size": 100567
     },
     "mods/game_helper/modules/config.lua": {
       "sha256": "996935f0fcc2c8620568cd8269764f8e642789e23fd7fa3ba68b213ee9f9e8a4",
