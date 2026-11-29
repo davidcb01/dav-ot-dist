@@ -14,11 +14,10 @@
                 <div class="monsterListSpacer" *height="self.monsterTopSpacerPxC"></div>
                 <div *for="local m in self.visibleMonsters; trackBy: m.raceId"
                     class="monsterRow"
-                    *class-monsterRowSelected="self.selectedRaceId == m.raceId"
                     *tooltip="m.name"
                     onclick="self:selectMonster(m.raceId)">
-                    <uicreature class="monsterCreature" *outfit="m.outfit" idle-animate="false"></uicreature>
-                    <label class="monsterName">{{m.name}}</label>
+                    <uicreature class="monsterCreature" *outfit="m.outfit" idle-animate="false" phantom="true"></uicreature>
+                    <label class="monsterName" phantom="true">{{m.name}}</label>
                 </div>
                 <div class="monsterListSpacer" *height="self.monsterBottomSpacerPxA"></div>
                 <div class="monsterListSpacer" *height="self.monsterBottomSpacerPxB"></div>

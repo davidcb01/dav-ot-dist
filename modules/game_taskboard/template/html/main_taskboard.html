@@ -51,7 +51,7 @@
                         text="Preferred List"></button>
                     <div class="vSep VerticalSeparator" style="margin-left:25px;"></div>
                     <button class="setupBtn" onclick="self:rerollMonsters()" text="Reroll Tasks"
-                        style="margin-left:25px;" *disabled="self.rerollPoints == 0"></button>
+                        style="margin-left:25px;" *enabled="self.canRerollTasks"></button>
                     <div class="rerollBox" style="margin-left:12px;">
                         <img class="rerollBoxIcon" src="/game_taskboard/assets/images/icon-currency-taskreroll" />
                         <label class="rerollBoxLabel">{{self.rerollPoints}}</label>

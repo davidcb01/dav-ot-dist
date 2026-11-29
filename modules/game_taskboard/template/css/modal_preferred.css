@@ -55,19 +55,19 @@
 }
 
 .monsterRow:nth-child(odd) {
-    background-color: #141414;
+    background-color: #414141;
 }
 
 .monsterRow:nth-child(even) {
-    background-color: #0e0e0e;
+    background-color: #484848;
 }
 
 .monsterRow:hover {
-    background-color: #2a2a2a;
+    background-color: #505050;
 }
 
 .monsterRow:focus {
-    background-color: #224466;
+    background-color: #224466 !important;
 }
 .monsterRowSelected {
     background-color: #224466;
