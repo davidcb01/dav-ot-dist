@@ -1,7 +1,7 @@
 {
   "server": "Dav OT",
-  "version": "15.25.261129.1531",
-  "updated_at": "2026-11-29T15:31:15",
+  "version": "15.25.261129.1611",
+  "updated_at": "2026-11-29T16:11:07",
   "changelog": "Atualizacao automatica Dav OT 15.25",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "launcher_version": "1.2.1",
@@ -54196,8 +54196,8 @@
       "size": 233
     },
     "mods/game_helper/modules/cavebot.lua": {
-      "sha256": "058b0583361a31f4e6d7619019523aa6d0f8627185b922561d2cc3ba4a01d2d1",
-      "size": 108381
+      "sha256": "da688f368db761ca73daf8a9d25507877b54907b6a4b36794f52228a2eb5f8fc",
+      "size": 109489
     },
     "mods/game_helper/modules/config.lua": {
       "sha256": "6e11dc999f76f88a5b98aa73e568da58ec7c40414a92bb7b47c563ba920f0e88",
@@ -54892,8 +54892,8 @@
       "size": 1599
     },
     "modules/game_analyser/analyser.lua": {
-      "sha256": "40598ec1a6bfc62d7b7220486a48c865a98ddb8603cdbcbbd6f5fbcb2b4ec83e",
-      "size": 23553
+      "sha256": "b5b30d140c477d70129d81a4c983ac6fe1a20af3c7d9d9abbcdafc0f35c923fa",
+      "size": 23671
     },
     "modules/game_analyser/analyser.otmod": {
       "sha256": "a186155241af5594f4db10a61852042934538ff8e99e44baf6d2c4f58c77e56c",
@@ -54920,8 +54920,8 @@
       "size": 20196
     },
     "modules/game_analyser/classes/HuntingAnalyser.lua": {
-      "sha256": "204a074cc52deb952408466ec3c03c36d5cd128e3e5da4b8aba4fedbc4a5d1c2",
-      "size": 39669
+      "sha256": "3a19ae11bb2831a8c4bf06970543a4d4ee69911eca451061f5e55045bccf0e71",
+      "size": 39685
     },
     "modules/game_analyser/classes/ImpactAnalyser.lua": {
       "sha256": "fd741987cfc7f44f4321066b999faa7c82b4a02eec06e7219a6c0666925311ba",
@@ -54948,8 +54948,8 @@
       "size": 20309
     },
     "modules/game_analyser/classes/XPAanalyser.lua": {
-      "sha256": "9a1733c8d41247b5f8cbead1683eae0e89355bafedb04ae86ba434db2679bb0c",
-      "size": 20098
+      "sha256": "810eea4563e4027497b1b1b1aa5c6d7d57a39c81cc874389631656ef19bf7a27",
+      "size": 20114
     },
     "modules/game_analyser/styles/boss.otui": {
       "sha256": "ac2499a851cdb5a27f66e62a93685e36e871f77d570bc417c04450ee0e3dc672",
