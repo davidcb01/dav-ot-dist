@@ -1,7 +1,7 @@
 {
   "server": "Dav OT",
-  "version": "15.25.261129.1921",
-  "updated_at": "2026-11-29T19:21:15",
+  "version": "15.25.261130.1941",
+  "updated_at": "2026-11-30T19:41:04",
   "changelog": "Atualizacao automatica Dav OT 15.25",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "launcher_version": "1.2.1",
@@ -20,7 +20,7 @@
       "size": 6137
     },
     "otclient.exe": {
-      "sha256": "a210c4ee1af975424ebd675c410d8c6283c310dd68c6128e818eeba795eecd5c",
+      "sha256": "df7a9ebf7d33f10e41004960af292dce583ad4c078106b6e5752e95b252ca60b",
       "size": 34317824
     },
     "data/minimap_default.otmm": {
@@ -53948,8 +53948,8 @@
       "size": 23267
     },
     "mods/game_helper/helper.lua": {
-      "sha256": "2fcd48bc2749e554108df954fe29db92b4af30d16442e37d30dbe3cc731b5e81",
-      "size": 23158
+      "sha256": "2e3aac2cf3826502642ed7961d80b5182cb362c822710f31e29b4de0250b46b5",
+      "size": 23340
     },
     "mods/game_helper/helper.otmod": {
       "sha256": "08a59a6b903c3c93db7c657be06edaafcc52af7519f6f289879b5a4371ff11a8",
@@ -54196,8 +54196,8 @@
       "size": 233
     },
     "mods/game_helper/modules/cavebot.lua": {
-      "sha256": "537f8ba1204cbcdebe8814a960043b884b4daf72b4a70ccede0a9b63b2835d78",
-      "size": 110828
+      "sha256": "aa0b8823dbd6ef2962fce22a73d2425a3e7a238e75a764c72c1127ae3a192c3b",
+      "size": 116389
     },
     "mods/game_helper/modules/config.lua": {
       "sha256": "6e11dc999f76f88a5b98aa73e568da58ec7c40414a92bb7b47c563ba920f0e88",
@@ -54920,8 +54920,8 @@
       "size": 20196
     },
     "modules/game_analyser/classes/HuntingAnalyser.lua": {
-      "sha256": "35bfec756d06c221b50a1b9126ad752e069e434f182fee010c0435ad74ea05bf",
-      "size": 39685
+      "sha256": "3fe21bd703e0384f2965e1fac0478d088877053c4a83c33815cb159c6adb27f3",
+      "size": 39930
     },
     "modules/game_analyser/classes/ImpactAnalyser.lua": {
       "sha256": "fd741987cfc7f44f4321066b999faa7c82b4a02eec06e7219a6c0666925311ba",
@@ -54936,8 +54936,8 @@
       "size": 17916
     },
     "modules/game_analyser/classes/MiscAnalyser.lua": {
-      "sha256": "5aa374559413c081938263e935abcb21e2dc7ff5f6bd8359e8d19c9a7fc41a43",
-      "size": 10683
+      "sha256": "24f7790322c80158a1deb510e7aef08e837bae17cfd64f72d8d50ba1bd49021d",
+      "size": 11023
     },
     "modules/game_analyser/classes/PartyHuntAnalyser.lua": {
       "sha256": "1fa9933fb705b375f09a170e64a2c9692ea29b86209d2b63988ea95a473d2af5",
@@ -54948,8 +54948,8 @@
       "size": 20309
     },
     "modules/game_analyser/classes/XPAanalyser.lua": {
-      "sha256": "48a5f60159d8ce3920ec6ff5094123a3412864c293628260fd354f8f74c61ea0",
-      "size": 19730
+      "sha256": "6a955fd26042e4e4b7d56a05b46a9d8ae0218a8efee0e7795e9ef34517861ff7",
+      "size": 19965
     },
     "modules/game_analyser/styles/boss.otui": {
       "sha256": "ac2499a851cdb5a27f66e62a93685e36e871f77d570bc417c04450ee0e3dc672",
@@ -55240,8 +55240,8 @@
       "size": 4842
     },
     "modules/game_containers/containers.lua": {
-      "sha256": "a8a910cedd571761304273767da170bcd8ebafaf6dcfdad428075e8c0222a535",
-      "size": 65826
+      "sha256": "57a487e3e50d2b1970a619e165537956e2eeb632aa05c5ffd979cc46180d6e75",
+      "size": 65830
     },
     "modules/game_containers/containers.otmod": {
       "sha256": "24f4e0df67e2e4d1f468355256ac6bab7ba6da35df45c93f8376e7d7f7b93e9a",
@@ -56056,8 +56056,8 @@
       "size": 2796
     },
     "modules/game_cyclopedia/tab/bestiary/bestiary.lua": {
-      "sha256": "549533aca7e80c48acda80e9cc77e85ae8c1ebc9cca94cfa1133b8a463224a83",
-      "size": 46228
+      "sha256": "1a52676cfd7943da80b0b50fef5970f1d82e77d0fdc91944e271e13153ad9c1f",
+      "size": 46368
     },
     "modules/game_cyclopedia/tab/bestiary/bestiary.otui": {
       "sha256": "cea37e9efa345dbfdcdcbc3eb9dd943b4afd60faf1f77cc234950a06d9df1b93",
@@ -56088,8 +56088,8 @@
       "size": 55629
     },
     "modules/game_cyclopedia/tab/charms/charms.lua": {
-      "sha256": "07b93ca0fe6716c228e819edcd881d7e260d383a3d795143c2d7dda88cf1544b",
-      "size": 39557
+      "sha256": "0f6e96113a253889ef6df15d896c4f15434d05b93c74a14de447c96444573486",
+      "size": 43826
     },
     "modules/game_cyclopedia/tab/charms/charms.otui": {
       "sha256": "34e42d9463b72477541b0fa0860010de0754fcfe3672037be9a8f6f193095966",
@@ -56956,8 +56956,8 @@
       "size": 4950
     },
     "modules/game_npctrade/game_npctrader.lua": {
-      "sha256": "53a492c266274f909e5e6e5fe07e5d802243fa6ed6a14be0dc915efde3818d27",
-      "size": 10509
+      "sha256": "213511cfcf073d31bd10ce98a240a83d031c275064dad4a71ae0c7f33f382448",
+      "size": 10860
     },
     "modules/game_npctrade/game_npctrader.otmod": {
       "sha256": "f04cca9a61ea73d5766341a56f4e18bc3e6be5f230d44993b4669d939e1aa5cd",
@@ -56992,20 +56992,20 @@
       "size": 8549
     },
     "modules/game_npctrade/controllers/npc_legacy_ui.lua": {
-      "sha256": "5d0f61d4125506ce88b01ce1c079c622ad1bd72995594f0783903376bb0d3e15",
-      "size": 15984
+      "sha256": "565e42e9c4f2b0e48f04f3e55a4b5f99c77c073974d5faefe6bcdd06bdad1327",
+      "size": 16182
     },
     "modules/game_npctrade/controllers/npc_options.lua": {
       "sha256": "cf370a5a82afe4d49f17bc77839ed4e1342e38e6e5a012dfa3dbfc6cae567714",
       "size": 2589
     },
     "modules/game_npctrade/controllers/npc_quicksell.lua": {
-      "sha256": "c651808412ac8866e3ba3f0df95277181c76c45d91b225afcfb3f742f1b5d6df",
-      "size": 9491
+      "sha256": "9627f7d91afdea2d7ec0a63dde1e568ebd9be4163b93fac3709f5c03f8e4bdd0",
+      "size": 9463
     },
     "modules/game_npctrade/controllers/npc_trader.lua": {
-      "sha256": "c84d0df5dc24ff19d6afa14eecd7719ae2755db794f4ce2f8e6aecef36efcb06",
-      "size": 27456
+      "sha256": "5683e47c4a4d3964c157dd89f10d202c2a5609f0914f9683708fb0f20ff4672d",
+      "size": 27765
     },
     "modules/game_npctrade/templates/game_npctrader.html": {
       "sha256": "d0e2e77fe38a28da5cd6a6cf17fdd3e4f4a74d2da0d075df4dc8bc97605fa012",
@@ -58552,8 +58552,8 @@
       "size": 9014
     },
     "modules/game_taskboard/controller/tab_shop.lua": {
-      "sha256": "f154a63fe973d15e56b657ecc68cd5d97ff2ca6d5b0c573b4f6ce5a4e19458ba",
-      "size": 5947
+      "sha256": "fdbdbb14918a6a6a1800e1f789ca13424ac254aff16daa095c1f490374826af6",
+      "size": 6598
     },
     "modules/game_taskboard/controller/tab_weekly.lua": {
       "sha256": "a9baf31cd91df63c39029de37cd80abe0cd12c6c05978f1bd9d2b6da2bc8db1a",
