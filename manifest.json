@@ -1,7 +1,7 @@
 {
   "server": "Dav OT",
-  "version": "15.25.261201.1518",
-  "updated_at": "2026-12-01T15:18:21",
+  "version": "15.25.261201.1530",
+  "updated_at": "2026-12-01T15:30:57",
   "changelog": "Atualizacao automatica Dav OT 15.25",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
@@ -59002,7 +59002,7 @@
       "size": 964
     }
   },
-  "launcher_version": "1.2.4",
-  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.2.4/DavOTLauncher.exe",
-  "launcher_sha256": "711112415dfd4914b69ca666fd8cbb18498fdb885a2655e083197c8b71f75c50"
+  "launcher_version": "1.2.5",
+  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.2.5/DavOTLauncher.exe",
+  "launcher_sha256": "5ab211064add1bf80e366b605c504d6449ed0e0fcb69ba22c5171c37267432bf"
 }
