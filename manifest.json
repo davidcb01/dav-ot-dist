@@ -1,7 +1,7 @@
 {
   "server": "Dav OT",
-  "version": "15.25.261201.1339",
-  "updated_at": "2026-12-01T13:39:37",
+  "version": "15.25.261201.1442",
+  "updated_at": "2026-12-01T14:42:23",
   "changelog": "Atualizacao automatica Dav OT 15.25",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "launcher_version": "1.2.2",
@@ -55148,8 +55148,8 @@
       "size": 250
     },
     "modules/game_bugreport/bugreport.otui": {
-      "sha256": "7185a80b8d5cecaf74946104f10be4f3c68591a0a0ef7623f063e0f5abbec8ed",
-      "size": 1618
+      "sha256": "20ce7073bfa3005a4c88611b2c74e91c01cbb643c0ec61414b9e7657ca7d906b",
+      "size": 1705
     },
     "modules/game_compendium/compendium.json": {
       "sha256": "7aba9d72cbd2844e6330abf55c538f7d7ac72a54ca2a693e946e427a8c0ab66a",
