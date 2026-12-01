@@ -1,3 +1,4 @@
+#DAVBOT_META:{"ignoreUnreachable":true,"antiTrap":true,"antiTrapSettings":{"blockedSides":6,"onlyWhenCavebotOn":true,"smartEscape":true},"settings":{"stopMonsters":2,"walkMonsters":1,"minMobsToRun":0,"finishLowHp":true,"finishLowHpPct":25,"finishLowHpCount":2,"centerOnBox":true,"lureIgnoreList":"","lureMode":"box","dynamicLure":true,"walkDelayMs":0,"lureDelays":{"5":80,"2":0,"0":0,"1":0,"3":0,"4":60}},"startNearest":true}
 End Lure: 33393, 32684, 7
 Stand: 33393, 32684, 7
 Start Lure: 33393, 32684, 7
