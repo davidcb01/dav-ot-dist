@@ -1,7 +1,7 @@
 {
   "server": "Dav OT",
-  "version": "15.25.261201.0022",
-  "updated_at": "2026-12-01T00:22:05",
+  "version": "15.25.261201.1339",
+  "updated_at": "2026-12-01T13:39:37",
   "changelog": "Atualizacao automatica Dav OT 15.25",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "launcher_version": "1.2.2",
@@ -20,8 +20,8 @@
       "size": 6137
     },
     "otclient.exe": {
-      "sha256": "f62902f738da7855e6593309625c36a3926ba3d84237219a17d64e5122dfa8e4",
-      "size": 23269888
+      "sha256": "e030e5df91d6c42409b490c5188a6aaa8317486ad036572b9279e740b1f597d7",
+      "size": 23270912
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -10028,8 +10028,8 @@
       "size": 68
     },
     "data/styles/40-outfitwindow.otui": {
-      "sha256": "7a5efcd72b980f8f11626f280f0c7ff3831bea76b09d9380955f5b85c6d9db64",
-      "size": 21541
+      "sha256": "b3673a2dde46f450933a67c9d37861dd7d1ef6c820a55cac24bbaeec0b650fd8",
+      "size": 22648
     },
     "data/styles/41-treeview.otui": {
       "sha256": "27dba8a21acb28393f4a8d1831af4565711daece8a30eecdc65f94a1c699ad8f",
@@ -53936,8 +53936,8 @@
       "size": 2674
     },
     "mods/game_helper/cavebot.otui": {
-      "sha256": "70a91ca8f6a62d206e18efee7e5b73223d5ed9d9b93a362fe5022352bd09f35d",
-      "size": 20611
+      "sha256": "af57f838be9920944376f03609fbedb41d2e176856bd11b9c54cd62e80f22dd6",
+      "size": 20688
     },
     "mods/game_helper/equipment.otui": {
       "sha256": "cbdbfe6f1feec1a6035bc1018bcd521c83c28a8bc30458388c0740f6775810fc",
@@ -53948,32 +53948,32 @@
       "size": 23267
     },
     "mods/game_helper/helper.lua": {
-      "sha256": "d7283abed0f1491f67a562c9c8d54e3b61c55ba1c585972e42799396d0ac331a",
-      "size": 23631
+      "sha256": "fa0491ba86d68130ccdde606c10dd8c5d7b195b27882f469b3f5ceb997d1e153",
+      "size": 28725
     },
     "mods/game_helper/helper.otmod": {
       "sha256": "08a59a6b903c3c93db7c657be06edaafcc52af7519f6f289879b5a4371ff11a8",
       "size": 390
     },
     "mods/game_helper/helper.otui": {
-      "sha256": "b4238fa17f495a08a1e28d5b3c141234a12abd3d01211dff29a056a8d1f38eef",
-      "size": 4995
+      "sha256": "e8dfbc1ced80dd3e9710ce7cbfff48c8d8e08774c4127c46845c889be096026d",
+      "size": 5665
     },
     "mods/game_helper/i18n.lua": {
       "sha256": "1c580f0e07f2b12a6c6f6f354cf86c00916956ad2e561edf8a19c22eaab105aa",
       "size": 29381
     },
     "mods/game_helper/modals.otui": {
-      "sha256": "6d516e5e050022cfba173ab68b846e2cfc8db91b71a3140486300fd531ca2107",
-      "size": 50652
+      "sha256": "8e40a139955c7cad275bd9185d886f0cb5e921739fea103d751ad83418247812",
+      "size": 52919
     },
     "mods/game_helper/settings.otui": {
-      "sha256": "25c87d980cc14ff248c6bee72fafe166feff2a082434faf826ab8401abe9a8b1",
-      "size": 8988
+      "sha256": "7694206159ab112152b4762e8a3f9d4c2ab95f9c0d3a8e8fa88348241dd9cce0",
+      "size": 8970
     },
     "mods/game_helper/shooter.otui": {
-      "sha256": "a4c5d096ee118121674f72cb27032a181bc61c1d231b52f8d6e117585c51553d",
-      "size": 11150
+      "sha256": "3aaa9b4e186294445c64d4868812f1cee301b70f864ed3827b929a040cbd69d1",
+      "size": 11580
     },
     "mods/game_helper/stats.otui": {
       "sha256": "eb662ca2fe596e1c8dba2d7bce717e7cd8432f36608813d9e18b5ffdd06f33a9",
@@ -53984,8 +53984,8 @@
       "size": 9308
     },
     "mods/game_helper/tools.otui": {
-      "sha256": "c47ff2ee0816ec5586b76423868ff2b4399662c8349ff85c5e0e90ef88d17e75",
-      "size": 13439
+      "sha256": "15a8902ed03850aa8557782bec6e5436a09547674715a054852be042876c2482",
+      "size": 14601
     },
     "mods/game_helper/x": {
       "sha256": "0e62b2cf769e4412763ff0254dcaf7be3fa7fb158e506ad65ac99023ceb963c1",
@@ -54010,6 +54010,10 @@
     "mods/game_helper/images/custom/Logo-cavebot.png": {
       "sha256": "339d9331c9045ebaa1cd678a2c612ddfe56119c53ae048e2cb85b64534caedcd",
       "size": 229
+    },
+    "mods/game_helper/images/custom/helper_button.png": {
+      "sha256": "e0cbcdb0968ee301c9e1b20efb7097813fdcb6c654bc621a755971ed3841b70b",
+      "size": 2228
     },
     "mods/game_helper/images/custom/helper_closed.png": {
       "sha256": "66f791c9d0ed95ecfbd28afc469ffa83f90167386ca458efde2369f1306471f7",
@@ -54196,44 +54200,44 @@
       "size": 233
     },
     "mods/game_helper/modules/cavebot.lua": {
-      "sha256": "e502d8ce49774e656ae02acae2c107c3e5446ccc3bd208d962048a942939b60f",
-      "size": 121280
+      "sha256": "6aba1925804545d177def2a616e2ab4264d6382d1b05d6aebb96a781ef19facd",
+      "size": 129349
     },
     "mods/game_helper/modules/config.lua": {
-      "sha256": "5d8d59ba84c255ac76b28b82c68c311a27e9292e9c6a199fd698bd9726d3102f",
-      "size": 43071
+      "sha256": "8f5857ce5d7fe382a154e991fca451bc6d2a63b5b78adb403fb29bcd5517b539",
+      "size": 44930
     },
     "mods/game_helper/modules/follow.lua": {
-      "sha256": "a691fe0d2cf5d11641f29f103777ffeafa3b3413cc53a47ebbcc06862ec3c11f",
-      "size": 32965
+      "sha256": "0017acd37b73c8f59e44a7c7a5abf592fdfcf1b795f97d0ecadd571cd88042bc",
+      "size": 32962
     },
     "mods/game_helper/modules/healing.lua": {
-      "sha256": "5c12ab58800dbadfcf9027f7d992beed713b2dbea7123645b05f6d55134317c5",
-      "size": 44441
+      "sha256": "a2c690fa7cf6ad602f71504b24b266f492ebc212ee63959cafb55ad2d3f86958",
+      "size": 44431
     },
     "mods/game_helper/modules/settings.lua": {
-      "sha256": "41d2dd0775965d60ddfa3706f7dab7267d181cdb91a9316f97bea8f9f6f348a3",
-      "size": 18288
+      "sha256": "90ee461039f32855b520bece080e3b31fca2fc9c21eb97b08247fa4083a690d4",
+      "size": 19786
     },
     "mods/game_helper/modules/shooter.lua": {
-      "sha256": "d0b63cde8a59dc6cc398ff2da467ce7a62e048dffe71abe5012134a75a5bbfb5",
-      "size": 45571
+      "sha256": "43fb3529e89233827ac6b2438abf75251cc692c92786e2d7c31d107e9875a634",
+      "size": 47663
     },
     "mods/game_helper/modules/state.lua": {
-      "sha256": "a80137aa5bede5959374714156b6aa16506953c31cd0119915185ccb09580965",
-      "size": 39939
+      "sha256": "270199e3b9f2e9ac2b87665e32dfbab743504ebda23f8a5c23f49cffc2b478ad",
+      "size": 43242
     },
     "mods/game_helper/modules/target.lua": {
       "sha256": "6a30b3dd08a5aeb0a1246953390d380b0f1a68b437333f2f22bd8fbc8f78f5a9",
       "size": 24563
     },
     "mods/game_helper/modules/tools.lua": {
-      "sha256": "32292f5a7319eebcb40244e6aee3033ae66e62dce9cb970e4e0f428f33b4a15d",
-      "size": 34436
+      "sha256": "96ede62909fbc04738c6a9c94e80ecc9abc1615cad8d17bc0844c1d27e71335c",
+      "size": 38444
     },
     "mods/game_helper/modules/ui_common.lua": {
-      "sha256": "e199662b9b21657624ab33d6649db023b08c6724bc36c2fa7ec4271cd3e50110",
-      "size": 57842
+      "sha256": "47e52ed4daed482daa372f768dff88ef4897b2e5c5398cb0ad34cbee00097e7c",
+      "size": 60221
     },
     "mods/game_itemselector/itemselector.lua": {
       "sha256": "efba1b78ea028d9a6afb39d5c4fd7db27414f1068d0c92e364916a9e9c3772a8",
@@ -54408,16 +54412,16 @@
       "size": 12797
     },
     "modules/client_options/data_options.lua": {
-      "sha256": "7c485d7ab80655ffdfc61f0901c051730fafb625013ab20e7f44e5d9d4799f50",
-      "size": 54414
+      "sha256": "e53b4bd093ba2036aa873bd4c55061865be61ae0e3b68d1a3698fc4de777c2fe",
+      "size": 57583
     },
     "modules/client_options/keybins.lua": {
       "sha256": "c06044a627942c04d543ddcc8bec71091de6f17749bd4616fa72921a1a051c25",
       "size": 25217
     },
     "modules/client_options/options.lua": {
-      "sha256": "429035846d436b44accb27df59e36db2edbe0f9968d79f9c1cebfa871e74ea3c",
-      "size": 40142
+      "sha256": "b71affdf6662aa51e98ea8b8aac07f1fd8c0e1f912fd9e5c0fe969d6ab305a02",
+      "size": 41757
     },
     "modules/client_options/options.otmod": {
       "sha256": "68f1d4172249b63ce57412878e1fb2b63fa519bc2ae93dc8611f7980deba6832",
@@ -54432,8 +54436,8 @@
       "size": 36461
     },
     "modules/client_options/styles/controls/general.otui": {
-      "sha256": "298a06b9717c4f70d5b943601907cf5ece57327b59100ed73d533f52e32fb14e",
-      "size": 8110
+      "sha256": "c901acf53d67a00494771230808d485552ce49f3c7ef45996e6b121b111e6fb9",
+      "size": 8496
     },
     "modules/client_options/styles/controls/key_edit.otui": {
       "sha256": "65eecb619626aa1ca0c99a893805f4ed36da0805f6451dae71172c417932e3c0",
@@ -54452,8 +54456,8 @@
       "size": 5455
     },
     "modules/client_options/styles/graphics/graphics.otui": {
-      "sha256": "79adecf5c998711e8a72cc5d0eb42ec97d4424347cdbae14440cc03b16372945",
-      "size": 2815
+      "sha256": "92aefad31905f257d2f2bfea461be7e3957dc06bd868dcb4f2be7e41a529694d",
+      "size": 3746
     },
     "modules/client_options/styles/interface/HUD.otui": {
       "sha256": "5f45c771dbbe8f39a10f0904e966fb4cd17629cdf986f8583e8a729468c40dd3",
@@ -54696,8 +54700,8 @@
       "size": 7437
     },
     "modules/corelib/ui/uiminiwindow.lua": {
-      "sha256": "466fddf774798b15981cd19d5d19c9943e48e9adca58a05f67eb1f995eee255f",
-      "size": 30033
+      "sha256": "0762b16e1c1a27c19c0b9b6a6d2ea7c6239f0e5462d33800069de58af2b6b380",
+      "size": 31425
     },
     "modules/corelib/ui/uiminiwindowcontainer.lua": {
       "sha256": "f29456c31d4227fd1681172973c149ec1b9aefbc399538e2bb2b68f28e8a73ed",
@@ -54892,8 +54896,8 @@
       "size": 1599
     },
     "modules/game_analyser/analyser.lua": {
-      "sha256": "cf0b125dba8ea94736895aa2b5a4f0819b73f6302ef2044da6ab97b741b5f8de",
-      "size": 24860
+      "sha256": "f071097e5cd2f5434b291ac79658093319ebd7658c929b5fd7f7b7ddf00f9b45",
+      "size": 27953
     },
     "modules/game_analyser/analyser.otmod": {
       "sha256": "a186155241af5594f4db10a61852042934538ff8e99e44baf6d2c4f58c77e56c",
@@ -54936,8 +54940,8 @@
       "size": 18048
     },
     "modules/game_analyser/classes/MiscAnalyser.lua": {
-      "sha256": "269c4145079e83b787b015847edd9b8ad6093379637bbf0552b1daa5b716b510",
-      "size": 11399
+      "sha256": "14c73f04e45983e0dfbb26c5d77679ed68fcd567d8e939fd4ede6f3f3d520995",
+      "size": 11579
     },
     "modules/game_analyser/classes/PartyHuntAnalyser.lua": {
       "sha256": "1fa9933fb705b375f09a170e64a2c9692ea29b86209d2b63988ea95a473d2af5",
@@ -55032,8 +55036,8 @@
       "size": 850
     },
     "modules/game_battle/battle.lua": {
-      "sha256": "37c40f0b391a4285851bde8f2359f40367cf05ab341cf7a020cff15fc4a8bcef",
-      "size": 89356
+      "sha256": "0e19173fc1b22da6b6c59842cb6a7ec298c576d547416e1e3c71ec91dda01dea",
+      "size": 90720
     },
     "modules/game_battle/battle.otmod": {
       "sha256": "6e093b601563a1fb8a2b3e141f7aebffc0d0736ef7cde580b7baa40498194bf8",
@@ -55136,16 +55140,16 @@
       "size": 1404
     },
     "modules/game_bugreport/bugreport.lua": {
-      "sha256": "1ab9e8ea90030519172f0c3add266f4849690d8125c62ec2b7f2e4ca8214bd44",
-      "size": 1061
+      "sha256": "c7e7a132c7e84eb774a6692171721b31a21064429bdf73bb2a1afa4851eed74c",
+      "size": 2525
     },
     "modules/game_bugreport/bugreport.otmod": {
       "sha256": "7d413c2f15721cdb05a8df6a8d7213d3411b5b27c878b6a406f3393a448ec9f8",
       "size": 250
     },
     "modules/game_bugreport/bugreport.otui": {
-      "sha256": "533230c4bd507c06d04f06d88e9bd8454ab7c7ffb514bc0af47f22c2d8dc4d8c",
-      "size": 949
+      "sha256": "7185a80b8d5cecaf74946104f10be4f3c68591a0a0ef7623f063e0f5abbec8ed",
+      "size": 1618
     },
     "modules/game_compendium/compendium.json": {
       "sha256": "7aba9d72cbd2844e6330abf55c538f7d7ac72a54ca2a693e946e427a8c0ab66a",
@@ -55212,8 +55216,8 @@
       "size": 4179
     },
     "modules/game_console/console.lua": {
-      "sha256": "7c379aaff39dbd7799fc90ddb67b2ac21d35eae642a00ed4863dae87e8b8f1ee",
-      "size": 93617
+      "sha256": "01210610b1fc85682c0d771bd6ffec063eba325c7dd722fd7fcd49015d154cc4",
+      "size": 94344
     },
     "modules/game_console/console.otmod": {
       "sha256": "52bddf1c3e093d8b4a6c64e1fc1a48f798f30531262df77ec2fd1ae50af55a09",
@@ -55280,8 +55284,8 @@
       "size": 34249
     },
     "modules/game_cyclopedia/game_cyclopedia.lua": {
-      "sha256": "2529bcb36e8fd526a9c2686db41e9e28cc600b12fffce6bf8515010ab305ca14",
-      "size": 18997
+      "sha256": "c0f76488d66dddbeaed9ae19bed929b574eb99c7ff3155af263797e3e048d0ba",
+      "size": 19627
     },
     "modules/game_cyclopedia/game_cyclopedia.otmod": {
       "sha256": "0c4fdfc9f69220eda71aec40a904fda673d870d8a255f43b459a656227cf888d",
@@ -56080,7 +56084,7 @@
       "size": 8268
     },
     "modules/game_cyclopedia/tab/character/character.lua": {
-      "sha256": "48e91c3de68d7f79d5de9774a930096dfa3f39b0914ed2fdcf00701171228ed3",
+      "sha256": "b9e00675f425eec1d7661668d5ab6d0abbab14ac31e0f327262f40ff9b33ea09",
       "size": 76328
     },
     "modules/game_cyclopedia/tab/character/character.otui": {
@@ -56148,8 +56152,8 @@
       "size": 44366
     },
     "modules/game_forge/game_forge.lua": {
-      "sha256": "c450bbe8ab73d58d53467b48975735887a52fd0c107aebba2c68edd8a0a98f04",
-      "size": 45410
+      "sha256": "15ecbb701ef76bf77a38867cc0630f03c3a0769af0a8fe9eabba36ba903c32c7",
+      "size": 46840
     },
     "modules/game_forge/game_forge.otmod": {
       "sha256": "8759d68dd72c18fc8aef325a2e7d281d31ead629202559d190abf5e0c0face5d",
@@ -56242,6 +56246,14 @@
     "modules/game_forge/images/arrows/icon-arrows.png": {
       "sha256": "725ef4c5e257a3a012b66abc8f9bdfe0937670510b2512989c926770ca2264eb",
       "size": 205
+    },
+    "modules/game_globalhotkeys/globalhotkeys.lua": {
+      "sha256": "d513e222aa743c599e90c523fb8b8d0871ea7839dc3b7f8c1d47a58dacf0afd8",
+      "size": 13951
+    },
+    "modules/game_globalhotkeys/globalhotkeys.otmod": {
+      "sha256": "9c46231fc0bd35542c51a63f05b1acb3f040220163f42b7b71cf9f97f79b8267",
+      "size": 278
     },
     "modules/game_healthcircle/game_healthcircle.lua": {
       "sha256": "2165f2924e47479641767013a37bc9b8d1fccdce31701cd7b793443f09060ad3",
@@ -56668,16 +56680,16 @@
       "size": 10415
     },
     "modules/game_interface/gameinterface.lua": {
-      "sha256": "d17d398f23a20de470fc55424341818f51104e300e67e559523579c1584f2dd3",
-      "size": 92105
+      "sha256": "39eda6c0debb6d2a3508c1627b52d0ce44503d4f0bf4dbbd008c4efa394a9449",
+      "size": 96642
     },
     "modules/game_interface/gameinterface.otui": {
       "sha256": "a8ecc18b1ddd7db5993ccc517cbbf617e0399c760a8e51eb0f43961dc000c6e4",
       "size": 12341
     },
     "modules/game_interface/interface.otmod": {
-      "sha256": "a3440f7ac2eccd9f3ef16d64d5de00bd1d57bc1e076471ea6c60553defeed77b",
-      "size": 1487
+      "sha256": "1cb4f33a4fc9801316bdfcc5d12f4f93afe76350718905142dcb48ab63d3ae10",
+      "size": 1512
     },
     "modules/game_interface/styles/countStashWindow.otui": {
       "sha256": "d5f86a2d651515f94c4e94ca31d9d8bc4b11815b143211872d9d86de99fe1fb7",
@@ -57016,8 +57028,8 @@
       "size": 6103
     },
     "modules/game_outfit/outfit.lua": {
-      "sha256": "17d06be759409621c4eba91255aa18f6e19dc3d1cfb9191208cd3a13b486881f",
-      "size": 61718
+      "sha256": "3391b3142726f94d5cbc46e29e00dde0937998cbdacb12abaeb7224655cdb2d5",
+      "size": 63615
     },
     "modules/game_outfit/outfit.otmod": {
       "sha256": "2c20b1c7879ae3d5022ebd1ad85574867b329373f52af3e403980759c9a7bed5",
@@ -57112,16 +57124,16 @@
       "size": 2620
     },
     "modules/game_prey/prey.lua": {
-      "sha256": "8ace587072d63914861531fdbd279ca1ba647046e46e9b7ade6280f465a85645",
-      "size": 64347
+      "sha256": "ec73acf14f78ce0caa60895cf888542f4fb8d2f1a10df2822c90f8c50376bc60",
+      "size": 66692
     },
     "modules/game_prey/prey.otmod": {
       "sha256": "9350ff77728e780065008dc4dbdf5d301efdce7abf982835c945a894b0d9133a",
       "size": 331
     },
     "modules/game_prey/prey.otui": {
-      "sha256": "bcd7954a4b78cca5dcdf6a0ef4e3a5f206b70e83eb7ce524930e3b161b41f9f2",
-      "size": 18825
+      "sha256": "cdcaf3292c38ce75a813346f82ec2e04b8de8917f7bbc4940b4a2f874f2db859",
+      "size": 19713
     },
     "modules/game_proficiency/const.lua": {
       "sha256": "5ec7bd8f1dba6f4e1fb07c8133e51a48f04ccf121d119890f656ca51b1d5254e",
@@ -57352,8 +57364,8 @@
       "size": 2256
     },
     "modules/game_questlog/game_questlog.lua": {
-      "sha256": "52d57247fe3901b97e41ca531c2214e297851ab1afa1b6bd3418fcd9e39ee5a2",
-      "size": 49551
+      "sha256": "bad03fe8a8526c62d47275daf5c920a52d6294f31a76ca450795ad81bd4ec451",
+      "size": 51061
     },
     "modules/game_questlog/game_questlog.otmod": {
       "sha256": "4442e8076d861e49d536967f69babd182a57832eb2778921e0717becd5275542",
@@ -57548,8 +57560,8 @@
       "size": 734
     },
     "modules/game_shaders/shaders.lua": {
-      "sha256": "47d0a184dfb1fd27b0b4166156d7f3900495acd7b9037c17692959f6a8ac0001",
-      "size": 8108
+      "sha256": "507358b0c1143947e130941a0db7cda6853adbc627ee96d7b5d730fcabb3afab",
+      "size": 9998
     },
     "modules/game_shaders/shaders.otmod": {
       "sha256": "74424289da55a116d1aba4a7ced8d87601050834bb9cb581782ac0b5675869c2",
@@ -57602,6 +57614,30 @@
     "modules/game_shaders/shaders/fragment/hd_cas.frag": {
       "sha256": "d3c664d101312ebd3cc0e4fbcaeff188c327f33343161231a2f4729fa4ff3a3f",
       "size": 1048
+    },
+    "modules/game_shaders/shaders/fragment/hd_pixel_1.frag": {
+      "sha256": "8c2397b42d35f09fd28a579e05ba4671418d477b526b1429d35be12e6300daf6",
+      "size": 2670
+    },
+    "modules/game_shaders/shaders/fragment/hd_pixel_1_color.frag": {
+      "sha256": "a79957719a66d9869a630dc98d77b9df3b098bf86bda7c1f82a3ebadccf44d57",
+      "size": 2678
+    },
+    "modules/game_shaders/shaders/fragment/hd_pixel_2.frag": {
+      "sha256": "6b6fdabcd8b57ccffcfbe244c5a26991638161cc6af124c739383c307fe0dd93",
+      "size": 2670
+    },
+    "modules/game_shaders/shaders/fragment/hd_pixel_2_color.frag": {
+      "sha256": "fc275115488acd6b898f5d8046b4227903bb8576a3063745d0ebb19df1221b8e",
+      "size": 2678
+    },
+    "modules/game_shaders/shaders/fragment/hd_pixel_3.frag": {
+      "sha256": "c75ea8c02370da66e0b65f9a79f167f65b39e4676a0608845908576a72455279",
+      "size": 2670
+    },
+    "modules/game_shaders/shaders/fragment/hd_pixel_3_color.frag": {
+      "sha256": "d9ef180972c52e90979d671cadd8dbac305b4e59e6f3cfd9275e7b512dddcdff",
+      "size": 2678
     },
     "modules/game_shaders/shaders/fragment/heat.frag": {
       "sha256": "f48b3c935ed7ce1f071409c3308ccaa7e89e96e0e66aa6644135041eca1f50d4",
@@ -57936,7 +57972,7 @@
       "size": 6535
     },
     "modules/game_skills/skills.lua": {
-      "sha256": "92830b6132fc45faf0ad8b00db1b694821a4d4fc503e0967908ac7a9575c983a",
+      "sha256": "7c3b3df720bebd88d546bfdc72f29679f131375b0500bfb5e9c33158bbc73ca2",
       "size": 59030
     },
     "modules/game_skills/skills.otmod": {
@@ -57984,8 +58020,8 @@
       "size": 4605
     },
     "modules/game_store/game_store.lua": {
-      "sha256": "11d4d2e6a6df619702bb7fe41b60b9ab06d4bcc04a049db9f312350a4267e7d0",
-      "size": 54223
+      "sha256": "f33b772afb8bcb1d8a7f24195d21ac9a63f7d6ed3fad95bca640b383947e543f",
+      "size": 55984
     },
     "modules/game_store/game_store.otmod": {
       "sha256": "588e9544f3dcefaecdbbd963e89bfd8ff7d9684f6066d8c562d2730a23e5f430",
@@ -58076,104 +58112,120 @@
       "size": 36037
     },
     "modules/game_store/images/13/Category_Beds.png": {
-      "sha256": "153f2c3ae875f01780dd11e7d282f9d04e0fd0654f402d133add6aba10cdf8e8",
-      "size": 211
+      "sha256": "fdfb22509caed4fd8f22500e0f13ff4e4aee85c188e04b6eca007fb642a628f9",
+      "size": 221
     },
     "modules/game_store/images/13/Category_Blessings.png": {
-      "sha256": "a69ee2e24748350df8493b479342ae8c91f151c5960b22fb654c6d2ec2247d6b",
-      "size": 202
-    },
-    "modules/game_store/images/13/Category_Boosts.png": {
-      "sha256": "b17079237641232a0aaf88574aee34446c3b67ba216df799275b899f0318fa85",
-      "size": 223
-    },
-    "modules/game_store/images/13/Category_Casks.png": {
-      "sha256": "46b6ac7aee9f88a2bfad3e1f7183092c821358e63c29a89156af6ffe15b83207",
-      "size": 212
-    },
-    "modules/game_store/images/13/Category_Consumables.png": {
-      "sha256": "2f389f19a1582d6a0a6e37d171152dc1cf8635f8f1904365e4d66432627b018d",
-      "size": 206
-    },
-    "modules/game_store/images/13/Category_Cosmetics.png": {
-      "sha256": "b71af830f8ba67bb6263a26fddbe3baa2daaac72125b60138b224ab97a7cb843",
-      "size": 213
-    },
-    "modules/game_store/images/13/Category_ExclusiveOffers.png": {
-      "sha256": "3a8524e6f723053f262220fb431bb23eb76de95832de8d901f1a781f996df995",
-      "size": 202
-    },
-    "modules/game_store/images/13/Category_ExerciseWeapons.png": {
-      "sha256": "db2c293725d621f2f75f9ae741737ab84232ae89c92e9f8ffade8eb569e69ce9",
-      "size": 208
-    },
-    "modules/game_store/images/13/Category_ExtraServices.png": {
-      "sha256": "266c59c5bbedf29517894f6a5c3c0fc28af2371655b5bac94419227ce70f6a96",
-      "size": 213
-    },
-    "modules/game_store/images/13/Category_Extras.png": {
-      "sha256": "78e79f9728cc1fa30a871a35f3a2d6a8dcc2f3646170199fa2610d206faefbf6",
-      "size": 202
-    },
-    "modules/game_store/images/13/Category_HouseDecorations.png": {
-      "sha256": "f740935565a83517a6e97d654bd4abc03347ed002ba3e43830f4a7cda4df020e",
-      "size": 210
-    },
-    "modules/game_store/images/13/Category_HouseFurniture.png": {
-      "sha256": "638c92c49ea045c59654babcc51b5ad350e490ad4e6b93fa9e36ea39affc25a8",
-      "size": 205
-    },
-    "modules/game_store/images/13/Category_HouseTools.png": {
-      "sha256": "dbc6ab33a79ee40e4ec7b9ea60217dfe2c0da81bb4b6a6e29f458ec378b67eed",
-      "size": 204
-    },
-    "modules/game_store/images/13/Category_HouseTools_NPCApprenticeships.png": {
-      "sha256": "2237d9c5412ed9bdf2b50107e0030c129fb1d5fb2117d4d63528e4084d3cfae2",
-      "size": 220
-    },
-    "modules/game_store/images/13/Category_HouseTools_NPCDresses.png": {
-      "sha256": "56d180994d8ef010ffaaa3c6f67e4dbdbb279e2512d864f0941b925dec192fca",
-      "size": 214
-    },
-    "modules/game_store/images/13/Category_HouseUpgrades.png": {
-      "sha256": "5a794ea7e2d89f565f1db502ac3faf0467a7f0b68413ba335d59b81a434898e5",
-      "size": 204
-    },
-    "modules/game_store/images/13/Category_Kegs.png": {
-      "sha256": "af603f15a336bac8a98419422f10908a696b3eca0ae58c0875c8b6543b29e538",
+      "sha256": "37a5539ce37021e3b6a934bc7a410e336972b1e77fd0f686d4d76c24ea78a1ef",
       "size": 216
     },
+    "modules/game_store/images/13/Category_Boosts.png": {
+      "sha256": "0c18967a075ff2cf4d8abec81521142a9a77bc88653f1ffab0211688b1183da2",
+      "size": 206
+    },
+    "modules/game_store/images/13/Category_Casks.png": {
+      "sha256": "ad59f36e10819f6a5fd908b906035219603e73b9ede3b117e7719580e52d6933",
+      "size": 232
+    },
+    "modules/game_store/images/13/Category_Consumables.png": {
+      "sha256": "d7c6f81cb24a2c5ed702a5e9e16a1a6d27abc6f557f0e4f5b8c8f37fb0103835",
+      "size": 239
+    },
+    "modules/game_store/images/13/Category_Cosmetics.png": {
+      "sha256": "8ea28da2215e9c2ae08aec12b62b28d923c906bd3127fbb80c92ccacc27d1649",
+      "size": 235
+    },
+    "modules/game_store/images/13/Category_DavOT.png": {
+      "sha256": "5cfc7682088e7c67a49d85caeee6d02cea8dc2449855eda53a1b732ee222e3f5",
+      "size": 250
+    },
+    "modules/game_store/images/13/Category_DavOT_Backpacks.png": {
+      "sha256": "906ea8361fc3a9cfa2dc8f1c6af65f46708acf86ab1dcd066a56d0046abbc907",
+      "size": 243
+    },
+    "modules/game_store/images/13/Category_DavOT_Geral.png": {
+      "sha256": "34311d40cf423786e8678281c840aaf806788156001a575bfe06a422d20ec6a3",
+      "size": 240
+    },
+    "modules/game_store/images/13/Category_DavOT_Tokens.png": {
+      "sha256": "556810eb668ceef72775c65a02a3c0b09039f0d419e6d348fb3892b4ced41a66",
+      "size": 266
+    },
+    "modules/game_store/images/13/Category_ExclusiveOffers.png": {
+      "sha256": "deb1ed84c85e50ef36b1f33f7e59624bb94687fc5370de099759b377e21601ef",
+      "size": 238
+    },
+    "modules/game_store/images/13/Category_ExerciseWeapons.png": {
+      "sha256": "74eb1192dfb748d4aed8a1ca094b71d548e5f30b8c10b4069d07dcd3a8497c61",
+      "size": 200
+    },
+    "modules/game_store/images/13/Category_ExtraServices.png": {
+      "sha256": "9fdb768a339285ae949a2bcea0a46043eff27aecf95a8caf062cd48c303bdff1",
+      "size": 208
+    },
+    "modules/game_store/images/13/Category_Extras.png": {
+      "sha256": "a6fd5cae03fff07d3b0af0489dcdccd4f0d18ce8f7510fe5bb5d29d14fb68b8a",
+      "size": 251
+    },
+    "modules/game_store/images/13/Category_HouseDecorations.png": {
+      "sha256": "7ac741c5db1d69800ce7603152d9c4a9e644ed0610fa298f0f9f0ebd17b5d0bf",
+      "size": 223
+    },
+    "modules/game_store/images/13/Category_HouseFurniture.png": {
+      "sha256": "3a7ccd60328c88f57329bf31a8073ce30d67855fcd3ae1fe4b19381f92d3b80e",
+      "size": 234
+    },
+    "modules/game_store/images/13/Category_HouseTools.png": {
+      "sha256": "d266d7e423707606f0b037107110a109a5256fefc31853a689147512169b7098",
+      "size": 240
+    },
+    "modules/game_store/images/13/Category_HouseTools_NPCApprenticeships.png": {
+      "sha256": "83f9f4802c158bee53473263f792b2b86d2b3b24af14df088f03ce949497ae31",
+      "size": 263
+    },
+    "modules/game_store/images/13/Category_HouseTools_NPCDresses.png": {
+      "sha256": "9614f6b7d58187be1ef22a2903942e0ef1ef14e6a8191bcf09104b4a186ebbb5",
+      "size": 218
+    },
+    "modules/game_store/images/13/Category_HouseUpgrades.png": {
+      "sha256": "9985ad7e56b5ffdb73c0f96626c60c81e1b11be7794a66f427928fad78078bf7",
+      "size": 181
+    },
+    "modules/game_store/images/13/Category_Kegs.png": {
+      "sha256": "aeec68fc6929671ddf05f51c2ccede702f473920044ee31ca6d791de0923007d",
+      "size": 248
+    },
     "modules/game_store/images/13/Category_Mounts.png": {
-      "sha256": "a71b70bc3a727efe52d0ef4c4839a2ff3120e2a1f27944c59a6a2f9f618cfc64",
-      "size": 213
+      "sha256": "a3120099353f715b6024abacc2c8143e90c06c989f1b284d968da919df1705b9",
+      "size": 201
     },
     "modules/game_store/images/13/Category_Outfits.png": {
-      "sha256": "c7134d4223d30363ad7e7fd58e6adb084d8d41ff1c37059f7dac47d5cfaddeee",
-      "size": 215
+      "sha256": "556e8d97bee62fac8385b1b812c862273e96af992bb30ae4aa0472d419463e6a",
+      "size": 238
     },
     "modules/game_store/images/13/Category_Potions.png": {
-      "sha256": "3cb76629f4b36800ff327dcef2ebbe8fe5ce9e8d236b61932bf87c49ee8369fd",
-      "size": 206
+      "sha256": "4e293ad7e9015f485a16214cda27c2832942badde14cd4b32f5dccf2733b92ff",
+      "size": 236
     },
     "modules/game_store/images/13/Category_PremiumTime.png": {
-      "sha256": "4e7183bdd834fad2f3a14f8d82fb7efd8b0d99cfe97f238f8ee67834742c0dc6",
-      "size": 206
+      "sha256": "76f826700e4b58ab679ef8b34744d656bb466b7a69745231f2ac99d6f56647f2",
+      "size": 278
     },
     "modules/game_store/images/13/Category_Runes.png": {
-      "sha256": "0ebcd23713f9c3f2b78d0a5a179c1670534b25324cdf87d4ef175a453a69c3ae",
-      "size": 214
+      "sha256": "ab222b7a71d9ea75401d1c660fce49680a1f0c35be613c344b4ca039e570a6e3",
+      "size": 221
     },
     "modules/game_store/images/13/Category_Tickets.png": {
-      "sha256": "b3607d72c1ac8f480b41c5673717efe5df53b8031ed6aef469255ac1e3426d73",
-      "size": 199
+      "sha256": "e40e2833fc7f23201616eb143c534663bcff40579aa976ac6056b3e3ccda323c",
+      "size": 222
     },
     "modules/game_store/images/13/Category_Tournament.png": {
-      "sha256": "d9683c2bebad8546f7a87cd53c1a21978c9757ebd5948bb70719117e2bb5b3b6",
-      "size": 199
+      "sha256": "5f119abe023eb67f92e1512c73dd5d249ab4f558933a7d3a2cfe2a9fff98e2b9",
+      "size": 240
     },
     "modules/game_store/images/13/Category_UsefulThings.png": {
-      "sha256": "6efe353b50f6bf1bd00018bdfae4f9d9a0d76c5dc586127fac58568eed091317",
-      "size": 204
+      "sha256": "ff3e7ef70c96efcbb2b0a75ea5628770ad0e716cba5e45c13cbb17c28893ae47",
+      "size": 209
     },
     "modules/game_store/images/13/default.png": {
       "sha256": "d606af00060d4f4db820f11cd9fe3c428163a455793c9f65e2ef4a51e878a973",
@@ -58768,8 +58820,8 @@
       "size": 1833
     },
     "modules/game_walk/walk.lua": {
-      "sha256": "4626d5e59320c2c7179c31af6890ef721cb006f24656fce1c430d8d6692286fe",
-      "size": 12822
+      "sha256": "a122f329793b6bcf60b1336bf6fe4487dd0d05f909251b8daa34543cbd9b1ced",
+      "size": 13115
     },
     "modules/game_walk/walk.otmod": {
       "sha256": "4d6d1a0393e6b8964e6ee68e5105243a8640f5c6b3b94e6fcace9d68132bc3df",
@@ -58888,7 +58940,7 @@
       "size": 8456
     },
     "modules/gamelib/spells.lua": {
-      "sha256": "accba6089a1fbcb6aa93a121fa4d455c8e53b79f4e8c222355b6371a8fdc06e7",
+      "sha256": "357a6bfea9dd9dc28c20d0271dc116ccdc3c3b156383a38b59e43dbe208cf022",
       "size": 77062
     },
     "modules/gamelib/textmessages.lua": {
