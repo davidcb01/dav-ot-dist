@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.1338",
-  "updated_at": "2026-12-02T13:38:59",
-  "changelog": "Bestiary/Bosstiary Tracker: posicao e estado agora ficam salvos",
+  "version": "15.25.261202.1505",
+  "updated_at": "2026-12-02T15:05:39",
+  "changelog": "Bestiary/Bosstiary Tracker salvam posicao; Market Dav Coin (nome, icone, contador); caixas de mensagem com visual antigo",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -10122,8 +10122,8 @@
       "size": 681
     },
     "data/styles/30-messageboxes.otui": {
-      "sha256": "1f596a909998912337be55186b38ea02d8c90a10e8852dacaad7d1ef4e6982d9",
-      "size": 3922
+      "sha256": "1a8fd17718ae5ae6cb7d0264d17efc7cdf02fef5b8d42b75d27dafe07f5a65ca",
+      "size": 3249
     },
     "data/styles/30-minimap.otui": {
       "sha256": "ad606036884e4dd0a5066974794f765cc576c524b9de7d6692b1d852ef8b46fd",
@@ -54810,8 +54810,8 @@
       "size": 583
     },
     "modules/corelib/ui/uimessagebox.lua": {
-      "sha256": "1808ae55df20ed6295f65fbef4330dfc6db5590255cb6e632d0dcf6ea614af85",
-      "size": 7693
+      "sha256": "6126626b93d9ad7d88340ec7647bae041d90b8df3ad59a3265a8699617f99637",
+      "size": 7437
     },
     "modules/corelib/ui/uiminiwindow.lua": {
       "sha256": "0762b16e1c1a27c19c0b9b6a6d2ea7c6239f0e5462d33800069de58af2b6b380",
@@ -55394,8 +55394,8 @@
       "size": 51
     },
     "modules/game_cyclopedia/cyclopedia_widgets.otui": {
-      "sha256": "8dc85a5c10c72978f3eb81648d9a3a28903dfe430fd033d7fc508275e0b1e3a1",
-      "size": 34249
+      "sha256": "e52d702857746abbaa206c52e5da920ed5fc92588d1afca3f0fe4c92e3bfff5a",
+      "size": 34263
     },
     "modules/game_cyclopedia/game_cyclopedia.lua": {
       "sha256": "1a44d108cddc183378f4c99cbbd50d8e6ce9ef6d4350598c71061b3e1f5fe9c2",
@@ -56890,8 +56890,8 @@
       "size": 4164
     },
     "modules/game_market/t_market.lua": {
-      "sha256": "1094150ef8329348eb74966a7f812e6e9e72f4a891c01b7eff261c18cde0ab0d",
-      "size": 94560
+      "sha256": "f1164738fa9c2481d967ff697b1a3e8f5a602c71147ebfbf17579475e2c03102",
+      "size": 95051
     },
     "modules/game_market/t_market.otmod": {
       "sha256": "af7f625e15c259216977d9a0aebe24655ef8bc9a62b5e9d40bf5874f8095f03a",
