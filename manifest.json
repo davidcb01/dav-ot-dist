@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261201.2322",
-  "updated_at": "2026-12-01T23:22:35",
-  "changelog": "Recarrega texturas HD no login (corrige personagem invisivel apos atualizar)",
+  "version": "15.25.261201.2324",
+  "updated_at": "2026-12-01T23:24:21",
+  "changelog": "Botoes Stop e Chat On/Off com sprite padrao",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -10106,8 +10106,8 @@
       "size": 1190
     },
     "data/styles/20-topmenu.otui": {
-      "sha256": "880a816613f84df34278d446d86bb7f20e8c8dc2ee3bc075cbcbe3904502e8b3",
-      "size": 3173
+      "sha256": "a704b2154554a9ef1a19196d5f83b5de39928a9b2806a49d0cf35edc5f58e6f8",
+      "size": 3244
     },
     "data/styles/30-calendar.otui": {
       "sha256": "a98e87c4249b71e4823de78bb3103e1eb89793ebbc9f9b52262e80e78560b812",
