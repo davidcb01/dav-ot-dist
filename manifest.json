@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.1156",
-  "updated_at": "2026-12-02T11:56:28",
-  "changelog": "HD removido das opcoes, painel de combate corrigido com Market/Supply Stash abertos",
+  "version": "15.25.261202.1335",
+  "updated_at": "2026-12-02T13:35:04",
+  "changelog": "Action bar: aneis/amuletos que trocam de sprite (stealth ring) agora desequipam pelo botao",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -54974,8 +54974,8 @@
       "size": 12731
     },
     "modules/game_actionbar/logics/ActionButtonLogic.lua": {
-      "sha256": "da003119fe8eb6f5420dc39b134c45608076b2775878d1d6768ce41ae6e55bd3",
-      "size": 54258
+      "sha256": "d7dbaf414fd4afdd3079d71916fe48b0b1f7f3e049f3d18a6a9f637cfd848541",
+      "size": 55643
     },
     "modules/game_actionbar/logics/ActionHotkeys.lua": {
       "sha256": "1924551181c086c1bed63268eaa58b936d766367974198eb3b0f54a67440f414",
