@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261201.2324",
-  "updated_at": "2026-12-01T23:24:21",
-  "changelog": "Botoes Stop e Chat On/Off com sprite padrao",
+  "version": "15.25.261201.2327",
+  "updated_at": "2026-12-01T23:27:21",
+  "changelog": "Remove recarga de antialias no login (causava crash)",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -57670,8 +57670,8 @@
       "size": 734
     },
     "modules/game_shaders/shaders.lua": {
-      "sha256": "1126196f44fc99b1d1b68bc943a4829604113e1b8f743856ac1642ce35472a7d",
-      "size": 12309
+      "sha256": "e88b1c31313f5047c53f4a7fff3d0dcd2d2c0180248982d36b31f0a152d603b8",
+      "size": 11460
     },
     "modules/game_shaders/shaders.otmod": {
       "sha256": "74424289da55a116d1aba4a7ced8d87601050834bb9cb581782ac0b5675869c2",
