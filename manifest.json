@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261201.2334",
-  "updated_at": "2026-12-01T23:34:57",
-  "changelog": "Remove HD Pixel, realce de cor para todos os modos, botoes e textos da Store corrigidos",
+  "version": "15.25.261202.0005",
+  "updated_at": "2026-12-02T00:05:33",
+  "changelog": "Corrige personagem invisivel no HD (atlas), banner de skill, opcoes de graficos removidas",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -18,8 +18,8 @@
       "size": 6462
     },
     "otclient.exe": {
-      "sha256": "79b14cae31a20d1cf04d0da2ce034866847eca91f2c506860fcd4dce0cb1e6b3",
-      "size": 23348736
+      "sha256": "bc5891e70383d024aa524f7841489c14be55a2026d2efeb50df6110826a4f138",
+      "size": 23350272
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -54522,8 +54522,8 @@
       "size": 12797
     },
     "modules/client_options/data_options.lua": {
-      "sha256": "a738b0ecc93830abab05fa142edd6df91a91545785e91a393fd2f3829c476f80",
-      "size": 56756
+      "sha256": "7e2fdd1735f02f4af58a77c24cd35345cb31c3c8668c18edf5915bf5c384e25d",
+      "size": 56757
     },
     "modules/client_options/keybins.lua": {
       "sha256": "c06044a627942c04d543ddcc8bec71091de6f17749bd4616fa72921a1a051c25",
@@ -54566,8 +54566,8 @@
       "size": 5455
     },
     "modules/client_options/styles/graphics/graphics.otui": {
-      "sha256": "5a9bfceeec660091cc1aed058e782b9260f5da1eabc87539be56cc5ccec68d61",
-      "size": 3295
+      "sha256": "22058b8435326aa1b1ddcab3adf46c9168bf45733228a6a0bd5a6c35e6677d54",
+      "size": 2019
     },
     "modules/client_options/styles/interface/HUD.otui": {
       "sha256": "5f45c771dbbe8f39a10f0904e966fb4cd17629cdf986f8583e8a729468c40dd3",
@@ -57062,8 +57062,8 @@
       "size": 4429
     },
     "modules/game_notifications/controllers/infobanner.lua": {
-      "sha256": "cffe60d9ecc93b93f0af5d416d214215e67c42dd9aea54a36e6cb945b1b685e5",
-      "size": 21713
+      "sha256": "34cefbe76114ef6f642430db225789f907873fbf884f2f32cf5190d0d4fa5131",
+      "size": 21811
     },
     "modules/game_notifications/controllers/screenshot.lua": {
       "sha256": "0652d02c8bc5511accfd135ccc807b8d2c2600da04f16a290a2f180638b5f627",
