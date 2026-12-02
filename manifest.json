@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2029",
-  "updated_at": "2026-12-02T20:29:59",
-  "changelog": "Launcher 1.3.2: nova tela inicial com o logo DavOT",
+  "version": "15.25.261202.2034",
+  "updated_at": "2026-12-02T20:34:35",
+  "changelog": "Launcher 1.3.3: corrige o loop ao se atualizar",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -59154,7 +59154,7 @@
       "size": 964
     }
   },
-  "launcher_version": "1.3.2",
-  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.2/DavOTLauncher.exe",
-  "launcher_sha256": "20da208c0f69466c0a08cc1a1530c106f46b4effc6627e1fbfae3f2912b23f43"
+  "launcher_version": "1.3.3",
+  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.3/DavOTLauncher.exe",
+  "launcher_sha256": "6b494693c5d3f4de4a16665c9f3c399526c76120c4576c3c7d458652d7fdbb21"
 }
