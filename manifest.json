@@ -1,7 +1,7 @@
 {
   "server": "Dav OT",
-  "version": "15.25.261201.1530",
-  "updated_at": "2026-12-01T15:30:57",
+  "version": "15.25.261201.2136",
+  "updated_at": "2026-12-01T21:36:04",
   "changelog": "Atualizacao automatica Dav OT 15.25",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
@@ -14,12 +14,12 @@
       "size": 798
     },
     "init.lua": {
-      "sha256": "32bd223cf212f4d3ca17ceb9d3b641aa9a901084c2a4384078da1177ec911aab",
-      "size": 6137
+      "sha256": "7569d9a3dcaaf23366c47b1aff6409572f89ec8aacbdddadd0d73a7f2018e28e",
+      "size": 6462
     },
     "otclient.exe": {
-      "sha256": "e030e5df91d6c42409b490c5188a6aaa8317486ad036572b9279e740b1f597d7",
-      "size": 23270912
+      "sha256": "79b14cae31a20d1cf04d0da2ce034866847eca91f2c506860fcd4dce0cb1e6b3",
+      "size": 23348736
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -550,8 +550,8 @@
       "size": 3434228
     },
     "data/images/clienticon.png": {
-      "sha256": "0e77b30578904d4d8106ba793c696fd617748f83456f37bd6bd5b48b23fa1ff5",
-      "size": 522786
+      "sha256": "ce8292563e8a969bef915727d3fb60d49cacc42b4bf1ea19b41d20e04fcca5bf",
+      "size": 61295
     },
     "data/images/automap/automap_buttons.png": {
       "sha256": "33a7bd55d3ecc969815fcc5a48ee73b2b264997e84419d13b201238c57ae2c1d",
@@ -692,6 +692,114 @@
     "data/images/bars/progressbar-orange-small.png": {
       "sha256": "3bd713be6f72c094b676c45ed8a2c89800f7788291f58437909888a632f5f9ab",
       "size": 130
+    },
+    "data/images/davot/background_davot.png": {
+      "sha256": "ac889ebd1100193f71e559eaf6f99315b04e62fb5f968afa84a82f9bb13ba6e4",
+      "size": 2831903
+    },
+    "data/images/davot/btn_primary.png": {
+      "sha256": "44bcc1f88431267ef71c1e25db1e4b7d5da643e64e055530c44dbb4ffca54698",
+      "size": 4138
+    },
+    "data/images/davot/btn_secondary.png": {
+      "sha256": "29f3fa0fad397f131afea5cc44618a0e0c7135d57ee60364e472204895bea54b",
+      "size": 2693
+    },
+    "data/images/davot/button_top.png": {
+      "sha256": "802639a003bfddd18dc366d328fb30b42dd1cdc6e9a7b83a99f51c9cab55138a",
+      "size": 1956
+    },
+    "data/images/davot/button_topgame.png": {
+      "sha256": "802639a003bfddd18dc366d328fb30b42dd1cdc6e9a7b83a99f51c9cab55138a",
+      "size": 1956
+    },
+    "data/images/davot/check_off.png": {
+      "sha256": "b8ba68522af6b0b9d5a0c50ade75785e7331caa7d86c428849d4668413a7c76e",
+      "size": 665
+    },
+    "data/images/davot/check_on.png": {
+      "sha256": "77c8c4e0ca80e563a8cad0124ecab12ddc002f329705a46e20e0793947b6c2dd",
+      "size": 762
+    },
+    "data/images/davot/dot_off.png": {
+      "sha256": "d35d9a735104144a43b421e3314c9c8dac0fa5b3d33e4036d51385a7cd2cca3c",
+      "size": 439
+    },
+    "data/images/davot/dot_on.png": {
+      "sha256": "7e355cf10f72c314473a2eabd88f71115204d78b57119b395daac9ce90831c6d",
+      "size": 495
+    },
+    "data/images/davot/eye_closed.png": {
+      "sha256": "fb6db1595f657d978da916a4dafdfb8ceec6235ed6e72271fd8c05e0734024a0",
+      "size": 965
+    },
+    "data/images/davot/eye_open.png": {
+      "sha256": "4ede0c2ed22ce7733462aed3f02907c8c48d1cc40bd846bba14be0f19b093b8c",
+      "size": 757
+    },
+    "data/images/davot/icon_calendar.png": {
+      "sha256": "2847f6ee5bc52603febb662a38a90440f1d9b96911fbfb3e60c59a7905619b28",
+      "size": 603
+    },
+    "data/images/davot/icon_discord.png": {
+      "sha256": "3bd77d9ec6175c6cbc4ae5018a315c9994d49c6b5a4e690525194033c0e20407",
+      "size": 1003
+    },
+    "data/images/davot/icon_gear.png": {
+      "sha256": "1f14207468ce10d66242fffc71b79f456cf1b536954d8fc953a420ad206b3f80",
+      "size": 883
+    },
+    "data/images/davot/icon_instagram.png": {
+      "sha256": "d947a397e7842114eb8d9827330760fa0d20ee1f486a90af549502c316b36eef",
+      "size": 1147
+    },
+    "data/images/davot/icon_mute.png": {
+      "sha256": "93a897724ecba31a416879765ca45d11d1724a0605776224734d1c06b870cf52",
+      "size": 674
+    },
+    "data/images/davot/icon_sound.png": {
+      "sha256": "2e95f3d00b5aa7dbca9ab110f9994b21c69f9843efb4c98e2c62a64a69737429",
+      "size": 819
+    },
+    "data/images/davot/icon_user.png": {
+      "sha256": "40f46ae21effe0162185acd2dc799be52e7ac92434dcb7eb70e4f2641337f9df",
+      "size": 844
+    },
+    "data/images/davot/input.png": {
+      "sha256": "b3cdce58e3bd321e83c63f7e2434cf421b06b0887b8cb58ae3e21719589f06e8",
+      "size": 740
+    },
+    "data/images/davot/input_focus.png": {
+      "sha256": "e21b6391bc531820ca9d86207026d63690b53cda07735928f68415c76a5b1566",
+      "size": 1046
+    },
+    "data/images/davot/logo_login.png": {
+      "sha256": "621dfef239e7399121a304785253dae6f814fb5b8d1783cc4be1179b7b916cba",
+      "size": 43944
+    },
+    "data/images/davot/logo_small.png": {
+      "sha256": "5a89da0b50881f8ba30abd50651659734053b3c8a44d75999801dc2ebe8c12cd",
+      "size": 6235
+    },
+    "data/images/davot/logo_title.png": {
+      "sha256": "774ab88d63a1273fb4d438aacdec53c86f6011e5cbc21966a7fe68234467679e",
+      "size": 63323
+    },
+    "data/images/davot/panel_login.png": {
+      "sha256": "607ec36e20ff7427240d40ee8a15c774c77d6f135b1c9edfb5019f5c16619e80",
+      "size": 2324
+    },
+    "data/images/davot/panel_small.png": {
+      "sha256": "d4e4d4092151d1ef30410ece1a021aa2f99510cc86666322615e5f6144e4dad9",
+      "size": 1198
+    },
+    "data/images/davot/shield_showcase.png": {
+      "sha256": "72cb6b81ebdc631b608f44779c7e0a69e7e9088fc1b5f41f3651b848527add71",
+      "size": 97388
+    },
+    "data/images/davot/topbar.png": {
+      "sha256": "db1cd97db8e3118c11d5a7fb8bbaf34e4dd112ea0de9e095bb6a3d6f2699103a",
+      "size": 188
     },
     "data/images/flags/de.png": {
       "sha256": "77a1b851cc9ca24d8a8c382e1f9ab2ee3ca78f3e08dfb780cd599d52da53ef0e",
@@ -9994,11 +10102,11 @@
       "size": 1190
     },
     "data/styles/20-topmenu.otui": {
-      "sha256": "d3fcda33906bfdeb6817fc8b89bf79fd38c29a0e807b120a1c4ef86b0d5d8343",
-      "size": 1928
+      "sha256": "7ff05c73b539884240b10673cba82e84093409fe7c5a4af93b0ed76ef9b1a2c8",
+      "size": 2509
     },
     "data/styles/30-calendar.otui": {
-      "sha256": "8a4cf563144422629e9a865c2a1debf540a49d670d5c50dae836008b6e22816c",
+      "sha256": "a98e87c4249b71e4823de78bb3103e1eb89793ebbc9f9b52262e80e78560b812",
       "size": 5012
     },
     "data/styles/30-inputboxes.otui": {
@@ -10006,8 +10114,8 @@
       "size": 681
     },
     "data/styles/30-messageboxes.otui": {
-      "sha256": "1a8fd17718ae5ae6cb7d0264d17efc7cdf02fef5b8d42b75d27dafe07f5a65ca",
-      "size": 3249
+      "sha256": "1f596a909998912337be55186b38ea02d8c90a10e8852dacaad7d1ef4e6982d9",
+      "size": 3922
     },
     "data/styles/30-minimap.otui": {
       "sha256": "ad606036884e4dd0a5066974794f765cc576c524b9de7d6692b1d852ef8b46fd",
@@ -54322,20 +54430,20 @@
       "size": 302
     },
     "modules/client_background/background.otui": {
-      "sha256": "023aad51854cb91cda9080a04ef7939e2aaf391fada3b69ee339e6110884ac6d",
-      "size": 666
+      "sha256": "65572abb48a3f64529172c8c1c7a9152d3e0cbb6fdabfb9c05d22d03dc578848",
+      "size": 678
     },
     "modules/client_bottommenu/bottommenu.lua": {
-      "sha256": "dc9b0c91f5f265ae7883b613d09907226819113240b919a63faa2f4f38dbbed5",
-      "size": 18967
+      "sha256": "02d22e7b7cc1274063d9dddd49d418e21cfbcd11aa521402cb7c77ff2514831f",
+      "size": 22372
     },
     "modules/client_bottommenu/bottommenu.otmod": {
       "sha256": "4294f33d4441c5cf6528c7fe99cf7fcc53642efbf361034fa85830e57f5eb4e0",
       "size": 251
     },
     "modules/client_bottommenu/bottommenu.otui": {
-      "sha256": "04644295a8d1283c248a4665dc92ba11c52c3558f85cd1a4546f3483e74aa257",
-      "size": 5192
+      "sha256": "c6743e17f22f094fa45159a07f891b83e33901b20353a36beb8ba63e242765a4",
+      "size": 5378
     },
     "modules/client_bottommenu/calendar.otui": {
       "sha256": "abf04a36c400ab5e636264b0f89df3da1ae1d0861327324e673f3677a91d3a90",
@@ -54350,8 +54458,8 @@
       "size": 2164
     },
     "modules/client_debug_info/debug_info.lua": {
-      "sha256": "30436b6afa39c3a8c33524ec02bcb74cbdf73e18a0b95f90e4842f86c95e2588",
-      "size": 4974
+      "sha256": "869679c358cec55ce96d856343c34a762640e3e006ec244088b3671f1f49c9ef",
+      "size": 5358
     },
     "modules/client_debug_info/debug_info.otmod": {
       "sha256": "9cc984d6a7e1952876dd5e2637d9ce04f40f80b82d7ddd630fb591da1dd15102",
@@ -54362,12 +54470,12 @@
       "size": 2782
     },
     "modules/client_entergame/characterlist.lua": {
-      "sha256": "dab0c3991a3b47331c8304023f78ad6036af9dc1f6498d2110b5da5b1bb713cf",
-      "size": 32283
+      "sha256": "82105867ff9a3d05b01e75f181444505253f413912d9b5f784df284388278c9b",
+      "size": 38482
     },
     "modules/client_entergame/characterlist.otui": {
-      "sha256": "9bdf9298bb6640a6fa6ec83b847458fbc5904c4f2043cd0205b21fb2312ee389",
-      "size": 18958
+      "sha256": "10a7f1e4ceef271f642b3d83b1ceb7313a47a77241f4f983d4ba4f8134a9d05d",
+      "size": 14923
     },
     "modules/client_entergame/createAccount.lua": {
       "sha256": "edf69419d5028cd89866906ae52f9db073482e34f3f206ea5358191eed17a051",
@@ -54378,16 +54486,16 @@
       "size": 18296
     },
     "modules/client_entergame/entergame.lua": {
-      "sha256": "35273b4b5771152e98cf7ff7934b1e0f712f6904c1f587e489d40ffdecbf2406",
-      "size": 38047
+      "sha256": "7ce75646ea641621da08ac2cab86686e75ca647502f00a5c5d09a89e72d010f5",
+      "size": 36726
     },
     "modules/client_entergame/entergame.otmod": {
       "sha256": "ceca4417eeeffd0facbb6c3a7e492c71f594c88f1548938f370ae841eceed2c4",
       "size": 466
     },
     "modules/client_entergame/entergame.otui": {
-      "sha256": "dc44a71ee5928c3016801ae27cd1c55c5ac5ed15faeee6857aa8838b26844d64",
-      "size": 6121
+      "sha256": "0646804892eed126990d3b96ee86926a0046741a274410a46785e2fa83a829bd",
+      "size": 10104
     },
     "modules/client_entergame/waitinglist.otui": {
       "sha256": "ecd3b34f502efa45949f0ca9f6ab20dd0c22694cd105d58ad71e41fa05a970cc",
@@ -54410,16 +54518,16 @@
       "size": 12797
     },
     "modules/client_options/data_options.lua": {
-      "sha256": "e53b4bd093ba2036aa873bd4c55061865be61ae0e3b68d1a3698fc4de777c2fe",
-      "size": 57583
+      "sha256": "27bbe01441545cf0116f8bd0c23cac943f2f1c1213f017bc09caa17b5f9691e6",
+      "size": 57559
     },
     "modules/client_options/keybins.lua": {
       "sha256": "c06044a627942c04d543ddcc8bec71091de6f17749bd4616fa72921a1a051c25",
       "size": 25217
     },
     "modules/client_options/options.lua": {
-      "sha256": "b71affdf6662aa51e98ea8b8aac07f1fd8c0e1f912fd9e5c0fe969d6ab305a02",
-      "size": 41757
+      "sha256": "fcb9677b82d705c65a030590cb2c83a864b0c28e8b042f3ad80e2b0cb44177a1",
+      "size": 41582
     },
     "modules/client_options/options.otmod": {
       "sha256": "68f1d4172249b63ce57412878e1fb2b63fa519bc2ae93dc8611f7980deba6832",
@@ -54546,16 +54654,16 @@
       "size": 822
     },
     "modules/client_topmenu/topmenu.lua": {
-      "sha256": "23f9f3af43907b807a3ffa7f5a849a48d2bf46d50942dff112df7420dbbb9ca5",
-      "size": 15389
+      "sha256": "b303a03cdccb21ef9bf24d54df7dcc0bab4349a68ae16022934ec17a1363930b",
+      "size": 16594
     },
     "modules/client_topmenu/topmenu.otmod": {
       "sha256": "49085d863286fb77b907d3f14f34ec7d476af170c9a61fb63fdc65d223c8271e",
       "size": 238
     },
     "modules/client_topmenu/topmenu.otui": {
-      "sha256": "0e63ab960d69170cd6f64c93954eb737d33119d4dbe46a1a98cd3d7287c656c6",
-      "size": 4466
+      "sha256": "80e6ac586307b8bdbe406a07872b8cf567c28715be01a4d13f0164d67b888bde",
+      "size": 3259
     },
     "modules/corelib/base64.lua": {
       "sha256": "8229db67aadf7d5b2bebd9b84e23237154901a934949dd6a7a932d7799e347b0",
@@ -54694,8 +54802,8 @@
       "size": 583
     },
     "modules/corelib/ui/uimessagebox.lua": {
-      "sha256": "6126626b93d9ad7d88340ec7647bae041d90b8df3ad59a3265a8699617f99637",
-      "size": 7437
+      "sha256": "e883db97b473be8402418a8807eb76ff30385c6bbf27d57eb9b2b1f5d352a7b5",
+      "size": 7501
     },
     "modules/corelib/ui/uiminiwindow.lua": {
       "sha256": "0762b16e1c1a27c19c0b9b6a6d2ea7c6239f0e5462d33800069de58af2b6b380",
@@ -56678,8 +56786,8 @@
       "size": 10415
     },
     "modules/game_interface/gameinterface.lua": {
-      "sha256": "39eda6c0debb6d2a3508c1627b52d0ce44503d4f0bf4dbbd008c4efa394a9449",
-      "size": 96642
+      "sha256": "2cc31f9af05999fad974e13b0d3d969a4186e4c18af6164a1a94ecbfdab58ade",
+      "size": 96759
     },
     "modules/game_interface/gameinterface.otui": {
       "sha256": "a8ecc18b1ddd7db5993ccc517cbbf617e0399c760a8e51eb0f43961dc000c6e4",
@@ -57982,8 +58090,8 @@
       "size": 15686
     },
     "modules/game_soundDebug/sounddebug.lua": {
-      "sha256": "6132bdadc77a53987caf18971adbde04ebed46444f1775ef2d230a65474b2490",
-      "size": 37682
+      "sha256": "4d9ed0f5a7644a27790c6ddbcd172bea2e3e1b85d292f09e53a297fe9acda485",
+      "size": 37896
     },
     "modules/game_soundDebug/sounddebug.otmod": {
       "sha256": "6fc974233516672e99c874874528ab273079ee7bb4d874b00ebf0af069bb6f76",
@@ -59002,7 +59110,7 @@
       "size": 964
     }
   },
-  "launcher_version": "1.2.5",
-  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.2.5/DavOTLauncher.exe",
-  "launcher_sha256": "5ab211064add1bf80e366b605c504d6449ed0e0fcb69ba22c5171c37267432bf"
+  "launcher_version": "1.3.1",
+  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.1/DavOTLauncher.exe",
+  "launcher_sha256": "768484fb16abb8ea5fbf06010a0c85461f2d152cf41f414ff98f3aec8f7951a9"
 }

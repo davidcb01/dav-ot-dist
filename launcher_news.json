@@ -1,0 +1,39 @@
+{
+  "_como_editar": "Edite este arquivo e rode os bats 3 e 4. updates = notas de atualizacao (a mais nova primeiro). news = noticias. events = eventos do calendario: start/end no formato AAAA-MM-DDTHH:MM, ou weekly (day: 0=domingo..6=sabado, time HH:MM, hours = duracao). color: ice, gold, green, purple. Se o JSON ficar invalido o launcher continua mostrando o ultimo que funcionou.",
+  "links": {
+    "instagram": "https://instagram.com",
+    "discord": "https://discord.com"
+  },
+  "updates": [
+    {
+      "version": "15.25.261201",
+      "date": "2026-12-01",
+      "title": "Novo launcher, alarmes do Helper e correções",
+      "client": [
+        "Novo launcher com abas de Atualizações, Notícias e Eventos.",
+        "Helper: novos alarmes (HP/MP baixo, player ou GM na tela, mensagem privada e personagem parado) e a janela pisca na barra de tarefas.",
+        "Cavebot: gravação de rotas agora reconhece escada, corda, pá, porta, uso de itens e exani hur.",
+        "Novo modo gráfico HD Pixel (Opções > Gráficos), com 3 intensidades e realce de cor opcional.",
+        "Menu de clique direito com Show on Bestiary / Tracker, hotkeys globais e Esc fecha o Questlog e a Forge.",
+        "Corrigido o cliente fechando ao abrir."
+      ],
+      "server": [
+        "Bônus de XP na party: 20%, 30%, 60%, 100% e 112% conforme o número de vocações.",
+        "Imunidade de 12 segundos ao root depois de ser preso.",
+        "Centenas de monstros, itens, bestiário, preços de NPC e loots conferidos e corrigidos pela Tibia Wiki.",
+        "Correções em bosses (Annihilator, Urmahlullu, Baeloc e Nictros, Vlarkorth, Goshnar's Megalomania e outros).",
+        "Novos personagens escolhem entre Dawnport e Rookgaard; contas novas ganham 3 dias de VIP.",
+        "Rate de loot 2.5x e respawn 2x."
+      ]
+    }
+  ],
+  "news": [
+    {
+      "tag": "Atualização",
+      "date": "2026-12-01",
+      "title": "Novo launcher do DavOT",
+      "body": "O launcher ganhou uma cara nova, com abas para acompanhar as atualizações, as notícias e os eventos do servidor. Ele também se atualiza sozinho e mostra a criatura e o boss em destaque do dia."
+    }
+  ],
+  "events": []
+}
