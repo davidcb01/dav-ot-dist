@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261201.2241",
-  "updated_at": "2026-12-01T22:41:51",
-  "changelog": "Corrige botoes de atalho do painel (estilo MainToggleButton)",
+  "version": "15.25.261201.2253",
+  "updated_at": "2026-12-01T22:53:12",
+  "changelog": "Corrige char invisivel no login, botao Store e botoes no novo estilo, Cyclopedia",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -760,6 +760,10 @@
     "data/images/davot/icon_sound.png": {
       "sha256": "2e95f3d00b5aa7dbca9ab110f9994b21c69f9843efb4c98e2c62a64a69737429",
       "size": 819
+    },
+    "data/images/davot/icon_store.png": {
+      "sha256": "47e210810030ba2b64d541e13a18f9cf969de37f863b1f12227847893876a543",
+      "size": 480
     },
     "data/images/davot/icon_user.png": {
       "sha256": "40f46ae21effe0162185acd2dc799be52e7ac92434dcb7eb70e4f2641337f9df",
@@ -10010,8 +10014,8 @@
       "size": 1268
     },
     "data/styles/10-buttons.otui": {
-      "sha256": "860008c5b8bf35ae2f399a1a19e4ae44aa70fb400d1cc32a9c549dbb765c1c76",
-      "size": 4597
+      "sha256": "a6530823726edd3accbf4103a1c40a8b0ef0c9551d88acecbcb9fceb5dab8855",
+      "size": 4882
     },
     "data/styles/10-checkboxes.otui": {
       "sha256": "d8491c4f6ea478d0dc1e915ed7c9bcded013dde0da746ec6e81644476feb19d3",
@@ -10102,8 +10106,8 @@
       "size": 1190
     },
     "data/styles/20-topmenu.otui": {
-      "sha256": "880a816613f84df34278d446d86bb7f20e8c8dc2ee3bc075cbcbe3904502e8b3",
-      "size": 3173
+      "sha256": "09dc4f339cafdb2eab0ab5a31e9d14153e332684c8a00259aadece233e4849d0",
+      "size": 3464
     },
     "data/styles/30-calendar.otui": {
       "sha256": "a98e87c4249b71e4823de78bb3103e1eb89793ebbc9f9b52262e80e78560b812",
@@ -55390,8 +55394,8 @@
       "size": 34249
     },
     "modules/game_cyclopedia/game_cyclopedia.lua": {
-      "sha256": "c0f76488d66dddbeaed9ae19bed929b574eb99c7ff3155af263797e3e048d0ba",
-      "size": 19627
+      "sha256": "75554d9e358ee1bd873215e955e0519051317f1c3d377b72b149b7c54c4ba977",
+      "size": 19599
     },
     "modules/game_cyclopedia/game_cyclopedia.otmod": {
       "sha256": "0c4fdfc9f69220eda71aec40a904fda673d870d8a255f43b459a656227cf888d",
@@ -56862,8 +56866,8 @@
       "size": 2144
     },
     "modules/game_mainpanel/mainpanel.lua": {
-      "sha256": "8dddcd7926a5d0bd2daf0e922d84584ad75c14ab4cd617fdd4725156b43fca20",
-      "size": 20299
+      "sha256": "b16393c9b7634e5044bd9e11900b850db4dc23b0e7b45de90b9a64f3daf2eb0b",
+      "size": 20292
     },
     "modules/game_mainpanel/mainpanel.otmod": {
       "sha256": "cfe01099470a326ba86d7749af0c4d5929d4a3fb4ae60eaaae51be6e6081032e",
@@ -57666,8 +57670,8 @@
       "size": 734
     },
     "modules/game_shaders/shaders.lua": {
-      "sha256": "507358b0c1143947e130941a0db7cda6853adbc627ee96d7b5d730fcabb3afab",
-      "size": 9998
+      "sha256": "629eeca0bc02c32a199b23e07c9d74368b2900d9b3827e003edad18445cee66e",
+      "size": 10013
     },
     "modules/game_shaders/shaders.otmod": {
       "sha256": "74424289da55a116d1aba4a7ced8d87601050834bb9cb581782ac0b5675869c2",
