@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261201.2257",
-  "updated_at": "2026-12-01T22:57:40",
-  "changelog": "Botoes e botao Store de volta ao visual padrao",
+  "version": "15.25.261201.2301",
+  "updated_at": "2026-12-01T23:01:17",
+  "changelog": "Log de diagnostico do personagem no login (dev)",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -57670,8 +57670,8 @@
       "size": 734
     },
     "modules/game_shaders/shaders.lua": {
-      "sha256": "629eeca0bc02c32a199b23e07c9d74368b2900d9b3827e003edad18445cee66e",
-      "size": 10013
+      "sha256": "ef7e7b5b7bf1777a59bdf6a3718d91fe148dc63365d58f1b3d8e0ea4dcde52cb",
+      "size": 11024
     },
     "modules/game_shaders/shaders.otmod": {
       "sha256": "74424289da55a116d1aba4a7ced8d87601050834bb9cb581782ac0b5675869c2",
