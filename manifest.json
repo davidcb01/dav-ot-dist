@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.1023",
-  "updated_at": "2026-12-02T10:23:27",
-  "changelog": "Corrige botao de audio do topo (silenciar)",
+  "version": "15.25.261202.1132",
+  "updated_at": "2026-12-02T11:32:43",
+  "changelog": "Dav Coin (renomeado de Tibia Coin), canivetes na Store, Market com icone Dav Coin, painel de combate atualizado, outfits sem lag em HD, lista de outfits em blocos, barra do bestiary tracker",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -5662,12 +5662,12 @@
       "size": 447
     },
     "data/images/store/icon-tibiacoin.png": {
-      "sha256": "81acf794b48ea05a85d31947c63c156270df0b98bbcfaebf022a48e8c37b187c",
-      "size": 340
+      "sha256": "debf1cde935653d64fd89bf1c5cd1ca142af07ff2ed062c2a522f2561c4ec43d",
+      "size": 635
     },
     "data/images/store/icon-tibiacointransferable.png": {
-      "sha256": "64f1977c5347988fb3a41438328278e818e40fd5dc208d79da859d0aa8d08031",
-      "size": 352
+      "sha256": "debf1cde935653d64fd89bf1c5cd1ca142af07ff2ed062c2a522f2561c4ec43d",
+      "size": 635
     },
     "data/images/store/icon-tibiastore.png": {
       "sha256": "9f3cc5210739641f958fa167d90c5f1440398ddb3da485260c50ee115a47698e",
@@ -6121,6 +6121,10 @@
       "sha256": "13f9e498762657a75398431cc0f47205e0c1441282976759f5c4621f73a8f63a",
       "size": 3929
     },
+    "data/images/ui/davcoinstack.png": {
+      "sha256": "598380eb99b08e4fa21524e1f0e4bc9ec625c25780c1e928077e8a35c9bdf794",
+      "size": 2860
+    },
     "data/images/ui/ditherpattern.png": {
       "sha256": "89e54b84e9eece4aa9e42641513dc2fe49e10f6e3ec015db6238dbb903c43f93",
       "size": 2881
@@ -6430,8 +6434,8 @@
       "size": 310
     },
     "data/images/ui/tibiaCoin.png": {
-      "sha256": "81acf794b48ea05a85d31947c63c156270df0b98bbcfaebf022a48e8c37b187c",
-      "size": 340
+      "sha256": "debf1cde935653d64fd89bf1c5cd1ca142af07ff2ed062c2a522f2561c4ec43d",
+      "size": 635
     },
     "data/images/ui/top_bar_login.png": {
       "sha256": "39f98dee67b087ac0c1c0b2cb5dcdf747be00ffa09fcc651ac6dc43343878cad",
@@ -55262,8 +55266,8 @@
       "size": 1705
     },
     "modules/game_compendium/compendium.json": {
-      "sha256": "7aba9d72cbd2844e6330abf55c538f7d7ac72a54ca2a693e946e427a8c0ab66a",
-      "size": 268818
+      "sha256": "f63fb8b7402c6d31b8517aa7dc75c81ea3dea66bb5e58d9c36c471c0990aa2ce",
+      "size": 268788
     },
     "modules/game_compendium/game_compendium.css": {
       "sha256": "8da7d1ea60ce9f6c734ee9c990fd590053498930460c3be4d7708ffb4987e9dd",
@@ -55390,7 +55394,7 @@
       "size": 51
     },
     "modules/game_cyclopedia/cyclopedia_widgets.otui": {
-      "sha256": "a15015dbea38835d3c027f485a2243d52544d4e339107435b6eb0d264dbdc58e",
+      "sha256": "8dc85a5c10c72978f3eb81648d9a3a28903dfe430fd033d7fc508275e0b1e3a1",
       "size": 34249
     },
     "modules/game_cyclopedia/game_cyclopedia.lua": {
@@ -56170,7 +56174,7 @@
       "size": 2796
     },
     "modules/game_cyclopedia/tab/bestiary/bestiary.lua": {
-      "sha256": "1a52676cfd7943da80b0b50fef5970f1d82e77d0fdc91944e271e13153ad9c1f",
+      "sha256": "46ceb9b4396e2156b47d2218d991fc6dc9429f1ee81690477e73715edb67a4a2",
       "size": 46368
     },
     "modules/game_cyclopedia/tab/bestiary/bestiary.otui": {
@@ -56822,8 +56826,8 @@
       "size": 6749
     },
     "modules/game_inventory/inventory.lua": {
-      "sha256": "38b62c8ce3032fe43cd0d6cbd0d33814826d43bbbc60f67007f2c32b96cf76e2",
-      "size": 19171
+      "sha256": "d7d1d625a3dd68e4b7230096f18b4c10a4ceb191a55a91a719d7ecfdca2740d4",
+      "size": 19385
     },
     "modules/game_inventory/inventory.otmod": {
       "sha256": "cc0f3d4e1b65844378245656c76dcaae1352eb934f8ba71cbbcac4af45542f72",
@@ -56886,8 +56890,8 @@
       "size": 4164
     },
     "modules/game_market/t_market.lua": {
-      "sha256": "bc31835cf113948349ddbdd6cca6bbb4742303ca6374c17f3aa87f3f9e0ebee0",
-      "size": 92835
+      "sha256": "1094150ef8329348eb74966a7f812e6e9e72f4a891c01b7eff261c18cde0ab0d",
+      "size": 94560
     },
     "modules/game_market/t_market.otmod": {
       "sha256": "af7f625e15c259216977d9a0aebe24655ef8bc9a62b5e9d40bf5874f8095f03a",
@@ -57138,8 +57142,8 @@
       "size": 6103
     },
     "modules/game_outfit/outfit.lua": {
-      "sha256": "3391b3142726f94d5cbc46e29e00dde0937998cbdacb12abaeb7224655cdb2d5",
-      "size": 63615
+      "sha256": "98db0853e8d7e1f70b7f808a0e26f3d75c6770ba2373f43604a3aa7f5b87d946",
+      "size": 66294
     },
     "modules/game_outfit/outfit.otmod": {
       "sha256": "2c20b1c7879ae3d5022ebd1ad85574867b329373f52af3e403980759c9a7bed5",
@@ -57858,8 +57862,8 @@
       "size": 972
     },
     "modules/game_shop/game_shop.lua": {
-      "sha256": "106ba60797feab1e6e6c4e9e3814c6b7e4c9aaca54d65077937b0ea6ec3173e4",
-      "size": 25866
+      "sha256": "f77d2f6969643076a51979d86b9d91d88d453e32ecb68bf44b7830cd8f294373",
+      "size": 25864
     },
     "modules/game_shop/game_shop.otmod": {
       "sha256": "9e1ceb4e64f825957fb052deb1a2687a196e5752d8a9981142b55f8c99320495",
@@ -57874,8 +57878,8 @@
       "size": 651
     },
     "modules/game_shop/giftcoins.otui": {
-      "sha256": "02a062f9d6f6556fbf25eb4e36acbd78303d5a4f50cce3665b556b50955339ba",
-      "size": 3537
+      "sha256": "59404c4af4d0e10e413a233c3b2b8a49036290bc53db7d41616a4caf829e378b",
+      "size": 3529
     },
     "modules/game_shop/images/180_days.png": {
       "sha256": "227becc992bcc03a30ae618a17541f87794201c21b24a072c34f1775456a4a45",
@@ -57958,12 +57962,12 @@
       "size": 11792
     },
     "modules/game_shop/images/coin.png": {
-      "sha256": "a53afb5c9a6ef3ba65725d03debc18dc0fd4866db5f22e40fa2e100f8ef55afa",
-      "size": 532
+      "sha256": "debf1cde935653d64fd89bf1c5cd1ca142af07ff2ed062c2a522f2561c4ec43d",
+      "size": 635
     },
     "modules/game_shop/images/coin_second.png": {
-      "sha256": "64f1977c5347988fb3a41438328278e818e40fd5dc208d79da859d0aa8d08031",
-      "size": 352
+      "sha256": "debf1cde935653d64fd89bf1c5cd1ca142af07ff2ed062c2a522f2561c4ec43d",
+      "size": 635
     },
     "modules/game_shop/images/giftcoin.png": {
       "sha256": "55e19cbc49a653dbfacebfe1cc61f6bb2d1de38c76e8819a99321593f5db984d",
@@ -58094,8 +58098,8 @@
       "size": 10895
     },
     "modules/game_shop/serverSIDE/data/scripts/game_shop.lua": {
-      "sha256": "32fcccfa71861f8f93df585d7273cff9258833d7707fb21765bcc02aad759b2b",
-      "size": 142649
+      "sha256": "c855f23be52b7b2369a3934fb037cc3d0e3af4069784a25b167d96aad30f1120",
+      "size": 142647
     },
     "modules/game_shortcuts/shortcuts.lua": {
       "sha256": "2eade4433e80c6b2653e6c5ba17bece99e964b814a74988426a17016c4f86d7a",
@@ -58154,8 +58158,8 @@
       "size": 7079
     },
     "modules/game_stash/game_stash.lua": {
-      "sha256": "52b20a2238554e66e18c5886ad35bd71ba8cd8fad334388751aa37a92ddd8d39",
-      "size": 23608
+      "sha256": "6525610d32545a0f52628a7cd03bd8ca835dde4c892bf857a82ad3840ecafd2e",
+      "size": 23606
     },
     "modules/game_stash/game_stash.otmod": {
       "sha256": "edf66593258c901da011194cecefee7994ad06064c33b39e07bd4d545e47ec3d",
@@ -58166,16 +58170,16 @@
       "size": 4605
     },
     "modules/game_store/game_store.lua": {
-      "sha256": "c72e48c839b5083cf093a939ecaa38812d4e3f89a1283446cb829624f134423f",
-      "size": 55523
+      "sha256": "7187ac0137cfaaa6254aea23235c170603ccacb20196c174ad1e469e9cdcd526",
+      "size": 55521
     },
     "modules/game_store/game_store.otmod": {
       "sha256": "588e9544f3dcefaecdbbd963e89bfd8ff7d9684f6066d8c562d2730a23e5f430",
       "size": 326
     },
     "modules/game_store/game_store.otui": {
-      "sha256": "fa275bfd706f6511374fb2662c85d8d22deb612e42c1a4c0410e0b17a1c0606e",
-      "size": 11693
+      "sha256": "1c14cba3bd30c557bc0750103ffe0f326556e18ee21d39ac4ceb5a9bdc494ad8",
+      "size": 11691
     },
     "modules/game_store/images/button-featured-offers-left-highlight.png": {
       "sha256": "3c669e2382012af183597b1d381d07c2aa328d979e7fba27c7eaa11847d68acd",
@@ -58214,8 +58218,8 @@
       "size": 226
     },
     "modules/game_store/images/icon-tibiacointransferable.png": {
-      "sha256": "64f1977c5347988fb3a41438328278e818e40fd5dc208d79da859d0aa8d08031",
-      "size": 352
+      "sha256": "debf1cde935653d64fd89bf1c5cd1ca142af07ff2ed062c2a522f2561c4ec43d",
+      "size": 635
     },
     "modules/game_store/images/icon-trade.png": {
       "sha256": "ec3b367911d5bc14c2a47f6aad7ab93dd26657b3a3c7ff6ff0e0f4d1e7c815ef",
@@ -58598,8 +58602,8 @@
       "size": 1620
     },
     "modules/game_store/style/transferpoints.otui": {
-      "sha256": "e22b9d75f635f151e9c8bef532c6884aac720bb79dfaa1ca576ad8da78ae2610",
-      "size": 3082
+      "sha256": "2336eeb654b6f35c7e709fbef5fddb784ea870d0c2e1de4d007a3d2416032be9",
+      "size": 3074
     },
     "modules/game_store/style/ui.otui": {
       "sha256": "60edb313cdc8b9b568e6d02bd92b92dfba8f2b404cfbe0595bea4d01ef3c00a8",
@@ -59062,8 +59066,8 @@
       "size": 6116
     },
     "modules/gamelib/market.lua": {
-      "sha256": "ba11825534155b21476e520c3f683753800983817b96eaefea956da97ee54775",
-      "size": 4276
+      "sha256": "074477e22e9de1e7e9ec921587cfda591bd457b99819de5e2176f9738f19ad6c",
+      "size": 4274
     },
     "modules/gamelib/player.lua": {
       "sha256": "d983ace3c23828abe7a0aa8ae835909ef1604f3c5ad2b768cbb5206968692c12",
