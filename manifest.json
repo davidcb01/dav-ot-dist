@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.0005",
-  "updated_at": "2026-12-02T00:05:33",
-  "changelog": "Corrige personagem invisivel no HD (atlas), banner de skill, opcoes de graficos removidas",
+  "version": "15.25.261202.0801",
+  "updated_at": "2026-12-02T08:01:53",
+  "changelog": "Foco da busca na Cyclopedia e Store, Store atualiza apos compra, intensidade do realce de cor e nitidez do HD",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -54522,16 +54522,16 @@
       "size": 12797
     },
     "modules/client_options/data_options.lua": {
-      "sha256": "7e2fdd1735f02f4af58a77c24cd35345cb31c3c8668c18edf5915bf5c384e25d",
-      "size": 56757
+      "sha256": "95937fdae79cfc3d771bd018c0541e4861c21bae59f3414f4653e16f85c01d4b",
+      "size": 56795
     },
     "modules/client_options/keybins.lua": {
       "sha256": "c06044a627942c04d543ddcc8bec71091de6f17749bd4616fa72921a1a051c25",
       "size": 25217
     },
     "modules/client_options/options.lua": {
-      "sha256": "7fed341e87c9628e40814eb62bb64fa49e2fc527e3b2e8f7bd15ccb4defad8bf",
-      "size": 41116
+      "sha256": "9fd0fd3ef169170aedbb563fb450a42194b7d345d8ada050587750db036c929d",
+      "size": 40512
     },
     "modules/client_options/options.otmod": {
       "sha256": "68f1d4172249b63ce57412878e1fb2b63fa519bc2ae93dc8611f7980deba6832",
@@ -54566,8 +54566,8 @@
       "size": 5455
     },
     "modules/client_options/styles/graphics/graphics.otui": {
-      "sha256": "22058b8435326aa1b1ddcab3adf46c9168bf45733228a6a0bd5a6c35e6677d54",
-      "size": 2019
+      "sha256": "37a5a2f6b2f765511adad239fe8981c4d3878cfb0c819bb523002014d44b1f96",
+      "size": 2970
     },
     "modules/client_options/styles/interface/HUD.otui": {
       "sha256": "5f45c771dbbe8f39a10f0904e966fb4cd17629cdf986f8583e8a729468c40dd3",
@@ -55394,8 +55394,8 @@
       "size": 34249
     },
     "modules/game_cyclopedia/game_cyclopedia.lua": {
-      "sha256": "75554d9e358ee1bd873215e955e0519051317f1c3d377b72b149b7c54c4ba977",
-      "size": 19599
+      "sha256": "052b19b8ed78f0c9e1467a261cf4169cf3fc8ec20495197e447e768678ebadcd",
+      "size": 19441
     },
     "modules/game_cyclopedia/game_cyclopedia.otmod": {
       "sha256": "0c4fdfc9f69220eda71aec40a904fda673d870d8a255f43b459a656227cf888d",
@@ -57670,8 +57670,8 @@
       "size": 734
     },
     "modules/game_shaders/shaders.lua": {
-      "sha256": "5b2ae46bde0a2a7249151433e061b886cee527ce468d4e208f6b6182121d4cdb",
-      "size": 10912
+      "sha256": "186f905d491a694c108373940d9409b2e7e7255921ab45af2bf12c317984cf60",
+      "size": 11630
     },
     "modules/game_shaders/shaders.otmod": {
       "sha256": "74424289da55a116d1aba4a7ced8d87601050834bb9cb581782ac0b5675869c2",
@@ -57696,10 +57696,6 @@
     "modules/game_shaders/shaders/fragment/bloom.frag": {
       "sha256": "6b9561b56296880010b6c358881ea14e4b78769e48449919037d6b51b90432ea",
       "size": 327
-    },
-    "modules/game_shaders/shaders/fragment/color_enhance.frag": {
-      "sha256": "c0467695fa383374003d865372830cd1417f3183983bc958fbd35c8d506a82e1",
-      "size": 519
     },
     "modules/game_shaders/shaders/fragment/cyclopedia.frag": {
       "sha256": "14f837ac0afd794fa487c6c42a7febd4956427f432821d29c6f593ef81958994",
@@ -57729,10 +57725,6 @@
       "sha256": "d3c664d101312ebd3cc0e4fbcaeff188c327f33343161231a2f4729fa4ff3a3f",
       "size": 1048
     },
-    "modules/game_shaders/shaders/fragment/hd_cas_color.frag": {
-      "sha256": "988b16920bdacc8b831f7f4f54c4e9b4097298d16e969e22709a9d14a102565e",
-      "size": 1379
-    },
     "modules/game_shaders/shaders/fragment/heat.frag": {
       "sha256": "f48b3c935ed7ce1f071409c3308ccaa7e89e96e0e66aa6644135041eca1f50d4",
       "size": 1354
@@ -57756,6 +57748,66 @@
     "modules/game_shaders/shaders/fragment/pulse.frag": {
       "sha256": "36c786fc08274739ede5f0c2fc757766d2ee644f9b59250ce626d2da6a506308",
       "size": 709
+    },
+    "modules/game_shaders/shaders/fragment/q_color_c1.frag": {
+      "sha256": "09f6f39705a5045ff8a983276235d91c359add27ae05a5b5cc71b4f3428cdcdb",
+      "size": 499
+    },
+    "modules/game_shaders/shaders/fragment/q_color_c2.frag": {
+      "sha256": "0dfb650b12ef15e019b734967ce06bb93337ec6f7e5478e8bf52eac20a345399",
+      "size": 499
+    },
+    "modules/game_shaders/shaders/fragment/q_color_c3.frag": {
+      "sha256": "45bcbdfc83817183c878dcc7296627d90103829ecd9fb580148257faf7a9ff9f",
+      "size": 499
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s1.frag": {
+      "sha256": "507df856ea2a06969263bd66b31b9c954ea22dc5def920843018500530facec7",
+      "size": 1048
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s1_c1.frag": {
+      "sha256": "712ef35b8ca056d39cc9cd6c934f76a05a47b467e44fe34be0442eb544e0fac5",
+      "size": 1338
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s1_c2.frag": {
+      "sha256": "26879a3ffb860b9a6405793460747caaa3477e29c48a55d227b339afc57eeaf8",
+      "size": 1338
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s1_c3.frag": {
+      "sha256": "2a6ea1903a5e811c9a951e3b8c24b877f9482bbd6905048153d1d690710676fd",
+      "size": 1338
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s2.frag": {
+      "sha256": "d3c664d101312ebd3cc0e4fbcaeff188c327f33343161231a2f4729fa4ff3a3f",
+      "size": 1048
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s2_c1.frag": {
+      "sha256": "b73cb748ef77ddcc57172a927f41691881e9df13bcafdfebc9f377115ed49711",
+      "size": 1338
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s2_c2.frag": {
+      "sha256": "9a527b75fa8066aed5cd07fb51056a53307781b6c30973a7725f9cc200ac9d10",
+      "size": 1338
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s2_c3.frag": {
+      "sha256": "d01e0b313848a16cd3bcfec6d32064eeb1cfb86be72329565f5afbd34169cde1",
+      "size": 1338
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s3.frag": {
+      "sha256": "a871deb8f1399f00d628e086b2bde5e140817c50c0f9dc3fbf1044a935795731",
+      "size": 1048
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s3_c1.frag": {
+      "sha256": "bc0bc1b4b5af7a7e8dfd6f52cb4c91b32196eff4bf111b140d958eddd72dac42",
+      "size": 1338
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s3_c2.frag": {
+      "sha256": "fc60cf4d8abb797b93a30984c31e46cbb71a32d5f4194a001ea8921aa96b846b",
+      "size": 1338
+    },
+    "modules/game_shaders/shaders/fragment/q_hd_s3_c3.frag": {
+      "sha256": "7fb9a993a75b2cf76c72f9ebdc2c04806074b08627df998115a554d917b18ab7",
+      "size": 1338
     },
     "modules/game_shaders/shaders/fragment/radialblur.frag": {
       "sha256": "1921a6478e689d1423ff9d952f14431a43cef0a89be17e0968c877681d7f4801",
@@ -58114,8 +58166,8 @@
       "size": 4605
     },
     "modules/game_store/game_store.lua": {
-      "sha256": "293f7444e5e3a8b5a7089f0f8bd8e1b7f6258508fb32f474e33cde795df0b29e",
-      "size": 56280
+      "sha256": "c72e48c839b5083cf093a939ecaa38812d4e3f89a1283446cb829624f134423f",
+      "size": 55523
     },
     "modules/game_store/game_store.otmod": {
       "sha256": "588e9544f3dcefaecdbbd963e89bfd8ff7d9684f6066d8c562d2730a23e5f430",
