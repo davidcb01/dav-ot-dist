@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2010",
-  "updated_at": "2026-12-02T20:10:34",
-  "changelog": "Bestiary Tracker novo (barra, tooltips, icones maiores), voltar do tracker para a categoria, Cyclopedia e Store abrem na tela inicial, contador de flechas na quiver, Prey maior com criaturas maiores",
+  "version": "15.25.261202.2029",
+  "updated_at": "2026-12-02T20:29:59",
+  "changelog": "Launcher 1.3.2: nova tela inicial com o logo DavOT",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -59154,7 +59154,7 @@
       "size": 964
     }
   },
-  "launcher_version": "1.3.1",
-  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.1/DavOTLauncher.exe",
-  "launcher_sha256": "768484fb16abb8ea5fbf06010a0c85461f2d152cf41f414ff98f3aec8f7951a9"
+  "launcher_version": "1.3.2",
+  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.2/DavOTLauncher.exe",
+  "launcher_sha256": "20da208c0f69466c0a08cc1a1530c106f46b4effc6627e1fbfae3f2912b23f43"
 }
