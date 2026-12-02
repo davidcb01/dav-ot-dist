@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2034",
-  "updated_at": "2026-12-02T20:34:35",
-  "changelog": "Launcher 1.3.3: corrige o loop ao se atualizar",
+  "version": "15.25.261202.2039",
+  "updated_at": "2026-12-02T20:39:03",
+  "changelog": "Launcher 1.3.4: teste do auto-update",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -59154,7 +59154,7 @@
       "size": 964
     }
   },
-  "launcher_version": "1.3.3",
-  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.3/DavOTLauncher.exe",
-  "launcher_sha256": "6b494693c5d3f4de4a16665c9f3c399526c76120c4576c3c7d458652d7fdbb21"
+  "launcher_version": "1.3.4",
+  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.4/DavOTLauncher.exe",
+  "launcher_sha256": "947a537197bf4c9e8e9c3ccb7124e0ab00b4082c284e5bbe7157f19c6f2f642d"
 }
