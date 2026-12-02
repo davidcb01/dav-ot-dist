@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261201.2253",
-  "updated_at": "2026-12-01T22:53:12",
-  "changelog": "Corrige char invisivel no login, botao Store e botoes no novo estilo, Cyclopedia",
+  "version": "15.25.261201.2257",
+  "updated_at": "2026-12-01T22:57:40",
+  "changelog": "Botoes e botao Store de volta ao visual padrao",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -10014,8 +10014,8 @@
       "size": 1268
     },
     "data/styles/10-buttons.otui": {
-      "sha256": "a6530823726edd3accbf4103a1c40a8b0ef0c9551d88acecbcb9fceb5dab8855",
-      "size": 4882
+      "sha256": "ede0e41aaa456a3971d36cb81d89b043527deddaf973d24ecf5b2c6aa18fe794",
+      "size": 4849
     },
     "data/styles/10-checkboxes.otui": {
       "sha256": "d8491c4f6ea478d0dc1e915ed7c9bcded013dde0da746ec6e81644476feb19d3",
@@ -10106,8 +10106,8 @@
       "size": 1190
     },
     "data/styles/20-topmenu.otui": {
-      "sha256": "09dc4f339cafdb2eab0ab5a31e9d14153e332684c8a00259aadece233e4849d0",
-      "size": 3464
+      "sha256": "880a816613f84df34278d446d86bb7f20e8c8dc2ee3bc075cbcbe3904502e8b3",
+      "size": 3173
     },
     "data/styles/30-calendar.otui": {
       "sha256": "a98e87c4249b71e4823de78bb3103e1eb89793ebbc9f9b52262e80e78560b812",
@@ -56866,8 +56866,8 @@
       "size": 2144
     },
     "modules/game_mainpanel/mainpanel.lua": {
-      "sha256": "b16393c9b7634e5044bd9e11900b850db4dc23b0e7b45de90b9a64f3daf2eb0b",
-      "size": 20292
+      "sha256": "8dddcd7926a5d0bd2daf0e922d84584ad75c14ab4cd617fdd4725156b43fca20",
+      "size": 20299
     },
     "modules/game_mainpanel/mainpanel.otmod": {
       "sha256": "cfe01099470a326ba86d7749af0c4d5929d4a3fb4ae60eaaae51be6e6081032e",
