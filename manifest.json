@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.1132",
-  "updated_at": "2026-12-02T11:32:43",
-  "changelog": "Dav Coin (renomeado de Tibia Coin), canivetes na Store, Market com icone Dav Coin, painel de combate atualizado, outfits sem lag em HD, lista de outfits em blocos, barra do bestiary tracker",
+  "version": "15.25.261202.1156",
+  "updated_at": "2026-12-02T11:56:28",
+  "changelog": "HD removido das opcoes, painel de combate corrigido com Market/Supply Stash abertos",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -54526,16 +54526,16 @@
       "size": 12797
     },
     "modules/client_options/data_options.lua": {
-      "sha256": "95937fdae79cfc3d771bd018c0541e4861c21bae59f3414f4653e16f85c01d4b",
-      "size": 56795
+      "sha256": "fb31181491613ccb6029b0646a6b6b055bb76639b8b03914e5baecfc9b70b50b",
+      "size": 56829
     },
     "modules/client_options/keybins.lua": {
       "sha256": "c06044a627942c04d543ddcc8bec71091de6f17749bd4616fa72921a1a051c25",
       "size": 25217
     },
     "modules/client_options/options.lua": {
-      "sha256": "ca1ff08075f6461432b79799e37199827cff378a1d594f059d48e0f9d2168d83",
-      "size": 40811
+      "sha256": "481f9b52179d9647ecd6b9e359cbf96ac7773df7a74fe51b0f002551d07f695f",
+      "size": 40805
     },
     "modules/client_options/options.otmod": {
       "sha256": "68f1d4172249b63ce57412878e1fb2b63fa519bc2ae93dc8611f7980deba6832",
@@ -54570,8 +54570,8 @@
       "size": 5455
     },
     "modules/client_options/styles/graphics/graphics.otui": {
-      "sha256": "37a5a2f6b2f765511adad239fe8981c4d3878cfb0c819bb523002014d44b1f96",
-      "size": 2970
+      "sha256": "8640cea304d224b5bf12479bb753385684c3ea8edc05d119490149516fd6abe1",
+      "size": 2988
     },
     "modules/client_options/styles/interface/HUD.otui": {
       "sha256": "5f45c771dbbe8f39a10f0904e966fb4cd17629cdf986f8583e8a729468c40dd3",
@@ -56826,16 +56826,16 @@
       "size": 6749
     },
     "modules/game_inventory/inventory.lua": {
-      "sha256": "d7d1d625a3dd68e4b7230096f18b4c10a4ceb191a55a91a719d7ecfdca2740d4",
-      "size": 19385
+      "sha256": "0aecfe3e96a4c8b3674be184b99bad850e7305ced8eb9551ca6acb51a90c861b",
+      "size": 19730
     },
     "modules/game_inventory/inventory.otmod": {
       "sha256": "cc0f3d4e1b65844378245656c76dcaae1352eb934f8ba71cbbcac4af45542f72",
       "size": 311
     },
     "modules/game_inventory/inventory.otui": {
-      "sha256": "a217c6561bf77117aaa03c4f15d693580b45194e5999f9fb32162a38a4009177",
-      "size": 14517
+      "sha256": "75ca7775c8ca80a7040d6f77d772bf99170bfe6f59a98705d79f2e8858fca53d",
+      "size": 15185
     },
     "modules/game_joystick/joystick.lua": {
       "sha256": "1a8060943716827b0de533ea4c25ce4219f798e4f3c62e81f7419acecf2de101",
@@ -57142,8 +57142,8 @@
       "size": 6103
     },
     "modules/game_outfit/outfit.lua": {
-      "sha256": "98db0853e8d7e1f70b7f808a0e26f3d75c6770ba2373f43604a3aa7f5b87d946",
-      "size": 66294
+      "sha256": "8be373c7b9e9dacbd00d514ffe767b5ee64012dbf7973e41fb1d76cd3326c706",
+      "size": 65359
     },
     "modules/game_outfit/outfit.otmod": {
       "sha256": "2c20b1c7879ae3d5022ebd1ad85574867b329373f52af3e403980759c9a7bed5",
