@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.1000",
-  "updated_at": "2026-12-02T10:00:43",
-  "changelog": "Corrige boneco invisivel/piscando ao logar e andar (cliente), GOD nascendo invisivel",
+  "version": "15.25.261202.1016",
+  "updated_at": "2026-12-02T10:16:30",
+  "changelog": "Create Account abre o site, titulo sem DEBUG MODE, botao de audio, correcoes do boneco",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -18,7 +18,7 @@
       "size": 6462
     },
     "otclient.exe": {
-      "sha256": "ff130a92baad0b0dc9a6f08d889b72011a2c68d75efc17ce88b5cc9c27c1a75d",
+      "sha256": "4211949f74fdf9050eb6186affd9c74912f09fb542cb42cdb0f95c43925d2fd6",
       "size": 23353856
     },
     "data/minimap_default.otmm": {
@@ -54498,8 +54498,8 @@
       "size": 466
     },
     "modules/client_entergame/entergame.otui": {
-      "sha256": "0646804892eed126990d3b96ee86926a0046741a274410a46785e2fa83a829bd",
-      "size": 10104
+      "sha256": "7c70389580f5d27abee6683eaac48c9cdf1d0eb4551ab24c1faa76541a64852f",
+      "size": 10200
     },
     "modules/client_entergame/waitinglist.otui": {
       "sha256": "ecd3b34f502efa45949f0ca9f6ab20dd0c22694cd105d58ad71e41fa05a970cc",
@@ -54530,8 +54530,8 @@
       "size": 25217
     },
     "modules/client_options/options.lua": {
-      "sha256": "9fd0fd3ef169170aedbb563fb450a42194b7d345d8ada050587750db036c929d",
-      "size": 40512
+      "sha256": "024d479ece5776809a95c51dc52b8fc63d60bf82e0a3e22da04f91eac51bdc83",
+      "size": 40817
     },
     "modules/client_options/options.otmod": {
       "sha256": "68f1d4172249b63ce57412878e1fb2b63fa519bc2ae93dc8611f7980deba6832",
