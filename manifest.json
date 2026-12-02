@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.0801",
-  "updated_at": "2026-12-02T08:01:53",
-  "changelog": "Foco da busca na Cyclopedia e Store, Store atualiza apos compra, intensidade do realce de cor e nitidez do HD",
+  "version": "15.25.261202.0831",
+  "updated_at": "2026-12-02T08:31:50",
+  "changelog": "Foco da busca na Cyclopedia (sobe a arvore) e nitidez do HD com niveis mais distintos",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -55394,8 +55394,8 @@
       "size": 34249
     },
     "modules/game_cyclopedia/game_cyclopedia.lua": {
-      "sha256": "052b19b8ed78f0c9e1467a261cf4169cf3fc8ec20495197e447e768678ebadcd",
-      "size": 19441
+      "sha256": "f2f3d775bfb618a318e5146ac58d64a74a4f97e307d37aff9185b650c1c89d93",
+      "size": 19827
     },
     "modules/game_cyclopedia/game_cyclopedia.otmod": {
       "sha256": "0c4fdfc9f69220eda71aec40a904fda673d870d8a255f43b459a656227cf888d",
@@ -57762,52 +57762,52 @@
       "size": 499
     },
     "modules/game_shaders/shaders/fragment/q_hd_s1.frag": {
-      "sha256": "507df856ea2a06969263bd66b31b9c954ea22dc5def920843018500530facec7",
-      "size": 1048
+      "sha256": "9c3d8fd4795bc206932c00cbe8c74bb847ed9a8ed0b497a73ca60e1f8d0f8a84",
+      "size": 1136
     },
     "modules/game_shaders/shaders/fragment/q_hd_s1_c1.frag": {
-      "sha256": "712ef35b8ca056d39cc9cd6c934f76a05a47b467e44fe34be0442eb544e0fac5",
-      "size": 1338
+      "sha256": "e3ae36a36fdbad7502b3a4a311e99299ba0acd6695a699ecd551f00b4c384f29",
+      "size": 1426
     },
     "modules/game_shaders/shaders/fragment/q_hd_s1_c2.frag": {
-      "sha256": "26879a3ffb860b9a6405793460747caaa3477e29c48a55d227b339afc57eeaf8",
-      "size": 1338
+      "sha256": "7fa3cb8f3d500168fcbe2456d995f73a121bf7ccc88544d14eff20899b083bb2",
+      "size": 1426
     },
     "modules/game_shaders/shaders/fragment/q_hd_s1_c3.frag": {
-      "sha256": "2a6ea1903a5e811c9a951e3b8c24b877f9482bbd6905048153d1d690710676fd",
-      "size": 1338
+      "sha256": "77c24c269ee93fb5ba53f8daf52413478af3c2c0165da9c4f8fa5f2a620ff330",
+      "size": 1426
     },
     "modules/game_shaders/shaders/fragment/q_hd_s2.frag": {
-      "sha256": "d3c664d101312ebd3cc0e4fbcaeff188c327f33343161231a2f4729fa4ff3a3f",
-      "size": 1048
+      "sha256": "2ac29ce7ac3970a8b95222da3c5437cd1e6d078789a3adbb4fb5f927574b7337",
+      "size": 1137
     },
     "modules/game_shaders/shaders/fragment/q_hd_s2_c1.frag": {
-      "sha256": "b73cb748ef77ddcc57172a927f41691881e9df13bcafdfebc9f377115ed49711",
-      "size": 1338
+      "sha256": "20caf44d8e7d9caad372baa11fe93fc8f94c0059684585b29bb578ddc6b073d5",
+      "size": 1427
     },
     "modules/game_shaders/shaders/fragment/q_hd_s2_c2.frag": {
-      "sha256": "9a527b75fa8066aed5cd07fb51056a53307781b6c30973a7725f9cc200ac9d10",
-      "size": 1338
+      "sha256": "410ef5cfaf4c39d8e7984c1ffbff67dc3cdb8b1101ea0c2f3048ad296c807308",
+      "size": 1427
     },
     "modules/game_shaders/shaders/fragment/q_hd_s2_c3.frag": {
-      "sha256": "d01e0b313848a16cd3bcfec6d32064eeb1cfb86be72329565f5afbd34169cde1",
-      "size": 1338
+      "sha256": "f9b045f8f340e06f8474ea7ef4b0e215a67d1373d0d6a3deff2ef88c2f8f6d24",
+      "size": 1427
     },
     "modules/game_shaders/shaders/fragment/q_hd_s3.frag": {
-      "sha256": "a871deb8f1399f00d628e086b2bde5e140817c50c0f9dc3fbf1044a935795731",
-      "size": 1048
+      "sha256": "87f8069c7161fc1780401c5ff602a9a05271a009fa43218aa47f99b407f36508",
+      "size": 1137
     },
     "modules/game_shaders/shaders/fragment/q_hd_s3_c1.frag": {
-      "sha256": "bc0bc1b4b5af7a7e8dfd6f52cb4c91b32196eff4bf111b140d958eddd72dac42",
-      "size": 1338
+      "sha256": "3f49913604aa10dba8294c7c2b18e46ca1263f0e6a905218c63dd5a956cbf538",
+      "size": 1427
     },
     "modules/game_shaders/shaders/fragment/q_hd_s3_c2.frag": {
-      "sha256": "fc60cf4d8abb797b93a30984c31e46cbb71a32d5f4194a001ea8921aa96b846b",
-      "size": 1338
+      "sha256": "5d4e214aea689e2a7f8cb20120eee88c0af858d188a737f0be1df71be080af39",
+      "size": 1427
     },
     "modules/game_shaders/shaders/fragment/q_hd_s3_c3.frag": {
-      "sha256": "7fb9a993a75b2cf76c72f9ebdc2c04806074b08627df998115a554d917b18ab7",
-      "size": 1338
+      "sha256": "5bd2cb6a62bffe0f1a8e7e4075fefc25ef5b4fe4a9b116b1f6f2c704fe46fb28",
+      "size": 1427
     },
     "modules/game_shaders/shaders/fragment/radialblur.frag": {
       "sha256": "1921a6478e689d1423ff9d952f14431a43cef0a89be17e0968c877681d7f4801",
