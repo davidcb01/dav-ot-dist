@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.1335",
-  "updated_at": "2026-12-02T13:35:04",
-  "changelog": "Action bar: aneis/amuletos que trocam de sprite (stealth ring) agora desequipam pelo botao",
+  "version": "15.25.261202.1338",
+  "updated_at": "2026-12-02T13:38:59",
+  "changelog": "Bestiary/Bosstiary Tracker: posicao e estado agora ficam salvos",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -55398,8 +55398,8 @@
       "size": 34249
     },
     "modules/game_cyclopedia/game_cyclopedia.lua": {
-      "sha256": "f2f3d775bfb618a318e5146ac58d64a74a4f97e307d37aff9185b650c1c89d93",
-      "size": 19827
+      "sha256": "1a44d108cddc183378f4c99cbbd50d8e6ce9ef6d4350598c71061b3e1f5fe9c2",
+      "size": 19959
     },
     "modules/game_cyclopedia/game_cyclopedia.otmod": {
       "sha256": "0c4fdfc9f69220eda71aec40a904fda673d870d8a255f43b459a656227cf888d",
