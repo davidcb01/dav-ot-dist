@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261201.2327",
-  "updated_at": "2026-12-01T23:27:21",
-  "changelog": "Remove recarga de antialias no login (causava crash)",
+  "version": "15.25.261201.2334",
+  "updated_at": "2026-12-01T23:34:57",
+  "changelog": "Remove HD Pixel, realce de cor para todos os modos, botoes e textos da Store corrigidos",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -54522,16 +54522,16 @@
       "size": 12797
     },
     "modules/client_options/data_options.lua": {
-      "sha256": "27bbe01441545cf0116f8bd0c23cac943f2f1c1213f017bc09caa17b5f9691e6",
-      "size": 57559
+      "sha256": "a738b0ecc93830abab05fa142edd6df91a91545785e91a393fd2f3829c476f80",
+      "size": 56756
     },
     "modules/client_options/keybins.lua": {
       "sha256": "c06044a627942c04d543ddcc8bec71091de6f17749bd4616fa72921a1a051c25",
       "size": 25217
     },
     "modules/client_options/options.lua": {
-      "sha256": "fcb9677b82d705c65a030590cb2c83a864b0c28e8b042f3ad80e2b0cb44177a1",
-      "size": 41582
+      "sha256": "7fed341e87c9628e40814eb62bb64fa49e2fc527e3b2e8f7bd15ccb4defad8bf",
+      "size": 41116
     },
     "modules/client_options/options.otmod": {
       "sha256": "68f1d4172249b63ce57412878e1fb2b63fa519bc2ae93dc8611f7980deba6832",
@@ -54566,8 +54566,8 @@
       "size": 5455
     },
     "modules/client_options/styles/graphics/graphics.otui": {
-      "sha256": "92aefad31905f257d2f2bfea461be7e3957dc06bd868dcb4f2be7e41a529694d",
-      "size": 3746
+      "sha256": "5a9bfceeec660091cc1aed058e782b9260f5da1eabc87539be56cc5ccec68d61",
+      "size": 3295
     },
     "modules/client_options/styles/interface/HUD.otui": {
       "sha256": "5f45c771dbbe8f39a10f0904e966fb4cd17629cdf986f8583e8a729468c40dd3",
@@ -54806,8 +54806,8 @@
       "size": 583
     },
     "modules/corelib/ui/uimessagebox.lua": {
-      "sha256": "e883db97b473be8402418a8807eb76ff30385c6bbf27d57eb9b2b1f5d352a7b5",
-      "size": 7501
+      "sha256": "1808ae55df20ed6295f65fbef4330dfc6db5590255cb6e632d0dcf6ea614af85",
+      "size": 7693
     },
     "modules/corelib/ui/uiminiwindow.lua": {
       "sha256": "0762b16e1c1a27c19c0b9b6a6d2ea7c6239f0e5462d33800069de58af2b6b380",
@@ -57670,8 +57670,8 @@
       "size": 734
     },
     "modules/game_shaders/shaders.lua": {
-      "sha256": "e88b1c31313f5047c53f4a7fff3d0dcd2d2c0180248982d36b31f0a152d603b8",
-      "size": 11460
+      "sha256": "5b2ae46bde0a2a7249151433e061b886cee527ce468d4e208f6b6182121d4cdb",
+      "size": 10912
     },
     "modules/game_shaders/shaders.otmod": {
       "sha256": "74424289da55a116d1aba4a7ced8d87601050834bb9cb581782ac0b5675869c2",
@@ -57696,6 +57696,10 @@
     "modules/game_shaders/shaders/fragment/bloom.frag": {
       "sha256": "6b9561b56296880010b6c358881ea14e4b78769e48449919037d6b51b90432ea",
       "size": 327
+    },
+    "modules/game_shaders/shaders/fragment/color_enhance.frag": {
+      "sha256": "c0467695fa383374003d865372830cd1417f3183983bc958fbd35c8d506a82e1",
+      "size": 519
     },
     "modules/game_shaders/shaders/fragment/cyclopedia.frag": {
       "sha256": "14f837ac0afd794fa487c6c42a7febd4956427f432821d29c6f593ef81958994",
@@ -57725,29 +57729,9 @@
       "sha256": "d3c664d101312ebd3cc0e4fbcaeff188c327f33343161231a2f4729fa4ff3a3f",
       "size": 1048
     },
-    "modules/game_shaders/shaders/fragment/hd_pixel_1.frag": {
-      "sha256": "8c2397b42d35f09fd28a579e05ba4671418d477b526b1429d35be12e6300daf6",
-      "size": 2670
-    },
-    "modules/game_shaders/shaders/fragment/hd_pixel_1_color.frag": {
-      "sha256": "a79957719a66d9869a630dc98d77b9df3b098bf86bda7c1f82a3ebadccf44d57",
-      "size": 2678
-    },
-    "modules/game_shaders/shaders/fragment/hd_pixel_2.frag": {
-      "sha256": "6b6fdabcd8b57ccffcfbe244c5a26991638161cc6af124c739383c307fe0dd93",
-      "size": 2670
-    },
-    "modules/game_shaders/shaders/fragment/hd_pixel_2_color.frag": {
-      "sha256": "fc275115488acd6b898f5d8046b4227903bb8576a3063745d0ebb19df1221b8e",
-      "size": 2678
-    },
-    "modules/game_shaders/shaders/fragment/hd_pixel_3.frag": {
-      "sha256": "c75ea8c02370da66e0b65f9a79f167f65b39e4676a0608845908576a72455279",
-      "size": 2670
-    },
-    "modules/game_shaders/shaders/fragment/hd_pixel_3_color.frag": {
-      "sha256": "d9ef180972c52e90979d671cadd8dbac305b4e59e6f3cfd9275e7b512dddcdff",
-      "size": 2678
+    "modules/game_shaders/shaders/fragment/hd_cas_color.frag": {
+      "sha256": "988b16920bdacc8b831f7f4f54c4e9b4097298d16e969e22709a9d14a102565e",
+      "size": 1379
     },
     "modules/game_shaders/shaders/fragment/heat.frag": {
       "sha256": "f48b3c935ed7ce1f071409c3308ccaa7e89e96e0e66aa6644135041eca1f50d4",
@@ -58130,8 +58114,8 @@
       "size": 4605
     },
     "modules/game_store/game_store.lua": {
-      "sha256": "f33b772afb8bcb1d8a7f24195d21ac9a63f7d6ed3fad95bca640b383947e543f",
-      "size": 55984
+      "sha256": "293f7444e5e3a8b5a7089f0f8bd8e1b7f6258508fb32f474e33cde795df0b29e",
+      "size": 56280
     },
     "modules/game_store/game_store.otmod": {
       "sha256": "588e9544f3dcefaecdbbd963e89bfd8ff7d9684f6066d8c562d2730a23e5f430",
@@ -58566,8 +58550,8 @@
       "size": 3082
     },
     "modules/game_store/style/ui.otui": {
-      "sha256": "3b52bd011628fc8d060b50a0dc03067abc5f072d8e521745ce0bbd95585853fb",
-      "size": 7505
+      "sha256": "60edb313cdc8b9b568e6d02bd92b92dfba8f2b404cfbe0595bea4d01ef3c00a8",
+      "size": 7891
     },
     "modules/game_taskboard/tasks.lua": {
       "sha256": "962f43945c94496cc557dda9b57dc62f33878cec8f7efb38f912c5175df40f4d",
