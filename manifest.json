@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261201.2143",
-  "updated_at": "2026-12-01T21:43:14",
-  "changelog": "Launcher 1.3.1, tela de login e selecao de personagens novas, nome DavOT/Davoria, correcao do travamento da tela de login",
+  "version": "15.25.261201.2208",
+  "updated_at": "2026-12-01T22:08:18",
+  "changelog": "Tela de selecao de personagem: Enter faz login e setas navegam na lista",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -54470,8 +54470,8 @@
       "size": 2782
     },
     "modules/client_entergame/characterlist.lua": {
-      "sha256": "82105867ff9a3d05b01e75f181444505253f413912d9b5f784df284388278c9b",
-      "size": 38482
+      "sha256": "0e4485d3333ee4e1d8f247e76fa103eb28aea72a6377c74f8d5c08531c8d2bca",
+      "size": 39615
     },
     "modules/client_entergame/characterlist.otui": {
       "sha256": "10a7f1e4ceef271f642b3d83b1ceb7313a47a77241f4f983d4ba4f8134a9d05d",
