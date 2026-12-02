@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.1546",
-  "updated_at": "2026-12-02T15:46:25",
-  "changelog": "Market Dav Coin (venda, numero), Show in Market em qualquer item, outfit (only mine, Ctrl+R mounts, cores), status do servidor no login",
+  "version": "15.25.261202.1646",
+  "updated_at": "2026-12-02T16:46:37",
+  "changelog": "Market (numeros maiores, venda Dav Coin, abre na tela inicial, busca focada, Show in Market no locker), outfit (preview mount, Movement, lista sem travar), depot fecha ao afastar, janela de container no painel livre",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -18,8 +18,8 @@
       "size": 6462
     },
     "otclient.exe": {
-      "sha256": "4211949f74fdf9050eb6186affd9c74912f09fb542cb42cdb0f95c43925d2fd6",
-      "size": 23353856
+      "sha256": "1464c093aa54a57c97429931ef6f7ff061c18a42921fb73bca6d6f598ccf761d",
+      "size": 23361024
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -10142,8 +10142,8 @@
       "size": 68
     },
     "data/styles/40-outfitwindow.otui": {
-      "sha256": "b3673a2dde46f450933a67c9d37861dd7d1ef6c820a55cac24bbaeec0b650fd8",
-      "size": 22648
+      "sha256": "9d55e880594c3a4e7d2a619ceabcae02f4f9695bcb74c82631154260c3cfa0bc",
+      "size": 22699
     },
     "data/styles/41-treeview.otui": {
       "sha256": "27dba8a21acb28393f4a8d1831af4565711daece8a30eecdc65f94a1c699ad8f",
@@ -55358,8 +55358,8 @@
       "size": 4842
     },
     "modules/game_containers/containers.lua": {
-      "sha256": "57a487e3e50d2b1970a619e165537956e2eeb632aa05c5ffd979cc46180d6e75",
-      "size": 65830
+      "sha256": "98abb6c1160ac7d2cb409e9eb8a5a6aa550ee75573b5bbe77cae83cc971d5e25",
+      "size": 69141
     },
     "modules/game_containers/containers.otmod": {
       "sha256": "24f4e0df67e2e4d1f468355256ac6bab7ba6da35df45c93f8376e7d7f7b93e9a",
@@ -56362,8 +56362,8 @@
       "size": 205
     },
     "modules/game_globalhotkeys/globalhotkeys.lua": {
-      "sha256": "d513e222aa743c599e90c523fb8b8d0871ea7839dc3b7f8c1d47a58dacf0afd8",
-      "size": 13951
+      "sha256": "c3de362a97400517dc89fe415e79cdb881acab8f19aef988be7bf69ca03b6fe5",
+      "size": 14133
     },
     "modules/game_globalhotkeys/globalhotkeys.otmod": {
       "sha256": "9c46231fc0bd35542c51a63f05b1acb3f040220163f42b7b71cf9f97f79b8267",
@@ -56794,8 +56794,8 @@
       "size": 10415
     },
     "modules/game_interface/gameinterface.lua": {
-      "sha256": "2ffd328c31712c845c25b6d377355bffd2b8083b28c20d6cbca0beeea1f684fc",
-      "size": 97368
+      "sha256": "aebb4d781a6607788c1708cbb9d67432a4ff8fbc90a3a861457c3b23d83312f0",
+      "size": 98322
     },
     "modules/game_interface/gameinterface.otui": {
       "sha256": "a8ecc18b1ddd7db5993ccc517cbbf617e0399c760a8e51eb0f43961dc000c6e4",
@@ -56890,8 +56890,8 @@
       "size": 4343
     },
     "modules/game_market/t_market.lua": {
-      "sha256": "2a4edbd17339e51ade2422740e2fa2b5c80cb519eda301fd9d989a6bd34ee68c",
-      "size": 95088
+      "sha256": "910d02274d54a18b53778c908af43675a02c6f8e1d9c47b71f4d0420f4f92517",
+      "size": 98581
     },
     "modules/game_market/t_market.otmod": {
       "sha256": "af7f625e15c259216977d9a0aebe24655ef8bc9a62b5e9d40bf5874f8095f03a",
@@ -57142,8 +57142,8 @@
       "size": 6103
     },
     "modules/game_outfit/outfit.lua": {
-      "sha256": "c2468bb4c97e5917a0c9ebb82a9ed22583c3175eed2ddb93b9e57da5018cf1f9",
-      "size": 67699
+      "sha256": "533331114500e1718a19bd70fc6e69ffe41c82f1f89658e3e1747ac1ec1f3f79",
+      "size": 70394
     },
     "modules/game_outfit/outfit.otmod": {
       "sha256": "2c20b1c7879ae3d5022ebd1ad85574867b329373f52af3e403980759c9a7bed5",
