@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.1646",
-  "updated_at": "2026-12-02T16:46:37",
-  "changelog": "Market (numeros maiores, venda Dav Coin, abre na tela inicial, busca focada, Show in Market no locker), outfit (preview mount, Movement, lista sem travar), depot fecha ao afastar, janela de container no painel livre",
+  "version": "15.25.261202.2010",
+  "updated_at": "2026-12-02T20:10:34",
+  "changelog": "Bestiary Tracker novo (barra, tooltips, icones maiores), voltar do tracker para a categoria, Cyclopedia e Store abrem na tela inicial, contador de flechas na quiver, Prey maior com criaturas maiores",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -18,8 +18,8 @@
       "size": 6462
     },
     "otclient.exe": {
-      "sha256": "1464c093aa54a57c97429931ef6f7ff061c18a42921fb73bca6d6f598ccf761d",
-      "size": 23361024
+      "sha256": "c7fea7d435af0a36bfd53a6ee0a14e6af1f00738c43d743d9962e7ba483f37d7",
+      "size": 23372800
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -55394,12 +55394,12 @@
       "size": 51
     },
     "modules/game_cyclopedia/cyclopedia_widgets.otui": {
-      "sha256": "e52d702857746abbaa206c52e5da920ed5fc92588d1afca3f0fe4c92e3bfff5a",
-      "size": 34263
+      "sha256": "79c3476f5eb4f43e9ccf7bbcbc01c465827a01c09ff5930367d8f2e6e9ff4a70",
+      "size": 36421
     },
     "modules/game_cyclopedia/game_cyclopedia.lua": {
-      "sha256": "1a44d108cddc183378f4c99cbbd50d8e6ce9ef6d4350598c71061b3e1f5fe9c2",
-      "size": 19959
+      "sha256": "c6d910dfaf905300adaeddbf981cad1f13595685a8460519ae3f5ca47acf337b",
+      "size": 20096
     },
     "modules/game_cyclopedia/game_cyclopedia.otmod": {
       "sha256": "0c4fdfc9f69220eda71aec40a904fda673d870d8a255f43b459a656227cf888d",
@@ -56174,12 +56174,12 @@
       "size": 2796
     },
     "modules/game_cyclopedia/tab/bestiary/bestiary.lua": {
-      "sha256": "46ceb9b4396e2156b47d2218d991fc6dc9429f1ee81690477e73715edb67a4a2",
-      "size": 46368
+      "sha256": "b3744b9a91583107e9de0801bdd6750b93f2ee6694d2d42556005c9eec2db644",
+      "size": 51514
     },
     "modules/game_cyclopedia/tab/bestiary/bestiary.otui": {
-      "sha256": "cea37e9efa345dbfdcdcbc3eb9dd943b4afd60faf1f77cc234950a06d9df1b93",
-      "size": 17506
+      "sha256": "c596159d993ca710214c98870ac5a62936c71427cd5420b71d07deb9ccb0d983",
+      "size": 18211
     },
     "modules/game_cyclopedia/tab/boss_slots/boss_slots.lua": {
       "sha256": "062ca060d4018b39d27cd7f5e075d2f9d36fffb93e190cf87ab6296900f4eb94",
@@ -57246,8 +57246,8 @@
       "size": 331
     },
     "modules/game_prey/prey.otui": {
-      "sha256": "cdcaf3292c38ce75a813346f82ec2e04b8de8917f7bbc4940b4a2f874f2db859",
-      "size": 19713
+      "sha256": "6985b011683dc1ee2c5826270712274b887987a8883aa8792c21472d15d0b615",
+      "size": 19903
     },
     "modules/game_proficiency/const.lua": {
       "sha256": "5ec7bd8f1dba6f4e1fb07c8133e51a48f04ccf121d119890f656ca51b1d5254e",
@@ -58170,8 +58170,8 @@
       "size": 4605
     },
     "modules/game_store/game_store.lua": {
-      "sha256": "7187ac0137cfaaa6254aea23235c170603ccacb20196c174ad1e469e9cdcd526",
-      "size": 55521
+      "sha256": "8c54cc191b4886ea181c40182ed95f7231556050d66940578f8a9f744781f3d9",
+      "size": 56128
     },
     "modules/game_store/game_store.otmod": {
       "sha256": "588e9544f3dcefaecdbbd963e89bfd8ff7d9684f6066d8c562d2730a23e5f430",
