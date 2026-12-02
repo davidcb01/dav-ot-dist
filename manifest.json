@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.1016",
-  "updated_at": "2026-12-02T10:16:30",
-  "changelog": "Create Account abre o site, titulo sem DEBUG MODE, botao de audio, correcoes do boneco",
+  "version": "15.25.261202.1023",
+  "updated_at": "2026-12-02T10:23:27",
+  "changelog": "Corrige botao de audio do topo (silenciar)",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -54530,8 +54530,8 @@
       "size": 25217
     },
     "modules/client_options/options.lua": {
-      "sha256": "024d479ece5776809a95c51dc52b8fc63d60bf82e0a3e22da04f91eac51bdc83",
-      "size": 40817
+      "sha256": "ca1ff08075f6461432b79799e37199827cff378a1d594f059d48e0f9d2168d83",
+      "size": 40811
     },
     "modules/client_options/options.otmod": {
       "sha256": "68f1d4172249b63ce57412878e1fb2b63fa519bc2ae93dc8611f7980deba6832",
