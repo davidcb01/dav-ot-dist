@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261201.2208",
-  "updated_at": "2026-12-01T22:08:18",
-  "changelog": "Tela de selecao de personagem: Enter faz login e setas navegam na lista",
+  "version": "15.25.261201.2241",
+  "updated_at": "2026-12-01T22:41:51",
+  "changelog": "Corrige botoes de atalho do painel (estilo MainToggleButton)",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -10102,8 +10102,8 @@
       "size": 1190
     },
     "data/styles/20-topmenu.otui": {
-      "sha256": "7ff05c73b539884240b10673cba82e84093409fe7c5a4af93b0ed76ef9b1a2c8",
-      "size": 2509
+      "sha256": "880a816613f84df34278d446d86bb7f20e8c8dc2ee3bc075cbcbe3904502e8b3",
+      "size": 3173
     },
     "data/styles/30-calendar.otui": {
       "sha256": "a98e87c4249b71e4823de78bb3103e1eb89793ebbc9f9b52262e80e78560b812",
@@ -54654,8 +54654,8 @@
       "size": 822
     },
     "modules/client_topmenu/topmenu.lua": {
-      "sha256": "b303a03cdccb21ef9bf24d54df7dcc0bab4349a68ae16022934ec17a1363930b",
-      "size": 16594
+      "sha256": "b163442f4fee8977a0ad441ca4b9a3403462cd7d89d0182624a6ab8b9bed04d9",
+      "size": 16597
     },
     "modules/client_topmenu/topmenu.otmod": {
       "sha256": "49085d863286fb77b907d3f14f34ec7d476af170c9a61fb63fdc65d223c8271e",
