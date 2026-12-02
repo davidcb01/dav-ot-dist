@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.0831",
-  "updated_at": "2026-12-02T08:31:50",
-  "changelog": "Foco da busca na Cyclopedia (sobe a arvore) e nitidez do HD com niveis mais distintos",
+  "version": "15.25.261202.1000",
+  "updated_at": "2026-12-02T10:00:43",
+  "changelog": "Corrige boneco invisivel/piscando ao logar e andar (cliente), GOD nascendo invisivel",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -18,8 +18,8 @@
       "size": 6462
     },
     "otclient.exe": {
-      "sha256": "bc5891e70383d024aa524f7841489c14be55a2026d2efeb50df6110826a4f138",
-      "size": 23350272
+      "sha256": "ff130a92baad0b0dc9a6f08d889b72011a2c68d75efc17ce88b5cc9c27c1a75d",
+      "size": 23353856
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -57670,8 +57670,8 @@
       "size": 734
     },
     "modules/game_shaders/shaders.lua": {
-      "sha256": "186f905d491a694c108373940d9409b2e7e7255921ab45af2bf12c317984cf60",
-      "size": 11630
+      "sha256": "2fd4496781a5529d78ca2a6f52e7d73f851e62337db27152a626015f090692d4",
+      "size": 11205
     },
     "modules/game_shaders/shaders.otmod": {
       "sha256": "74424289da55a116d1aba4a7ced8d87601050834bb9cb581782ac0b5675869c2",
