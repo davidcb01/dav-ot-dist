@@ -1,8 +1,8 @@
 {
-  "server": "Dav OT",
-  "version": "15.25.261201.2136",
-  "updated_at": "2026-12-01T21:36:04",
-  "changelog": "Atualizacao automatica Dav OT 15.25",
+  "server": "DavOT",
+  "version": "15.25.261201.2143",
+  "updated_at": "2026-12-01T21:43:14",
+  "changelog": "Launcher 1.3.1, tela de login e selecao de personagens novas, nome DavOT/Davoria, correcao do travamento da tela de login",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
