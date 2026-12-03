@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2039",
-  "updated_at": "2026-12-02T20:39:03",
-  "changelog": "Launcher 1.3.4: teste do auto-update",
+  "version": "15.25.261202.2138",
+  "updated_at": "2026-12-02T21:38:52",
+  "changelog": "Lista de personagens agora mostra Optional PvP",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -54478,8 +54478,8 @@
       "size": 2782
     },
     "modules/client_entergame/characterlist.lua": {
-      "sha256": "0e4485d3333ee4e1d8f247e76fa103eb28aea72a6377c74f8d5c08531c8d2bca",
-      "size": 39615
+      "sha256": "4d281732e892d5f7c0dd15a88bd15ad0b2106d49f5894360281651b544c68473",
+      "size": 39782
     },
     "modules/client_entergame/characterlist.otui": {
       "sha256": "10a7f1e4ceef271f642b3d83b1ceb7313a47a77241f4f983d4ba4f8134a9d05d",
