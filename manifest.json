@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2345",
-  "updated_at": "2026-12-02T23:45:28",
-  "changelog": "Diagnostico da contagem de municao da quiver (cliente)",
+  "version": "15.25.261202.2351",
+  "updated_at": "2026-12-02T23:51:33",
+  "changelog": "Quiver: remove log de diagnostico",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -18,8 +18,8 @@
       "size": 6462
     },
     "otclient.exe": {
-      "sha256": "a50a73c867a4f7cc816e49996a2fbb425d2b482b33cb7d8e1e985c591d02fdc6",
-      "size": 23375360
+      "sha256": "aa78862adba93295c2f718b85412354176d576d9118347db2bc34f6f83216a61",
+      "size": 23373312
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
