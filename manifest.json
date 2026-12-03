@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2138",
-  "updated_at": "2026-12-02T21:38:52",
-  "changelog": "Lista de personagens agora mostra Optional PvP",
+  "version": "15.25.261202.2154",
+  "updated_at": "2026-12-02T21:54:06",
+  "changelog": "Store: imagens das ofertas e categorias",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -58381,45 +58381,985 @@
       "sha256": "d606af00060d4f4db820f11cd9fe3c428163a455793c9f65e2ef4a51e878a973",
       "size": 213
     },
+    "modules/game_store/images/64/Alchemistic_Bookstand.png": {
+      "sha256": "cec6f1b8b34734e660b8cec9ab5f29620abdc1d740db787f0ee9202df381609d",
+      "size": 805
+    },
+    "modules/game_store/images/64/Alchemistic_Cabinet.png": {
+      "sha256": "04c02d749e732e4ee80d67b31bdaf3e1fe91afe10a109abe99c9b7fb0d5e537f",
+      "size": 1318
+    },
+    "modules/game_store/images/64/Alchemistic_Chair.png": {
+      "sha256": "eb76e07defc97e27ed8d06adbd724db968177f143fa59edec792f654ca8cb77e",
+      "size": 875
+    },
+    "modules/game_store/images/64/Alchemistic_Cupboard.png": {
+      "sha256": "ac8946f023b311bc56fd4af554f717d49bbd5486a90a854c91248dfd44fc41a1",
+      "size": 795
+    },
+    "modules/game_store/images/64/Alchemistic_Scales.png": {
+      "sha256": "3258cf294308452a56f42658b0eed340db0849657c8fd30bb8e0dd83c4b60bdc",
+      "size": 776
+    },
+    "modules/game_store/images/64/Alchemistic_Table.png": {
+      "sha256": "c830e0e6cd349e956b4b9031a8adcbcd9a3630c4f7b8226a78a99b3b7ff252c9",
+      "size": 1244
+    },
+    "modules/game_store/images/64/All-Seeing_Tapestry.png": {
+      "sha256": "dcf16ddc104acf9b671f5a65562b59c60ad62e9f7c1f0165d3caad95d0c05918",
+      "size": 15781
+    },
     "modules/game_store/images/64/All_PvE_Blessings.png": {
       "sha256": "59ada9313c71d539542f50dbebd09f5008cd19af2152753733a5fe8bf1739801",
       "size": 3592
+    },
+    "modules/game_store/images/64/Anglerfish_Lamp.png": {
+      "sha256": "65229f5369178336cc9b277455813b4e2c31173bed1bd97f6b6c5134c4eaa60f",
+      "size": 1269
+    },
+    "modules/game_store/images/64/Animate_Dead_Rune.png": {
+      "sha256": "5c48f34d3243edc8c2822bdc3dce35f390091b0eda9084a720323fa3ebdaf708",
+      "size": 1245
+    },
+    "modules/game_store/images/64/Anvil.png": {
+      "sha256": "5a4a7ba49f3038403e99d1c42e66cc25204b0e8eea7f4014f46fbbf83d829397",
+      "size": 819
+    },
+    "modules/game_store/images/64/Arctic_Unicorn.png": {
+      "sha256": "b75df088c5cc010c2a826d9e052bc25441e4828bdf49e646b4a7b0262c249b1a",
+      "size": 3319
+    },
+    "modules/game_store/images/64/Armoured_War_Horse.png": {
+      "sha256": "54f8fd8b3e1ad7a9bb5cd51cab400587a4f6700078ead13077a4250bef536c6c",
+      "size": 3471
+    },
+    "modules/game_store/images/64/Arrival_at_Thais_Painting.png": {
+      "sha256": "a4ca2a6aeec11324b21495498fe92fcf242743f0fdd727a584721c38922b094d",
+      "size": 846
+    },
+    "modules/game_store/images/64/Artist_Chair.png": {
+      "sha256": "8443e022b40d27121b77e7a59da2c3ff693473b862bfa5236f897571852b34fe",
+      "size": 1335
+    },
+    "modules/game_store/images/64/Artist_Chest.png": {
+      "sha256": "417e36a51c8c118b84ebaa68f8526ebbf3201533449328dd8ea8e9d182aad410",
+      "size": 838
+    },
+    "modules/game_store/images/64/Artist_Shelf.png": {
+      "sha256": "95dcdb7b9a40feaf14224b6041b886edd3884c2b63f95b3785e3d780d55c3814",
+      "size": 3660
+    },
+    "modules/game_store/images/64/Artist_Table.png": {
+      "sha256": "88e8526a88f68caa8ef96e1d24b7e531adcbf003ba0f9eeee7e3c714709d9703",
+      "size": 3771
+    },
+    "modules/game_store/images/64/Avalanche_Rune.png": {
+      "sha256": "e3a62f80a4921dff540c2dbfab3a67cb3e0a48adc8939361a58acecd31c18485",
+      "size": 1219
+    },
+    "modules/game_store/images/64/Baby_Bonelord.png": {
+      "sha256": "198356a4971f30ac86fa6e12c6e2b817b6314b29170c7d1e48249da6c8665225",
+      "size": 2435
+    },
+    "modules/game_store/images/64/Baby_Brain_Squid.png": {
+      "sha256": "05d19415c319bc3e1e94e47cf4aa754c56f9901d214a5222247375883a3a6697",
+      "size": 1939
+    },
+    "modules/game_store/images/64/Baby_Dragon.png": {
+      "sha256": "305e95123e4a0b19ff0ee01845b94197662ef3455cd972ebf40c0fa2df3b9b2f",
+      "size": 1064
+    },
+    "modules/game_store/images/64/Baby_Elephant.png": {
+      "sha256": "11bbaa0b06eb4dc2b83e91ce309822543a025d9cde6732c2900d2867b4d16c76",
+      "size": 1086
+    },
+    "modules/game_store/images/64/Baby_Hedgehog.png": {
+      "sha256": "fffc797d57339cb3f1416f9a84f6f2d04f30ea722a41fbfb6cfd8ee1c54d375a",
+      "size": 1162
+    },
+    "modules/game_store/images/64/Baby_Polar_Bear.png": {
+      "sha256": "62b77c5f2352f22d56d6c38003bfc39d6a76e396fa445a3489d409d6f54d5d26",
+      "size": 1517
+    },
+    "modules/game_store/images/64/Baby_Rotworm.png": {
+      "sha256": "e65ea5acd885a916f3fbf35e17ba2472cda24b496c74f1645b4b6ca081afe71a",
+      "size": 1185
+    },
+    "modules/game_store/images/64/Baby_Seal.png": {
+      "sha256": "36e34e67996c12e0642a32ead46890a78f2398961e774bb6e6565e8b0b91d888",
+      "size": 1305
+    },
+    "modules/game_store/images/64/Baby_Unicorn.png": {
+      "sha256": "41759d15c8040bb66b2641b216b52ca46dd7b86657a154f28456b77af7d133a0",
+      "size": 1565
+    },
+    "modules/game_store/images/64/Baby_Vulcongra.png": {
+      "sha256": "c7942f811731c9b739ed78e3a7d86a0e8c38c1d4ace4cfbb49c4e0bbec7d3e12",
+      "size": 3536
+    },
+    "modules/game_store/images/64/Barrel.png": {
+      "sha256": "7b6f99c2b53c7cb405e60d6e3af0a5b9f65a5f036a2b180836b9c814c853f79a",
+      "size": 1379
+    },
+    "modules/game_store/images/64/Barrel_&_Anchor_Lamp.png": {
+      "sha256": "d3c9032b6dab8e6fd14e1cf3affea5f6a899233bf36a479e5fbe35337ee63171",
+      "size": 1321
+    },
+    "modules/game_store/images/64/Bat.png": {
+      "sha256": "8e53308b04ebdf86517bcd38dfaab19a1be293060ccb5e32ec00b155389f92ca",
+      "size": 1176
+    },
+    "modules/game_store/images/64/Batcat.png": {
+      "sha256": "f706b9f9e799b113a24d16d44fe3b58c794623fe7ec78425468dd77b31d604ef",
+      "size": 2207
+    },
+    "modules/game_store/images/64/Bath_Tub.png": {
+      "sha256": "70641edd3ce0217c3dff249f5501d6540168efef61219ca1fe34424d8775fdc0",
+      "size": 614
+    },
+    "modules/game_store/images/64/Battle_Badger.png": {
+      "sha256": "f356ccad88e3b69544ffe2b7f39c81a60eb92a2c50c9ee9676bb78b5a63990ca",
+      "size": 1264
+    },
+    "modules/game_store/images/64/Bellflower.png": {
+      "sha256": "75ff25a470d2750956f6ab114a26f48296e8232fb98118fc0eeea7afa8c97eff",
+      "size": 1223
+    },
+    "modules/game_store/images/64/Bitter-Smack_Leaf.png": {
+      "sha256": "bd7f1d395671bf77a4c3873a2c11f1635cc37367addb4a2c3632967e97173e29",
+      "size": 2189
+    },
+    "modules/game_store/images/64/Black_Stag.png": {
+      "sha256": "32dd952e04f183a3067ada2f8d60c8b76dde12b1aaa625f649285205724009b9",
+      "size": 2364
+    },
+    "modules/game_store/images/64/Blackpelt.png": {
+      "sha256": "711622ebf6227fb3b3d452c550aa29e1b2d9d6cb70ab17ba1dee2a82740063c1",
+      "size": 2046
+    },
+    "modules/game_store/images/64/Blank_Zaoan_Panel.png": {
+      "sha256": "501af06269fbda0019dd646166780e253c35484907cd690e20ee92cb23951f0f",
+      "size": 597
+    },
+    "modules/game_store/images/64/Blazing_Unicorn.png": {
+      "sha256": "9baf701768f8c004c6e3ef588d4396851db1aa0c4cdcadf74def0a8cce42402b",
+      "size": 3421
     },
     "modules/game_store/images/64/Blood_of_the_Mountain.png": {
       "sha256": "b20f410eac2eaeeb76ae32d8e918eacf0f1471ca3fe154546ba0f4851cfa8abf",
       "size": 3854
     },
+    "modules/game_store/images/64/Bloodcurl.png": {
+      "sha256": "8d947ee577debec4ceba56f97ebce111b440184328fdc6955664f8e4e672923b",
+      "size": 1828
+    },
+    "modules/game_store/images/64/Blooming_Cactus.png": {
+      "sha256": "55d9987be667a8f5729b5814d3c018cf49ab825bcfa8ae31eb926cd685bb6899",
+      "size": 2353
+    },
+    "modules/game_store/images/64/Blue_Round_Cushion.png": {
+      "sha256": "0f17622658f0aca11911ef76f56ae9e5f288e61c54aced3900089b94ca9506e5",
+      "size": 800
+    },
+    "modules/game_store/images/64/Blue_Square_Cushion.png": {
+      "sha256": "668190b4256f9b6f9ccacc803b95f0dd9c2c729fa3bc06d192caba372833b975",
+      "size": 843
+    },
+    "modules/game_store/images/64/Bogwurm.png": {
+      "sha256": "04a033bb9dae64f926a86c376317ea5e96bfbbb40f07b7891ea5bdb426117648",
+      "size": 1722
+    },
+    "modules/game_store/images/64/Boreal_Owl.png": {
+      "sha256": "8b81a51bb80c47c326f9ee7750069a6c9f352236e71e34660fb5f9150f326fca",
+      "size": 1841
+    },
+    "modules/game_store/images/64/Brass_Speckled_Koi.png": {
+      "sha256": "060d11a782580d38cc91e7b5adbc8201aa979b19434dbe52bdebb110e188006f",
+      "size": 1434
+    },
+    "modules/game_store/images/64/Brocade_Tapestry.png": {
+      "sha256": "782b3e3090b686e386007e469648e9680dafc0742a2be959460ef60e11ec87f6",
+      "size": 1823
+    },
+    "modules/game_store/images/64/Bunny_Dray.png": {
+      "sha256": "3c947ab6f2077481c5073765459672b436265a639dc31c7b1e2c806ef765d4a4",
+      "size": 1966
+    },
+    "modules/game_store/images/64/Caped_Snowman.png": {
+      "sha256": "c044e4f066d38b27eebb460a761b0c8f335fcf91b9393f737bdcbeeeea743510",
+      "size": 1281
+    },
+    "modules/game_store/images/64/Captain_Crab.png": {
+      "sha256": "665cdf3e6633e59bd2823fd3ecdd800304a6be05f2ef09726be7dbaeeb1daf8a",
+      "size": 2410
+    },
+    "modules/game_store/images/64/Carnivorous_Plant.png": {
+      "sha256": "4d48a6389eb3e7e5b9511422750feedab2ea40b95a5912f998717292dacaf6af",
+      "size": 826
+    },
+    "modules/game_store/images/64/Carved_Table.png": {
+      "sha256": "60da43835625bb661996e0ecc6d55c0d931793819954f6cd58a300049edfe10d",
+      "size": 1634
+    },
+    "modules/game_store/images/64/Carved_Table_Centre.png": {
+      "sha256": "c827d70bd0624138fd4ddd6d5e929841625a768466f1cf23ce6d17d25a2c0c86",
+      "size": 1949
+    },
+    "modules/game_store/images/64/Carved_Table_Corner.png": {
+      "sha256": "009f8e42ca41fdf5deaf0f00c39978c508e78afb9f6795565c3d08ab00b56555",
+      "size": 1640
+    },
+    "modules/game_store/images/64/Cat_in_a_Basket.png": {
+      "sha256": "d66c57645bacd14b7c64dfb6294ff4ce43b941409cfa0de28f60c3fd1dd6b9ab",
+      "size": 15773
+    },
+    "modules/game_store/images/64/Cave_Tarantula.png": {
+      "sha256": "27831a3120a9f129451590f5e465d21957bacdb59cae284594344282029a24c8",
+      "size": 1976
+    },
+    "modules/game_store/images/64/Cerberus_Champion.png": {
+      "sha256": "4b15f6a778821d43ac0f5ddfc2e81cd40fc9997eb6ee539c954bd023c3454c30",
+      "size": 3347
+    },
+    "modules/game_store/images/64/Cerberus_Champion_Puppy.png": {
+      "sha256": "59db920003b80200b6f706e9804c5fbf71e6fe217921738803f97bda42ca34af",
+      "size": 1560
+    },
+    "modules/game_store/images/64/Chameleon.png": {
+      "sha256": "3f6a38cd1dcc8cacf173c01f9ab84aa5338181d7590528ff0de426e877d3790f",
+      "size": 2101
+    },
+    "modules/game_store/images/64/Chameleon_Rune.png": {
+      "sha256": "f613ac3266b1b71ab00298c39e4c5feb1092870ec615f45d33e06451e794f80d",
+      "size": 1172
+    },
     "modules/game_store/images/64/Charm_Expansion_Offer.png": {
       "sha256": "f4053e5d48a2c45b822a4760f4bf46ca858b861d3d70585d618397dff5359b3f",
       "size": 4074
+    },
+    "modules/game_store/images/64/Chest_of_Abundance.png": {
+      "sha256": "57f7e0be89fef294cd74bc292f411b6ddae6a7bed488171857eb961e8d5de68f",
+      "size": 1791
+    },
+    "modules/game_store/images/64/Cinderhoof.png": {
+      "sha256": "3cfe9470ace8763fd786f4021984508304878adc451b55022d82fa65dbc6cc45",
+      "size": 1356
+    },
+    "modules/game_store/images/64/Cinnamon_Ibex.png": {
+      "sha256": "4783a7de443ffebd25964104f71d626bc49f425efc180c851caf0bf305e6cbc4",
+      "size": 1540
+    },
+    "modules/game_store/images/64/Comfy_Cabinet.png": {
+      "sha256": "0201398082ae4849496501e04f10722989efce8cf6835b098aae35f8eeae88ae",
+      "size": 1344
+    },
+    "modules/game_store/images/64/Comfy_Chair.png": {
+      "sha256": "78040953614c67154ce9af6dd42b3c861914035d77febba6e7a0419bf3a6b847",
+      "size": 1106
+    },
+    "modules/game_store/images/64/Comfy_Chest.png": {
+      "sha256": "14bf52dba1eee1fce0f33e6ace372dde2d9e79a7b9e8c2094497be6be1dfcbfe",
+      "size": 811
+    },
+    "modules/game_store/images/64/Comfy_Table.png": {
+      "sha256": "d2007415f7e81e586ac5f333ea0a11ddd5e04a4dbf4ebc5264ec2f1b53070220",
+      "size": 1134
+    },
+    "modules/game_store/images/64/Convince_Creature_Rune.png": {
+      "sha256": "4e3c0c1ed6546d970dd09f0c29e931be1150ea916f6695088040cea61ebd1d6d",
+      "size": 1257
+    },
+    "modules/game_store/images/64/Cony_Cart.png": {
+      "sha256": "14a530f162d99c56a196373415e21dd1841f6d64db069c09cc11ac4114142ce4",
+      "size": 1955
+    },
+    "modules/game_store/images/64/Copper_Fly.png": {
+      "sha256": "7638c0354e4022bb3899126425b3bc58bd8ab80a0088ab0739e7055588e9cd8d",
+      "size": 2061
+    },
+    "modules/game_store/images/64/Coral_Rhea.png": {
+      "sha256": "c4f16dbf2823a5216e52fb02da818fb452ca050c3539be2134f271e8940a5ea2",
+      "size": 3186
+    },
+    "modules/game_store/images/64/Coralripper.png": {
+      "sha256": "2082bbd41ef3027836587ae14b8f0f14907d4055f4f91b7fde1f3c0cb794dfeb",
+      "size": 1851
+    },
+    "modules/game_store/images/64/Corpsefire_Skull.png": {
+      "sha256": "09e3e2b8ba56a2e220b47ded048463c98d16db5c89f222da689236dc5cabe33e",
+      "size": 1089
+    },
+    "modules/game_store/images/64/Cozy_Couch.png": {
+      "sha256": "a4e1f5062a6c5fe7dc488729c489c6b59c00fd12743a4cc43ef09d90679c1c29",
+      "size": 2230
+    },
+    "modules/game_store/images/64/Cozy_Couch_Corner.png": {
+      "sha256": "bc87161c77b8cfeb92a35bd127c7b2826b8d7d776ebb9b86637a828ba44c2958",
+      "size": 1891
+    },
+    "modules/game_store/images/64/Cozy_Couch_Left_End.png": {
+      "sha256": "ff6f6743ebb853b73875a20261482478893fac654c6dc406da98b45beeb94f7f",
+      "size": 1971
+    },
+    "modules/game_store/images/64/Cozy_Couch_Right_End.png": {
+      "sha256": "447ca5d98bf82baf90dd6e4370fd9372c5999355c48cf267c0a02086ff5816d0",
+      "size": 2343
+    },
+    "modules/game_store/images/64/Cranium_Spider.png": {
+      "sha256": "c8a2f4acc5b65af9cb293dbfb32f83ca6536c5f1140fb7f92829a69cf6599312",
+      "size": 1976
+    },
+    "modules/game_store/images/64/Crimson_Ray.png": {
+      "sha256": "2b4a1414d8319f85cbfc996a1007b820caa56eb734dc3b1aebf7e9fbf0bcd239",
+      "size": 1861
+    },
+    "modules/game_store/images/64/Crystal_Lamp.png": {
+      "sha256": "12a7240952b903cf59dc1bc095cf7fe05bfa3efc5f01edea6c2a743c328085ec",
+      "size": 1365
+    },
+    "modules/game_store/images/64/Cunning_Hyaena.png": {
+      "sha256": "14cd005f89e7841582ba87758b913bb16a470b3b8fb7a64771279f0e6a9d1c52",
+      "size": 2189
+    },
+    "modules/game_store/images/64/Cupboard.png": {
+      "sha256": "7b5b462e2c76616b39344f811be5ce279d30f0357de2a3f501edf354f1840b68",
+      "size": 2128
+    },
+    "modules/game_store/images/64/Curly_Hortensis_Lamp.png": {
+      "sha256": "c8a70b19fa3bd693a5984a88ae75d9d97dfc46a4cbb28a6547fc58153f054565",
+      "size": 1129
+    },
+    "modules/game_store/images/64/Dandelion.png": {
+      "sha256": "4551f0085777dea7663378c72c831fb1ebd276d48c9e34f999f5406ad5e991c4",
+      "size": 1383
+    },
+    "modules/game_store/images/64/Dark_Parquet.png": {
+      "sha256": "4def594f6628cb4f91bfe2a703c273b5b3faff2174528b3923b89d7114a70489",
+      "size": 2373
+    },
+    "modules/game_store/images/64/Darkfire_Devourer.png": {
+      "sha256": "bfed05b3a0d59f1a97cb069e69bf9d5c76327f7dbcdd60cb032f91e9b7a916e1",
+      "size": 2566
+    },
+    "modules/game_store/images/64/Dawn_Strayer.png": {
+      "sha256": "b73bab9d82083f5f5a33d2f6c2d2e77af0978073967c6ae3a6d53d5ca976fd24",
+      "size": 1897
+    },
+    "modules/game_store/images/64/Death_Crawler.png": {
+      "sha256": "c6c87d052431ae9d919899b4b3d85269ce10a158b581b7f2adedf1668d627a03",
+      "size": 2321
     },
     "modules/game_store/images/64/Death_Redemption.png": {
       "sha256": "d018f13e95bace39663f1f94afcaff9eccee11b7da6e8d3cb2fef34486a07a3d",
       "size": 3772
     },
+    "modules/game_store/images/64/Demon_Baller.png": {
+      "sha256": "c43de59b661c137680612b9a9359a4d31f34ec87c0bd5082692a82f275340373",
+      "size": 1873
+    },
+    "modules/game_store/images/64/Demon_Doll.png": {
+      "sha256": "0df95e3e717f0500c02aea3ebf2da4d4ec2e6c3a6b896cd5025f2eff9ca857cc",
+      "size": 2593
+    },
+    "modules/game_store/images/64/Demon_Exercise_Dummy.png": {
+      "sha256": "0a4f02f1f2590c820eee37422b574ae984e4abb1e2ce38cb1929096a54367e6b",
+      "size": 968
+    },
+    "modules/game_store/images/64/Demon_Pet.png": {
+      "sha256": "d46b8271de6fcd53762b2e3301009233373a408bff740dc51c240fb9a1b07dc5",
+      "size": 4787
+    },
+    "modules/game_store/images/64/Demon_Skull.png": {
+      "sha256": "89ae829c1003f9ad5f076ff5113d00b079e3a717078c7c508a63389a16aa017e",
+      "size": 1130
+    },
+    "modules/game_store/images/64/Demon_Statue.png": {
+      "sha256": "aae2fbc8296ee835d03ab4fb75329a9b272379e3e2d96a1cbb5311290cdc7610",
+      "size": 2023
+    },
+    "modules/game_store/images/64/Desert_King.png": {
+      "sha256": "9059aed30d2d36f867344d12c0f35a9fcfbeac05541290605c65860252a894b9",
+      "size": 1960
+    },
+    "modules/game_store/images/64/Disintegrate_Rune.png": {
+      "sha256": "5c05c513b7a0fdf158627c782069fa2eb02a9e16ea5c8aeddd9b502738a98bde",
+      "size": 1118
+    },
+    "modules/game_store/images/64/Djinn_Lamp.png": {
+      "sha256": "4b1e682a130da4223b261ff0c9a08f161f68cc55dd2efec9c8040a43207860c7",
+      "size": 853
+    },
+    "modules/game_store/images/64/Dog_House.png": {
+      "sha256": "42076ad171349e89e02351e513d38b48ca5c818afb91d6184566ab15ae61d043",
+      "size": 837
+    },
+    "modules/game_store/images/64/Doom_Skull.png": {
+      "sha256": "ce9114dc699bfc12b7a4a2f6fb02ae13313ab75ff3af0338e9fb25f60f7fb50a",
+      "size": 1120
+    },
+    "modules/game_store/images/64/Doombringer.png": {
+      "sha256": "f565fb7e71e70e41cdb47e99e0b9e6c67eeaa8f370658700dcd42d6328e96a65",
+      "size": 2524
+    },
+    "modules/game_store/images/64/Dragon_Plant.png": {
+      "sha256": "0747311fcc132b5275e3f09276b6203f0f8a3903ca14443720a22b168bc4a463",
+      "size": 2013
+    },
+    "modules/game_store/images/64/Drawing_Board.png": {
+      "sha256": "830f7f6bc9c4cf3bc6bd82ef4beb362914064ad6dcf5d4bfd78ada4cf53a1daa",
+      "size": 2362
+    },
+    "modules/game_store/images/64/Dreadhare.png": {
+      "sha256": "69c631fc602b7aebe6c3f3fd3364790dcd3335caab3b14c12c03830a12f5f201",
+      "size": 2614
+    },
+    "modules/game_store/images/64/Dungeon_Scene_Painting.png": {
+      "sha256": "552a041aebff7c6027e261ce752836f1601719e684e1bad2d29d27008cbb8526",
+      "size": 2094
+    },
+    "modules/game_store/images/64/Durable_Exercise_Axe.png": {
+      "sha256": "642d7e2fb2e51de733715e21f98f101f19df45fe0dfc3a8e8eff8fe20cbc24b1",
+      "size": 616
+    },
+    "modules/game_store/images/64/Durable_Exercise_Bow.png": {
+      "sha256": "6875c558a8ec551f795ea33344aaff05bee25fcafdd4730c65781483aa2735eb",
+      "size": 521
+    },
+    "modules/game_store/images/64/Durable_Exercise_Club.png": {
+      "sha256": "f778c90f8a5131e33a4d015f863d6856ac943017430a7a25d170d6ef6f5e2948",
+      "size": 624
+    },
+    "modules/game_store/images/64/Durable_Exercise_Rod.png": {
+      "sha256": "a79cb777de5075e299ac99f6226c9856885b8826f984a7d7d0e12a73e65069c6",
+      "size": 460
+    },
+    "modules/game_store/images/64/Durable_Exercise_Shield.png": {
+      "sha256": "fa70ca1741c0ee7e8a87521713df5ab91cf06d800ab0eca143ebf3a60a0a6283",
+      "size": 721
+    },
+    "modules/game_store/images/64/Durable_Exercise_Sword.png": {
+      "sha256": "defe31843acbcc72f10ae31ca1a8c4570d92a9dffc718571da89ca5ab4a46e34",
+      "size": 600
+    },
+    "modules/game_store/images/64/Durable_Exercise_Wand.png": {
+      "sha256": "d3a9ecbf4f1465a8522966cf20385a646d09e498cec41b77cad2bc068a513c77",
+      "size": 495
+    },
+    "modules/game_store/images/64/Durable_Exercise_Wraps.png": {
+      "sha256": "b99fe36fe54adaabdd6f47f29293fca8cbe65bfe419208f9055f3cd142c80c74",
+      "size": 978
+    },
+    "modules/game_store/images/64/Dusk_Pryer.png": {
+      "sha256": "cfe956d54bac023b6e7b0c9d6c3e6aab3d3fd4a3cd87beb86babf2fcd3afd6e1",
+      "size": 2024
+    },
+    "modules/game_store/images/64/Dwarven_Stone_Cabinet.png": {
+      "sha256": "285f43c8cc443f130ee3187d84c1f8834763f27dafda5c582c246fdd2a1df41d",
+      "size": 1404
+    },
+    "modules/game_store/images/64/Dwarven_Stone_Chair.png": {
+      "sha256": "3c402d3831f63f06ba13d1592813031b863403a77346fca9a619aef7c1ae370a",
+      "size": 1207
+    },
+    "modules/game_store/images/64/Dwarven_Stone_Chest.png": {
+      "sha256": "120d0c50cb5b6163fa12a01843ac46fc7aa3e4ee7c6fa71a711e38fa32fa4329",
+      "size": 938
+    },
+    "modules/game_store/images/64/Dwarven_Stone_Table.png": {
+      "sha256": "0a05f15252be4117acfb053ff9f6d7be9896116b4ef3d1b3772947fe8d102f13",
+      "size": 895
+    },
+    "modules/game_store/images/64/Ebony_Tiger.png": {
+      "sha256": "d0fb0fb5a2a6b2ac4c2ddaec979e331bfb9ccaa428f7d2519c61d5338b41d683",
+      "size": 2633
+    },
+    "modules/game_store/images/64/Ember_Saurian.png": {
+      "sha256": "aa77b7929ce2c9bfc5ce4a174a1bb5f52b2734a2bd9dc416c0c640853da5efec",
+      "size": 1886
+    },
     "modules/game_store/images/64/Embrace_of_Tibia.png": {
       "sha256": "2da602cf4c367f8146ec169d98c8bb62a32c3b9f7f1b554aa3be789a2949c82d",
       "size": 3751
+    },
+    "modules/game_store/images/64/Emerald_Raven.png": {
+      "sha256": "a7fe0e255346970cd600cca1e26b6cdaf316d605b9de96ca32c5de52ae7f99aa",
+      "size": 1480
+    },
+    "modules/game_store/images/64/Emerald_Sphinx.png": {
+      "sha256": "51ca0f2be3008a738c78271300859fbc6f138e9ce996ed6dc4226191e5761788",
+      "size": 1726
+    },
+    "modules/game_store/images/64/Emerald_Waccoon.png": {
+      "sha256": "c4797e75f1b901b774b1b5d66d109ffff1d4cca5f2bf8f737ef0b9f0ce1ca059",
+      "size": 2021
+    },
+    "modules/game_store/images/64/Emperor_Deer.png": {
+      "sha256": "5811382e3bd304d9e3069e1ca9360433cd9f88898c9107012fa09215807b2bb5",
+      "size": 2348
+    },
+    "modules/game_store/images/64/Energy_Bomb_Rune.png": {
+      "sha256": "38a0095e062082cbe4f75be77f48469e0a0144d544f83c5f3337c95cae3af457",
+      "size": 1106
+    },
+    "modules/game_store/images/64/Energy_Field_Rune.png": {
+      "sha256": "113b470b714eb713410b71b6233d50b47c716acca2e06a4b5df9893094162ce2",
+      "size": 1222
+    },
+    "modules/game_store/images/64/Energy_Wall_Rune.png": {
+      "sha256": "2370ad8b4c40cfb4ab857d8f365f67274ba1b4267d3f88e25ba704f852775024",
+      "size": 1074
+    },
+    "modules/game_store/images/64/Ether_Badger.png": {
+      "sha256": "84bfa0daba465fb7e714534aad978c4116164add52d9d6b92eb218f2ae313207",
+      "size": 6041
+    },
+    "modules/game_store/images/64/Eventide_Nandu.png": {
+      "sha256": "2a2af3309c194d122b9fbaed423ab40462486363e33db0844bc21030b4e4d3ab",
+      "size": 3116
+    },
+    "modules/game_store/images/64/Exalted_Sarcophagus.png": {
+      "sha256": "d2b631534e728af6779291cd7aeefde3627901b6c9472e8cc4356bc20f2a3083",
+      "size": 1003
+    },
+    "modules/game_store/images/64/Exercise_Axe.png": {
+      "sha256": "b6dc5db515cd2956cfc6c8c9514e8bcf065031eb477263aed3d70fee26dbe7a9",
+      "size": 434
+    },
+    "modules/game_store/images/64/Exercise_Bow.png": {
+      "sha256": "df88f51302a2aa732bfde74a6bdf44f47ddda885f36b49c9b0e9f19177ca1d81",
+      "size": 399
+    },
+    "modules/game_store/images/64/Exercise_Club.png": {
+      "sha256": "856897470b6278d0833991b714833cfa3bd877b7c45d47407e3a2a7a5b0f16b3",
+      "size": 469
+    },
+    "modules/game_store/images/64/Exercise_Rod.png": {
+      "sha256": "13d53a64bf62fa95cf2f254491493fa23063ef588cd59f119b566f12b0e2cc72",
+      "size": 394
+    },
+    "modules/game_store/images/64/Exercise_Shield.png": {
+      "sha256": "ac39aa1ff6a225c96b5e887a48059955b49a8fdd0f38878dda171e89e776cbff",
+      "size": 719
+    },
+    "modules/game_store/images/64/Exercise_Sword.png": {
+      "sha256": "439c951aebb3ba93d0047b949dcdad62878f4e6fa3794771e11a72fb17cbe4f7",
+      "size": 416
+    },
+    "modules/game_store/images/64/Exercise_Wand.png": {
+      "sha256": "135aeeeef54956ecb0418c202bdbe7d38e452db2edd1f62f6382aadcbce1e2ab",
+      "size": 388
+    },
+    "modules/game_store/images/64/Exercise_Wraps.png": {
+      "sha256": "e4896907556f93c701b7cb1b8b22cd98cf254d7cdeb5d0618fb90e042e954001",
+      "size": 975
+    },
+    "modules/game_store/images/64/Explosion_Rune.png": {
+      "sha256": "7a0b739e360e664094b4861bd9766128b07f66b59f9c556e1f2d1057149760c2",
+      "size": 1163
+    },
+    "modules/game_store/images/64/Fennec.png": {
+      "sha256": "28a7c0ae11f0752d29d7db9de904bf3e860f210b0ab1837c367367c3bbcb30cd",
+      "size": 1201
+    },
+    "modules/game_store/images/64/Feral_Tiger.png": {
+      "sha256": "5fd903d08fe28d91a07e767926b9b93f295165962e7d88918fac6df84aa2b5b4",
+      "size": 2670
+    },
+    "modules/game_store/images/64/Ferocious_Cabinet.png": {
+      "sha256": "492680021504d6ee1f173b8db5002808ef29308aa2eb5cf82d4d8e767e5d98d7",
+      "size": 1133
+    },
+    "modules/game_store/images/64/Ferocious_Chair.png": {
+      "sha256": "6b7f7328a20a577c60481c843167a7a384801db657c6bde936cd1626ec442618",
+      "size": 1019
+    },
+    "modules/game_store/images/64/Ferocious_Table.png": {
+      "sha256": "5ea5085658c7e1086e8ecdeb0619f96a1d84060e6c93869b6cf1605e99cfc915",
+      "size": 930
+    },
+    "modules/game_store/images/64/Ferocious_Trunk.png": {
+      "sha256": "b5e7cee4b4593275e370aa17459e64667148688e5e94936b0b10b6be0ffa5361",
+      "size": 857
+    },
+    "modules/game_store/images/64/Ferumbras_Bust.png": {
+      "sha256": "267f2f62b0f07b0525fc47ba0c14f6268dbb0e1c7df14251a8e18e6c168f14b8",
+      "size": 1375
+    },
+    "modules/game_store/images/64/Ferumbras_Exercise_Dummy.png": {
+      "sha256": "d2b8af2b6f7f77518ba485b057bff08daf047a7c6bdff043e3a4ec17184b5563",
+      "size": 1098
+    },
+    "modules/game_store/images/64/Ferumbras_Portrait.png": {
+      "sha256": "ab4d8ac28f1a6c766bb035e3ec82140fd7a31a59265909b95dd9540c957366e0",
+      "size": 813
+    },
+    "modules/game_store/images/64/Ferumbras_Snowman.png": {
+      "sha256": "ee8395ec56f4182f427cfaea5cdc27b17a59f293fada0e20e2eac32d9deb30e9",
+      "size": 2185
+    },
+    "modules/game_store/images/64/Festive_Filled_Shoes.png": {
+      "sha256": "cf58c76d46dbe34fd0bbcc71a5c3be773e8b2a9c1f9ba7675fe7fbbf82ef2fb1",
+      "size": 536
+    },
+    "modules/game_store/images/64/Festive_Fireplace.png": {
+      "sha256": "2d5ffa190e2f28e2a09f5893fe42fa1ef6551a089d2eea17f50a7f3621bbe19c",
+      "size": 2213
+    },
+    "modules/game_store/images/64/Festive_Mammoth.png": {
+      "sha256": "1e9f7046b3cd2045f8de21cbf607ff331eae976d13aaa4a998a5e18bd1bfd07c",
+      "size": 2573
+    },
+    "modules/game_store/images/64/Festive_Pile_of_Presents.png": {
+      "sha256": "9216262614fa0d1473aa1b50240f962cf51916cdc7578b4c031068d0d773c77a",
+      "size": 1064
+    },
+    "modules/game_store/images/64/Festive_Pyramid.png": {
+      "sha256": "9360dc611f742638ace73b27884e144942beb5b6db6785b51cbe0ad13c8f6750",
+      "size": 1034
+    },
+    "modules/game_store/images/64/Festive_Rocking_Chair.png": {
+      "sha256": "1264c3319b8123f36f34485cb0463ddddfe88957b2a7e42d1195b57d1644c276",
+      "size": 1073
+    },
+    "modules/game_store/images/64/Festive_Sack_of_Presents.png": {
+      "sha256": "2d37d5db81a01d19345c8f00c948810854e24d8cd3d200ae73bdc4defa1b864e",
+      "size": 1662
+    },
+    "modules/game_store/images/64/Festive_Sleigh.png": {
+      "sha256": "c3be9393a88498436255979e38ae68fb4f83267021586086656e905e24609590",
+      "size": 709
+    },
+    "modules/game_store/images/64/Festive_Snowman.png": {
+      "sha256": "086fa160f6c6d0d0f907e2e0c56d05d5dc2a2732fc14a0503dde97a8f898700f",
+      "size": 1456
+    },
+    "modules/game_store/images/64/Festive_Table.png": {
+      "sha256": "d95868cc5d2dbfd9574f8bc4dbfd5e7de95743b96e4b3d73a7e98aa85c442bf5",
+      "size": 2293
+    },
+    "modules/game_store/images/64/Festive_Tree.png": {
+      "sha256": "c2e07d948c11347fb9942cb51d835c4a374ec64f94d6f4e5fff114eddb129078",
+      "size": 2404
+    },
+    "modules/game_store/images/64/Fire_Bomb_Rune.png": {
+      "sha256": "4f5c638b19f2dd742fb2d6d34b8eff3c4249bae067503ebf5d970b677dbe94cf",
+      "size": 1049
+    },
+    "modules/game_store/images/64/Fire_Field_Rune.png": {
+      "sha256": "72228e8b1b1166285c62e9b571fdb5177aa5f93dd426d644120647f3dfcaafb5",
+      "size": 1234
+    },
+    "modules/game_store/images/64/Fire_Wall_Rune.png": {
+      "sha256": "32aab3bf482ca098a1d327f8bb73387d92cc58cf9c85e95541a284c275feb7c2",
+      "size": 1077
     },
     "modules/game_store/images/64/Fire_of_the_Suns.png": {
       "sha256": "4167680d5ff1ca869f326de22e7f3fd5f2d25c087389c792c5cb51c65b500396",
       "size": 3723
     },
+    "modules/game_store/images/64/Fireball_Rune.png": {
+      "sha256": "0a1c9f63900c74cf993bbbbb07ec773208aaafafcfd5898223c21e756d406546",
+      "size": 1051
+    },
+    "modules/game_store/images/64/Fish_Hook_Board.png": {
+      "sha256": "ee76621cea992fb0e4feef048c6b13c91e58a7d045d9c7776b613f9d8120e24a",
+      "size": 1065
+    },
+    "modules/game_store/images/64/Fish_in_a_Tank.png": {
+      "sha256": "90dca02265b58c48321a2b23f161434b2b101ac2c1b266e0e1bbd27bec69d688",
+      "size": 1559
+    },
+    "modules/game_store/images/64/Flamesteed.png": {
+      "sha256": "074bcb51eaf48bc3516fb09b36c4f74f56078aac034b3c8746ae4a71d3fbe0b5",
+      "size": 2045
+    },
+    "modules/game_store/images/64/Flitterkatzen.png": {
+      "sha256": "5a18cd25349bfe35d86fd427c663be5c28d52f4ce0d5076ca724302c276d85f2",
+      "size": 2171
+    },
+    "modules/game_store/images/64/Floating_Augur.png": {
+      "sha256": "503a27ef54c7b71dcfcc8fa6213279b9ae486a2e9e8dbec45617ca66421b3810",
+      "size": 1662
+    },
+    "modules/game_store/images/64/Floating_Kashmir.png": {
+      "sha256": "e509ab5cdd7a3d6cd677a265363ce4eec65c1f449b24ab4c67a85ebe3d04d57a",
+      "size": 2186
+    },
+    "modules/game_store/images/64/Floating_Sage.png": {
+      "sha256": "7fc37ee21ab2642ee818633f76bb4977a9c218f8aea5232741b0224cde1a86b6",
+      "size": 1770
+    },
+    "modules/game_store/images/64/Floating_Scholar.png": {
+      "sha256": "5f64f0a77b3ed9cd9f138c5c487ca510ebc0a30f52e895de159404200819e0ad",
+      "size": 1748
+    },
     "modules/game_store/images/64/Flower_Bed.png": {
       "sha256": "1460187f6875ef8a721177b2ebf344272d127ea4e1b014e6cfbe2d28876017ed",
       "size": 3803
+    },
+    "modules/game_store/images/64/Flower_Cabinet.png": {
+      "sha256": "36eaeef1d4e70cd8f85c98df48a494de93830d98a52b047dc09bdfe02d165080",
+      "size": 2188
+    },
+    "modules/game_store/images/64/Flower_Chair.png": {
+      "sha256": "5f1dfe20c86b20854ab2ae52796e8e5aab94aec54203a49d67839e8ccc3deed5",
+      "size": 1072
+    },
+    "modules/game_store/images/64/Flower_Chest.png": {
+      "sha256": "883519eef5b97278812e758ee1180fcc98c52fcf5680cfa498fab54da7563c89",
+      "size": 1052
+    },
+    "modules/game_store/images/64/Flower_Table.png": {
+      "sha256": "fcb8e71972647121f94b9d3c5e0d40c9cf5f5fae939cb7b06c874ddee811f2b2",
+      "size": 1455
+    },
+    "modules/game_store/images/64/Fluorescent_Fungi.png": {
+      "sha256": "5e1528064e9ad7e6672c41d4aed260ed02b5298f074e7c338fa81d01b0a7eca9",
+      "size": 749
+    },
+    "modules/game_store/images/64/Flying_Divan.png": {
+      "sha256": "9fc7beb6fc5ff2ccca5ff51e1f49131aef775a4fb54262e112152f09ceaacc9e",
+      "size": 2342
+    },
+    "modules/game_store/images/64/Forge.png": {
+      "sha256": "fa4dda225abc3633ffca194abe965c757f7b88cde47e691aa5212f569fa06b99",
+      "size": 1986
+    },
+    "modules/game_store/images/64/Forget-Me-Not.png": {
+      "sha256": "5a28fa74cae60ec706e7e38719ad8ea47ee9f0e4f7205fdee25c4501ac0f78d8",
+      "size": 851
+    },
+    "modules/game_store/images/64/Four_Hearts_Lamp.png": {
+      "sha256": "d02d23626319e082959adbe6453c6c922bcdfe13a70b5631f0425e09b19ac901",
+      "size": 1813
+    },
+    "modules/game_store/images/64/Frostbringer.png": {
+      "sha256": "8435d3a4a9d2bfa32287daeef6a20e7aabdfac8fcb8385c00bfae4bd74d8dbf7",
+      "size": 2682
+    },
+    "modules/game_store/images/64/Frostflare.png": {
+      "sha256": "c8bcedf0751c99107328f47d72f91f10595766d222ecc16b38c206e44bd9a525",
+      "size": 1356
+    },
+    "modules/game_store/images/64/Gilded_Crown.png": {
+      "sha256": "0b51bedeb03bdb14df6f91fe112184384fb5627d670962abc7a37b0afd9338e2",
+      "size": 1163
+    },
+    "modules/game_store/images/64/Gilded_Imbuing_Shrine.png": {
+      "sha256": "124d16e44524417e0e927a32c040d825511a17937a350bd84392a4a619ba757d",
+      "size": 1837
+    },
+    "modules/game_store/images/64/Glacier_Vagabond.png": {
+      "sha256": "402dc42c4b21ad32c35af1cdd4d5befd26591863adc18a1d2eb5e40ba5965127",
+      "size": 2643
+    },
+    "modules/game_store/images/64/Gloom_Widow.png": {
+      "sha256": "6d98113e2379833e2c077504a89d809bfb3883d7bf31ea23e1dccf0701c95163",
+      "size": 1965
+    },
+    "modules/game_store/images/64/Gloomwurm.png": {
+      "sha256": "a628d70934419f942e53cdd64db55fce27cfd425c40fd3ad5e0922e4242bf7f8",
+      "size": 1711
+    },
+    "modules/game_store/images/64/Gloomy_Poisonous_Fungi.png": {
+      "sha256": "20f27feda96b163539ec81ca9899aacec2342a03f3e60df6d3d72a3d65670c6f",
+      "size": 687
+    },
+    "modules/game_store/images/64/Glowing_Sulphur_Fungi.png": {
+      "sha256": "a8f2aaf201bb834353be8f7e5a4449e4150d95e461ee04383a6e0a32a3ee603a",
+      "size": 845
+    },
+    "modules/game_store/images/64/Glowworms.png": {
+      "sha256": "93f32f8fbd219328237e4bf2827873d618689a9b59d52f4200b268e59be6c429",
+      "size": 1959
+    },
+    "modules/game_store/images/64/Gold_Converter.png": {
+      "sha256": "2d7cd8d1434f31c0aa43860414e8fadea39ab32f1bf5a45b3a428b46f054f97e",
+      "size": 1452
     },
     "modules/game_store/images/64/Gold_Pouch.png": {
       "sha256": "0e5ca001f63fafccedf6526513deced5b0a536699af84af8db9bfc76e3656db4",
       "size": 3964
     },
+    "modules/game_store/images/64/Gold_Sphinx.png": {
+      "sha256": "1ac605fdf9e19c36d7606ec8b946b043bb5aa1511a2c138a7ee2503952ef0337",
+      "size": 1764
+    },
+    "modules/game_store/images/64/Golden_Demon_Skull.png": {
+      "sha256": "d62bdf9744245aed53a051befa56e2067f9f0deb727c1b911675dca9c372bc42",
+      "size": 1166
+    },
+    "modules/game_store/images/64/Golden_Dragon_Tapestry.png": {
+      "sha256": "3f1070f640985b0575566ddf561b963d33bc86f7193bb4e1836f0815c2f90fb8",
+      "size": 1644
+    },
+    "modules/game_store/images/64/Golden_Dragonfly.png": {
+      "sha256": "08edc24929f5c96c766de2939df01201df694bfcce7b1dd68c1754769ac0cee5",
+      "size": 2057
+    },
+    "modules/game_store/images/64/Golden_Minotaur_Skull.png": {
+      "sha256": "f28099d19d22a313d808e5127cb91ec2d20d3a88a409de377979525fefed3a01",
+      "size": 777
+    },
+    "modules/game_store/images/64/Gorongra.png": {
+      "sha256": "ccb0688e0e715929cbdef5f43e25ec8b110d2073faf189a2cc7c13515c9ca038",
+      "size": 1914
+    },
     "modules/game_store/images/64/Grandiose_Bed.png": {
       "sha256": "66a9a20f93ef6fc9330c6be6aaa68a6bd71b7b10eaf6f91b06375619d309f672",
       "size": 3883
     },
+    "modules/game_store/images/64/Grandiose_Carpet.png": {
+      "sha256": "90f8adba636611d50062fbb34cd25ecae7ccb590db145bc9e4a2f8f9937722a3",
+      "size": 1358
+    },
+    "modules/game_store/images/64/Grandiose_Chair.png": {
+      "sha256": "4e2996fb5377a4ee8526fd6ca570e53cefd33372a8e0801a5144a67bc001cdff",
+      "size": 720
+    },
+    "modules/game_store/images/64/Grandiose_Couch_Left.png": {
+      "sha256": "997565c9042e3cce6e7e078ef342854dba8f16bf6addc8fe2f54fba2d616604e",
+      "size": 886
+    },
+    "modules/game_store/images/64/Grandiose_Couch_Middle.png": {
+      "sha256": "0610eedd3da7180a8f3705af50e6a207f87b295cad72d6a9d989790003165d33",
+      "size": 457
+    },
+    "modules/game_store/images/64/Grandiose_Couch_Right.png": {
+      "sha256": "e687b27bd6b7010f0af74041979ec92d5376099bc42bc3e0ab98892714c0d6c1",
+      "size": 531
+    },
+    "modules/game_store/images/64/Grandiose_Cupboard.png": {
+      "sha256": "f95c67fe68338d6f3a1badf10dddbf3dda31a2941af25a9cc206f48f80672482",
+      "size": 799
+    },
+    "modules/game_store/images/64/Grandiose_Gilded_Chest.png": {
+      "sha256": "64ef53bb2f28232e6c4088cfa3d6b591ef47a692f83b125218af021a1b08608a",
+      "size": 560
+    },
+    "modules/game_store/images/64/Grandiose_Lamp.png": {
+      "sha256": "198e34110d4c99b92d91a3802f87331d379b967e925259f610e857ea29ed402f",
+      "size": 611
+    },
+    "modules/game_store/images/64/Grandiose_Painting.png": {
+      "sha256": "510173fca51e98cd37630130224af089a0c705e087b7921eafc0ed42cf85b414",
+      "size": 568
+    },
+    "modules/game_store/images/64/Grandiose_Refined_Chest.png": {
+      "sha256": "3873bcf512c480718a238ddd09f17e8a2075ccde3a272750b88e6a632847f4f8",
+      "size": 576
+    },
+    "modules/game_store/images/64/Grandiose_Table.png": {
+      "sha256": "e17728e60a2cf3aaadc91166bf07ff3ab70709967a130080ffa53b51d13a8073",
+      "size": 783
+    },
+    "modules/game_store/images/64/Grass.png": {
+      "sha256": "89defaea16128ecf3b6d41c560ff4328d46629a68556d9b3c4a084fe4089d8b2",
+      "size": 745
+    },
+    "modules/game_store/images/64/Great_Fireball_Rune.png": {
+      "sha256": "9f48bfbd73e4ebcea687896d3cc52e1b4590bcd8bff1dea08a2535e453a8984a",
+      "size": 1100
+    },
+    "modules/game_store/images/64/Great_Health_Cask.png": {
+      "sha256": "0399d6d38df1a7ea19063256414bf3c12b8e77416ac4f78e8e6a452afba2adb9",
+      "size": 822
+    },
+    "modules/game_store/images/64/Great_Health_Keg.png": {
+      "sha256": "4b2289f3df3217db93852ba97b67f8c78e2606b8539450976e633613e949986f",
+      "size": 475
+    },
+    "modules/game_store/images/64/Great_Health_Potion.png": {
+      "sha256": "64d6602cfdfc0c7be5de8f519d4cc293373661f43ea558b9e37af5bf23f06032",
+      "size": 3173
+    },
+    "modules/game_store/images/64/Great_Mana_Cask.png": {
+      "sha256": "bf71a96fe63acab44a3eb48002bd49e99ee72f096a5b15ea99c530234d984bc7",
+      "size": 822
+    },
+    "modules/game_store/images/64/Great_Mana_Keg.png": {
+      "sha256": "491f91471101abe6571b67753d88fda3d9725eb4cac9cff55a2a04098f17ef1f",
+      "size": 1072
+    },
+    "modules/game_store/images/64/Great_Mana_Potion.png": {
+      "sha256": "eb263dc64e3cab6ba3de7db11ce3da56d6c3e03b95efbbcf264d261477258a10",
+      "size": 3417
+    },
+    "modules/game_store/images/64/Great_Spirit_Cask.png": {
+      "sha256": "ff4c6186217ad6657a52482477b0067d31877831eaf8962a8d3e5ee2abd0b0df",
+      "size": 3904
+    },
+    "modules/game_store/images/64/Great_Spirit_Keg.png": {
+      "sha256": "5c50e7c9dcb7e45e650e9abbb918eb84a1e22785d76957407dd6ee7d54402597",
+      "size": 1063
+    },
+    "modules/game_store/images/64/Great_Spirit_Potion.png": {
+      "sha256": "b0eef101d137f61463b8a8d9d44c6af99b88fd51898c3c50400814574bcc084d",
+      "size": 1396
+    },
+    "modules/game_store/images/64/Green_Round_Cushion.png": {
+      "sha256": "6216ef7d6b7da560a1e0585c979fe5bafd446abf83e2c3c4e4342ecd11f25646",
+      "size": 800
+    },
+    "modules/game_store/images/64/Green_Square_Cushion.png": {
+      "sha256": "9b23f7c8a6aa13d605f4f042ff84bfbb64a2ec8cc9c4c1efef1e7631fa89d09f",
+      "size": 842
+    },
+    "modules/game_store/images/64/Grinding_Wheel.png": {
+      "sha256": "fef67a4ffe392705b5ba0b362c24031cda759b25e4b59a48a39a46c171f2d75a",
+      "size": 1015
+    },
+    "modules/game_store/images/64/Guzzlemaw_Grub.png": {
+      "sha256": "a13f6caf2fba6ab810a88fd4ee6a272dd58bd7edcf7cc7d9da559267b33035da",
+      "size": 3685
+    },
+    "modules/game_store/images/64/Hailstorm_Fury.png": {
+      "sha256": "9c5b69f71e70ae27ca6598933b95ebe59480caa0ca6671883b613ed1700a7835",
+      "size": 2521
+    },
+    "modules/game_store/images/64/Hamster_in_a_Wheel.png": {
+      "sha256": "8c752ca5999bcac64308cb3ebe7df93df530cde24326427486446e67ec03d3f8",
+      "size": 1272
+    },
+    "modules/game_store/images/64/Health_Cask.png": {
+      "sha256": "550bf784dee55ad7710bc0310f7989bc73631aa6da321745f1e667211f715100",
+      "size": 793
+    },
+    "modules/game_store/images/64/Health_Keg.png": {
+      "sha256": "ac359a16da3f7fa5a5eb41642e8a42459800e3006f0ba680861971e1eddb3d6c",
+      "size": 409
+    },
+    "modules/game_store/images/64/Health_Potion.png": {
+      "sha256": "da569cc87e9239532139515ce5f4b6d6f69dc60fdba67db372773c180ede94f8",
+      "size": 809
+    },
+    "modules/game_store/images/64/Heart_Cabinet.png": {
+      "sha256": "b4e0d1f65de6966ae725303da75c4e843e4716298dbf79d1f1b496baf843abaf",
+      "size": 2890
+    },
+    "modules/game_store/images/64/Heart_Chair.png": {
+      "sha256": "724c5fb82ed21530d34a1a1ce67ddfc21dd8ad0f33e45f0daa61dded536d4cb0",
+      "size": 1537
+    },
+    "modules/game_store/images/64/Heart_Chest.png": {
+      "sha256": "33d4483e37afbe17455c9d86cb8344fc358cf91ae6586dc696e1ef740b28f080",
+      "size": 1218
+    },
+    "modules/game_store/images/64/Heart_Lamp.png": {
+      "sha256": "062263e435478ae3efd8c007ececaa8c8186927d900101a7ed22dc7c81bedb99",
+      "size": 1597
+    },
+    "modules/game_store/images/64/Heart_Table.png": {
+      "sha256": "1a26d0f1a28731ed907a71a4e5be4962165a1ae8118569fe9b68d1604e9aad61",
+      "size": 1094
+    },
     "modules/game_store/images/64/Heart_of_the_Mountain.png": {
       "sha256": "6f790b29fa5993323c05928fbe187fee799929d3f82412bd3237ff9cb3ee7f23",
       "size": 3895
+    },
+    "modules/game_store/images/64/Highland_Yak.png": {
+      "sha256": "36efc485ff2b808828898c0d53b5172a64f4866a63f86d7d5c5fb4522b7af640",
+      "size": 2647
     },
     "modules/game_store/images/64/Hireling_Banker.png": {
       "sha256": "843209441ce286ec87bbcb525916f05fde209c7b1f45328db65350e63b54bdef",
@@ -58461,41 +59401,1061 @@
       "sha256": "13ae77c3e37246b4e52390cb44233b98fe823d85db508dfb4fa4e069f3e93e81",
       "size": 3795
     },
+    "modules/game_store/images/64/Holiday_Mammoth.png": {
+      "sha256": "e74a2b3f3565f99d5d193a66645cdfb25524c02c2e4b82b28e19c4cf2b8a321e",
+      "size": 2633
+    },
     "modules/game_store/images/64/Homely_Bed.png": {
       "sha256": "00e5ca4a9586dc739247d2e9ad391c93dc17bd64ed3b06a8695274721bbb57ab",
       "size": 3781
+    },
+    "modules/game_store/images/64/Hrodmir_Chair.png": {
+      "sha256": "89084ebf8be2817e9aa537493d09b23d9fd1e30216cd47ee4f8c94333e07c984",
+      "size": 1187
+    },
+    "modules/game_store/images/64/Hrodmir_Chest.png": {
+      "sha256": "ee80935873da149226abacc9808b976fa0273d28d76e8ed534c58c8f93dd74b9",
+      "size": 1363
+    },
+    "modules/game_store/images/64/Hrodmir_Cupboard.png": {
+      "sha256": "da171f4dc21c4aa1f3109b658d232a623b7283e7b2a8ee40b281e4cfadbf7b9d",
+      "size": 1952
+    },
+    "modules/game_store/images/64/Hrodmir_Table.png": {
+      "sha256": "6707813f5b995d9ce6ebcd9146b1bd695515062e7f5342efac5db38c807d4f8e",
+      "size": 1151
+    },
+    "modules/game_store/images/64/Hrodmir_Weapons_Rack.png": {
+      "sha256": "2259571b73490567b72e19254717693d15e9f7b5b1a7163ff3f0e320ae2b366c",
+      "size": 838
+    },
+    "modules/game_store/images/64/Hyacinth.png": {
+      "sha256": "650c96b7fbc5b180dc499ffa98038c264db352876e833f656ae4ec9dc68c5c06",
+      "size": 1383
+    },
+    "modules/game_store/images/64/Ice_Cabinet.png": {
+      "sha256": "3368cdf205243a62caabf9da31c9973cb1c31e813b6b4bed4fb8f5c23ea9f51d",
+      "size": 1855
+    },
+    "modules/game_store/images/64/Ice_Chandelier.png": {
+      "sha256": "b5d8b1b82cc353a669c0d09d8c22e6e17122caaaa82e2d3c002fd613ab51613e",
+      "size": 1563
+    },
+    "modules/game_store/images/64/Ice_Chest.png": {
+      "sha256": "37bb9fd57f3ba45d0fa9c7fe11e4d495144148434ab13d4206175ad3e8a0403b",
+      "size": 1185
+    },
+    "modules/game_store/images/64/Ice_Stool.png": {
+      "sha256": "0fa5947c4bb96f2eeb7c311a7f004d8541348ac8506b3eb7db1aebf9407f17c7",
+      "size": 906
+    },
+    "modules/game_store/images/64/Ice_Table.png": {
+      "sha256": "9785d354bdd17f43d1e5c746eea9099c59caca033d7b0c59c45612d1966f8cb3",
+      "size": 1512
+    },
+    "modules/game_store/images/64/Icebreacher.png": {
+      "sha256": "1b55c976299c68911ebff579ec6111818bd286b72b7d8bf238af7952e9900474",
+      "size": 2707
+    },
+    "modules/game_store/images/64/Icicle_Rune.png": {
+      "sha256": "9c4c9eb9a87d945a5de550f484e74f737c8faa82458e635f6e2a893408da0d1a",
+      "size": 1080
+    },
+    "modules/game_store/images/64/Idol_Lamp.png": {
+      "sha256": "70b2a0404d06862dbafc0c3c3d7c4776b931840ca91cd44a4f1a41e6b11062e8",
+      "size": 1474
+    },
+    "modules/game_store/images/64/Imbuing_Shrine.png": {
+      "sha256": "c80d8d33a0073d270917d4d3836f1b7f973798d49d46581f5f31da1d345852ee",
+      "size": 1482
+    },
+    "modules/game_store/images/64/Incomprehensible_Riches.png": {
+      "sha256": "b6920c49db8c8bcf1d290a5d05764aa8c304b73d2aa389c201df1d716a3f1657",
+      "size": 1577
+    },
+    "modules/game_store/images/64/Ink_Spotted_Koi.png": {
+      "sha256": "41d6e3c21a78c58bceb317f9ee2203e6c8fef880cd7fd75855c112ad00295622",
+      "size": 1425
     },
     "modules/game_store/images/64/Instant_Reward_Access.png": {
       "sha256": "8722d5f58dcf3a0ab6c19254fb9a319dd8b8db08de395a0d9af79c21895940f8",
       "size": 4050
     },
+    "modules/game_store/images/64/Intense_Healing_Rune.png": {
+      "sha256": "c736ed74139eca272bad517116a01d7d7887104fc403415b29d97a8dc0125fee",
+      "size": 892
+    },
+    "modules/game_store/images/64/Ivory_Fang.png": {
+      "sha256": "011a641a23f17464323e4d4d09177cd46f532abc415dbb319dd5386b6e531e73",
+      "size": 2738
+    },
+    "modules/game_store/images/64/Jackalope.png": {
+      "sha256": "9920c0ee0189c446d045a32cfbd89e48c9a8e918817367b75f292980b100aeca",
+      "size": 2614
+    },
+    "modules/game_store/images/64/Jade_Lion.png": {
+      "sha256": "ba43cb79f7647dab1422a149fefa10149483d909f01d91cf4bebe04d7668f520",
+      "size": 1960
+    },
+    "modules/game_store/images/64/Jade_Pincer.png": {
+      "sha256": "84204b3baa502424442b34769399baafed75bbafa1d4b061d749ee356749c425",
+      "size": 2313
+    },
+    "modules/game_store/images/64/Jade_Shrine.png": {
+      "sha256": "b5c858222ba29ac80467035d01871e7ba753fa4b4cb05811f0f476047b2f8318",
+      "size": 1412
+    },
+    "modules/game_store/images/64/Jousting_Eagle.png": {
+      "sha256": "f6f5ad371497b215ba1bc58500348d5c5e04e1afc9cdb7705a8c786b0425e839",
+      "size": 2212
+    },
+    "modules/game_store/images/64/Jousting_Eagle_Baby.png": {
+      "sha256": "b5e779a563f9599edc58d034d9d091874f2ed00566ef81a2853e1d8c1ef07c38",
+      "size": 1257
+    },
+    "modules/game_store/images/64/Jousting_Horse.png": {
+      "sha256": "98587ceb480cdc0b81fd3aa5854c0b401313e2e13d0bd32f86e9d9ae27f7c546",
+      "size": 2616
+    },
+    "modules/game_store/images/64/Jungle_Saurian.png": {
+      "sha256": "28ab45f3d27fd1168661a2b9b325a11df25af6d2fa3636f1795fd9387eaa0cf8",
+      "size": 1821
+    },
+    "modules/game_store/images/64/Jungle_Tiger.png": {
+      "sha256": "4a8388d38b117ff9770710ffe2de0c9bc749e9c0d56c4895db12528d9176e1b6",
+      "size": 2707
+    },
+    "modules/game_store/images/64/Katana_Display.png": {
+      "sha256": "e27525f8fb910403fac06540d1c30cf40c880639ff53e1df0cb42cc81fefc260",
+      "size": 655
+    },
+    "modules/game_store/images/64/King_Tibianus_Bust.png": {
+      "sha256": "175a41700d6a5412688e2c70515ba771f585f4119f491510846dad382a645f95",
+      "size": 1527
+    },
+    "modules/game_store/images/64/Kitchen_Chair.png": {
+      "sha256": "7e691693b55f769014769437010aa08c0a9757db00ffaabe9759765b81efdd84",
+      "size": 693
+    },
+    "modules/game_store/images/64/Kitchen_Chest.png": {
+      "sha256": "dc1ff7110e753bee736419ff6c1f6700b899ccc1ce30aa580b4e6b91654eabda",
+      "size": 846
+    },
+    "modules/game_store/images/64/Kitchen_Clock.png": {
+      "sha256": "debbec80ec3ba8d611d346bcbac313616ffaea688c23e393ea7ffb6e1fb058d7",
+      "size": 661
+    },
+    "modules/game_store/images/64/Kitchen_Lamp.png": {
+      "sha256": "d88f5b46ed5a76b5282a388bdf384f4b10e1d00538f4b9f69a428f37a4c8052b",
+      "size": 1192
+    },
+    "modules/game_store/images/64/Kitchen_Shelf.png": {
+      "sha256": "c23ad1a0a58fd62c0ffe3825332c394b6faadfb380a77e5dfb1461dd2353a092",
+      "size": 705
+    },
+    "modules/game_store/images/64/Kitchen_Table.png": {
+      "sha256": "65978be12bf865fe7662ae4d861cacee1532ac29fabc6f3855728d952cd074f9",
+      "size": 1322
+    },
     "modules/game_store/images/64/Knightly_Bed.png": {
       "sha256": "7fba06ff853b811ee121cc2379c0c1d04f3a57b223787ea37941bbc9dae751be",
       "size": 3984
+    },
+    "modules/game_store/images/64/Knightly_Cabinet.png": {
+      "sha256": "8f3bcf7830f7295a2edbc4cc583e336f3b773b541f2708011d969ebaaa7602c9",
+      "size": 1638
+    },
+    "modules/game_store/images/64/Knightly_Candelabra.png": {
+      "sha256": "dd363eedc92d06c98f9c3e2bb2d8479fad095bb18a0175152cc400fdf960f9ad",
+      "size": 1068
+    },
+    "modules/game_store/images/64/Knightly_Candle_Holder.png": {
+      "sha256": "2420dec9cb1185b364123e58c1f0924e1bdd0b8a2467f64d6e77a805e7e65eb8",
+      "size": 1074
+    },
+    "modules/game_store/images/64/Knightly_Chair.png": {
+      "sha256": "ac49e641801816357838caf34dd09aab5e8e96f38e30015160eb3b405602a7fc",
+      "size": 913
+    },
+    "modules/game_store/images/64/Knightly_Chess_Table.png": {
+      "sha256": "9dcee45d706beb0f0ab771ba2c78726ca9f409fc0d7279610085e404c24a0832",
+      "size": 879
+    },
+    "modules/game_store/images/64/Knightly_Chest.png": {
+      "sha256": "62412daacb217c946a75f10c5f743486d646d7037e7856fa62d39168cecadfc4",
+      "size": 1323
+    },
+    "modules/game_store/images/64/Knightly_Decorative_Shield.png": {
+      "sha256": "40cdabaf9408bdc2f8f476b6aed7d5b6e1a80b9f6b3fd604d8498b7dc89efdd7",
+      "size": 1204
+    },
+    "modules/game_store/images/64/Knightly_Fire_Bowl.png": {
+      "sha256": "2886d1aa3ac6a8b602003e5423571c733166093457400efb4c95cda869271dee",
+      "size": 735
+    },
+    "modules/game_store/images/64/Knightly_Guard.png": {
+      "sha256": "64989368bc7a9ca1f63ff60dc50334c50b1e35f7cc67875fe8c2e743701acd20",
+      "size": 2044
+    },
+    "modules/game_store/images/64/Knightly_Sword_Lamp.png": {
+      "sha256": "e1741811a9e1a05d600247138d89bb1f54e981161c6c45e3194552aa8eaf404e",
+      "size": 1069
+    },
+    "modules/game_store/images/64/Knightly_Table.png": {
+      "sha256": "8e94380f523f2ac750fe1db6a3c67ecbe241785b122739672e2477612c971855",
+      "size": 1069
+    },
+    "modules/game_store/images/64/Knightly_Wall_Lamp.png": {
+      "sha256": "63b3d92635bdf1f8fb4fe56b03af34aa215f068f3470a7465155d711f9564eba",
+      "size": 913
     },
     "modules/game_store/images/64/Kraken_Bed.png": {
       "sha256": "e52ea9f9dcb329b53fd73a05a7bc25780e58557e8e564e160ff169597bf4ea9c",
       "size": 3805
     },
+    "modules/game_store/images/64/Kraken_Buoy_Lamp.png": {
+      "sha256": "14a2c3c14fb85f84e917b3502790d5dd05368c69bf571e5bc4c1d7d68bd8b8f2",
+      "size": 768
+    },
+    "modules/game_store/images/64/Kraken_Cabinet.png": {
+      "sha256": "70bb0f02392024b460cffd5399b5619f2a9a93dc9be458c74d8be09b9bd6916b",
+      "size": 2169
+    },
+    "modules/game_store/images/64/Kraken_Chair.png": {
+      "sha256": "757e4ac451d03dfa7a2887e4981af4d5ffa939b3116cd87a2ad1a7ee618e7fa9",
+      "size": 1024
+    },
+    "modules/game_store/images/64/Kraken_Chest.png": {
+      "sha256": "2bbd260e1d222dc3ce9fc1c0db76f84d7e9b1433e621ebb1cc49e851fe195d39",
+      "size": 990
+    },
+    "modules/game_store/images/64/Kraken_Table.png": {
+      "sha256": "1d0bf9a2dfad58a4685887aecf01090c5c0b7b6fe37f7ead7f0f1aa39e639571",
+      "size": 853
+    },
+    "modules/game_store/images/64/Kraken_Tentacle_Lamp.png": {
+      "sha256": "77953a1752b23ef7f7337c5f22f33af0f8183a11a666cc1d8cf521a78720592c",
+      "size": 737
+    },
+    "modules/game_store/images/64/Kraken_Watcher_Lamp.png": {
+      "sha256": "cc0bb27ce1e8d999ac4950c9ce7819dbadb2b5274d2c3c1108247e1212e06388",
+      "size": 980
+    },
+    "modules/game_store/images/64/Lagoon_Saurian.png": {
+      "sha256": "078f4aa8086bf91997a5054c1eef6575f3f0038f7fe00527c63589f30d190ec3",
+      "size": 1894
+    },
+    "modules/game_store/images/64/Lasting_Exercise_Axe.png": {
+      "sha256": "b4ecd4c1ef74b5a4c9c93367f9f515e321379ca412167a915d1c34700f53df86",
+      "size": 616
+    },
+    "modules/game_store/images/64/Lasting_Exercise_Bow.png": {
+      "sha256": "c70ab97b12885eacdc040cbcd4801a57fa185a8f8f42a727309bf0f7a6356c58",
+      "size": 522
+    },
+    "modules/game_store/images/64/Lasting_Exercise_Club.png": {
+      "sha256": "9cc9e23111834b7482f76c58d34dc86301fcb137c677d622c6830eab9a6e0dec",
+      "size": 622
+    },
+    "modules/game_store/images/64/Lasting_Exercise_Rod.png": {
+      "sha256": "1904e63c8184f5737df31acf5ad5b96fbb066ba0d555c6efc1ec70b8e5397352",
+      "size": 460
+    },
+    "modules/game_store/images/64/Lasting_Exercise_Shield.png": {
+      "sha256": "752b9efb8fef862b0acf52ca404b92fbce24bd2738a5b4fc159c466e8b4e9e3f",
+      "size": 720
+    },
+    "modules/game_store/images/64/Lasting_Exercise_Sword.png": {
+      "sha256": "394aeceaddf1ea7b7b1241d8654bab7fb714d7f2214a5d57c39d0d7563e6ea5b",
+      "size": 597
+    },
+    "modules/game_store/images/64/Lasting_Exercise_Wand.png": {
+      "sha256": "61f0fc30208269c94cfad6049e1fec135526ca89509d357982201708b800e3de",
+      "size": 495
+    },
+    "modules/game_store/images/64/Lasting_Exercise_Wraps.png": {
+      "sha256": "4d9df09f536487901999d6334a50a003af728188e3359662f7a88016968de9ec",
+      "size": 961
+    },
+    "modules/game_store/images/64/Leaf_Chair.png": {
+      "sha256": "9e7b5d34cd74874d98fa8069bf4161ec474c5297a54d331c93548bccd1e71a6e",
+      "size": 784
+    },
+    "modules/game_store/images/64/Leaf_Locust.png": {
+      "sha256": "a6fbd033b332523ca168053faf71cac9fce17f4fe91d7bb90753bf689239b18e",
+      "size": 2308
+    },
+    "modules/game_store/images/64/Leafscuttler.png": {
+      "sha256": "bcd9e7d4862a95e18a55518e59ee20d8bcf5da9f6fa47a790d73db3e23c2123b",
+      "size": 2919
+    },
+    "modules/game_store/images/64/Life_Buoy.png": {
+      "sha256": "7d279c26139db1eaff66bd113c04d52730bf1d5aa7fcfc9fa1c20e1ec7a47514",
+      "size": 1010
+    },
+    "modules/game_store/images/64/Light_Parquet.png": {
+      "sha256": "67e22fab8c27c9ed995ecfbeb89198856853eec52c2eb2e6e7561e07b0dd92f1",
+      "size": 2376
+    },
+    "modules/game_store/images/64/Light_of_Change.png": {
+      "sha256": "836127158e9995de9225b6dc8f0e11074069177c4b3b45e34b1b713e3bf0b44b",
+      "size": 1098
+    },
+    "modules/game_store/images/64/Lit_Predator_Lamp.png": {
+      "sha256": "e545d234486b8a764e363aa7f087273c7aa67f8c89d0857ca717c64eb8ae3502",
+      "size": 1443
+    },
+    "modules/game_store/images/64/Lit_Protectress_Lamp.png": {
+      "sha256": "d35e37509c920afafce4941c97657addc5cc4109089207f71a39ccf3511beae7",
+      "size": 1696
+    },
+    "modules/game_store/images/64/Lit_Skull_Lamp.png": {
+      "sha256": "1e780e417ba45069bb20b138f537a71c99b28dcb2f6964d6925e755058444530",
+      "size": 2843
+    },
+    "modules/game_store/images/64/Little_Big_Flower_Lamp.png": {
+      "sha256": "5e2a5e9b2284fda17d86ab4754622aafab884f2edb7c31e8b0cfc401d3cd1293",
+      "size": 1782
+    },
+    "modules/game_store/images/64/Log Chest.png": {
+      "sha256": "1cf482ae6663923fa73bc962849708cef7448b585ae57f045af20e29a68d600d",
+      "size": 756
+    },
     "modules/game_store/images/64/Log_Bed.png": {
       "sha256": "3c606a7056c7e09bd6f3652f07485d5767468dcf2c91829a0e32982b97da6f6a",
       "size": 3808
+    },
+    "modules/game_store/images/64/Loose_Opulent_Floor_Intarsia.png": {
+      "sha256": "16bcef2c608b7c52b48d1119136b1b8f0fc23ba85e60f35297d93229d99a91ea",
+      "size": 622
+    },
+    "modules/game_store/images/64/Lordly_Tapestry.png": {
+      "sha256": "99f1e83b3af555d0f48cefd8599b84674a50564a1cfd1e18db07d5b11e5b7c20",
+      "size": 15720
+    },
+    "modules/game_store/images/64/Luminescent_Fungi.png": {
+      "sha256": "19ac593abc569ba1b3e9edecdfbec180effceb7e9a1eeaf4ab8de3b44d7ee1ff",
+      "size": 877
+    },
+    "modules/game_store/images/64/Magic_Carpet.png": {
+      "sha256": "c28aac118ddec128112cc4aa2bbde3f0d7540a71cb7f965ddbb706268179c2f6",
+      "size": 2426
+    },
+    "modules/game_store/images/64/Magic_Gold_Converter.png": {
+      "sha256": "e6dbbb7a51137c819e314003985130fc868a16c7910c69074dcf061ad5ef70dd",
+      "size": 903
+    },
+    "modules/game_store/images/64/Magic_Wall_Rune.png": {
+      "sha256": "29468156ec24e407e9e2c3e1dc5d6ce259f30cdc2a62f71a55d860c85ae7f510",
+      "size": 1225
+    },
+    "modules/game_store/images/64/Magma_Skull.png": {
+      "sha256": "d0824dfe86144abfe0908ebcce8a1973029c3ead955b5f4437822a9878096d65",
+      "size": 1099
     },
     "modules/game_store/images/64/Magnificent_Bed.png": {
       "sha256": "e20ee745a4a9282c360b0d714d4bc549718e127c26745900ff56055d597e16cf",
       "size": 3790
     },
+    "modules/game_store/images/64/Magnificent_Cabinet.png": {
+      "sha256": "84f4c66eaa5500009b21299d5cacee0fdccc1d4a7c776fe066e637e2d0c3b7fd",
+      "size": 15962
+    },
+    "modules/game_store/images/64/Magnificent_Chair.png": {
+      "sha256": "6dba01654674cb103fb9ca138a855cda0a30c0340391f85903b868ddae730049",
+      "size": 15719
+    },
+    "modules/game_store/images/64/Magnificent_Table.png": {
+      "sha256": "aa3823e30b3bee5b22f0fa6d1724c889964d047c0d186b11b518665e6ab7f3fa",
+      "size": 15851
+    },
+    "modules/game_store/images/64/Magnificent_Trunk.png": {
+      "sha256": "97c85ef7e876d378ef88e8e7705c5ff3d4353b09ae8ca33badf7d4eb49bdb5a3",
+      "size": 732
+    },
+    "modules/game_store/images/64/Mailbox.png": {
+      "sha256": "534d28d1b1f30d3918500a01b17729f5e9d98451c49e7ecf95e40b62c4d5421c",
+      "size": 1987
+    },
+    "modules/game_store/images/64/Mana_Cask.png": {
+      "sha256": "369a958e54bb590782dcfb494aa6b6beca6c6185e6b397635070aee8aba0efe8",
+      "size": 795
+    },
+    "modules/game_store/images/64/Mana_Keg.png": {
+      "sha256": "9f58a09cd2e690d8975fc27e536532fe9cd3590840f5f8d2194e53edeb6affa0",
+      "size": 918
+    },
+    "modules/game_store/images/64/Mana_Potion.png": {
+      "sha256": "7bac96c0d7d848b4aa380c32304392bd32d3d74072b3bbafde208d8b63eb0fb6",
+      "size": 809
+    },
+    "modules/game_store/images/64/Marble_Floor.png": {
+      "sha256": "36ff45a2fdda34ac785dc045d5eced7278460dc3bf6a91b6a96b006c660bab6c",
+      "size": 3023
+    },
+    "modules/game_store/images/64/Marsh_Toad.png": {
+      "sha256": "cbd2da1fd3d33794ee170977a2c8753942875805b34d70c58e62aa0eba0bdca8",
+      "size": 2255
+    },
+    "modules/game_store/images/64/Menacing_Tapestry.png": {
+      "sha256": "c803899ef666c1f4a9de687aaf745c96732d8c3d5fa6060b0b92b69d41b751f3",
+      "size": 15676
+    },
+    "modules/game_store/images/64/Merchant_Portrait.png": {
+      "sha256": "b9f7fb1b08b918208ae1522be3bcdab6b5a659218188bf7d25e8d14d51a7e74f",
+      "size": 786
+    },
+    "modules/game_store/images/64/Mermaid_Figure_Head.png": {
+      "sha256": "638808d4025a3eefbbd0c160c40132151d565ba0f0c182e2e03a5938896c434b",
+      "size": 1175
+    },
+    "modules/game_store/images/64/Merry_Mammoth.png": {
+      "sha256": "6a5110a8bddd7afe2bb56397f8d7717e10386dfd8b79aae59191c897fbf377aa",
+      "size": 2419
+    },
+    "modules/game_store/images/64/Metal_Wall_Lamp.png": {
+      "sha256": "bcc9f38c08aca27733794d3cd5782775dbf08538a3af5bff40961dd41d2fc16a",
+      "size": 576
+    },
+    "modules/game_store/images/64/Midnight_Panther_Rug.png": {
+      "sha256": "86c38cd85113974ddbc4b1be353c78b4a9fbffc0a1d8feea5bfc664410d06a03",
+      "size": 1402
+    },
+    "modules/game_store/images/64/Minotaur_Skull.png": {
+      "sha256": "bd8a9c256647a2b2625495c540c89181f22414a822eb231f190556fd2ef7186c",
+      "size": 760
+    },
+    "modules/game_store/images/64/Mint_Ibex.png": {
+      "sha256": "40474cf397709ad2f550de2f7100de8186d68e1a7ed4b71e6cc9fa07b3ca4f3f",
+      "size": 1544
+    },
+    "modules/game_store/images/64/Model_Ship_Lamp.png": {
+      "sha256": "454f57c8c1b2a38a121a8915e01f26cd6f93480ed1fe40cdc581ae483a24d39f",
+      "size": 718
+    },
+    "modules/game_store/images/64/Monk_Exercise_Dummy.png": {
+      "sha256": "5ef7f3610f06a9d8188c14974bd174a46e9279f068f432b791226a285d77bc93",
+      "size": 981
+    },
+    "modules/game_store/images/64/Monkey.png": {
+      "sha256": "e262680a911e9e7cae2114de3820699535263e55b256d02c9c7fc92658f2704c",
+      "size": 10765
+    },
+    "modules/game_store/images/64/Moon_Carpet.png": {
+      "sha256": "b40cf14c3460ec144d83e2e0c1db9b5bf2bc6f56505b2aaf7dcccdec220b2f27",
+      "size": 973
+    },
+    "modules/game_store/images/64/Mould_Shell.png": {
+      "sha256": "d7b7903fefd9928f060bfb4b7de828b27bc7970cf83ccb582387491731d91fb8",
+      "size": 1459
+    },
+    "modules/game_store/images/64/Mouldpincer.png": {
+      "sha256": "4208c9d81ce9da08b640c634b7a6110066fb00b4da7a533241f32833a9b6ff74",
+      "size": 1175
+    },
+    "modules/game_store/images/64/Muffled_Snowman.png": {
+      "sha256": "0ffad25ab53b5b2e455c4dd1a31efafb697b6a62a875215223c0c9fda8c92ca1",
+      "size": 9134
+    },
+    "modules/game_store/images/64/Mystic_Raven.png": {
+      "sha256": "0e5f3067f231b23421f410cbead12fa95f706ee4e1f9957dc057b4290c937df4",
+      "size": 1498
+    },
     "modules/game_store/images/64/Name_Change.png": {
       "sha256": "0623e1ac8d16a54d302dde9facbb460ffcd99a91dc19686c0d9e40fcb122bb52",
       "size": 3725
+    },
+    "modules/game_store/images/64/Nethersteed.png": {
+      "sha256": "460955516a7b8669992cf756386f4df71de635f4fe356e036ada47ad88ebfd8b",
+      "size": 2031
+    },
+    "modules/game_store/images/64/Night_Locust.png": {
+      "sha256": "65632092123eb8e7528362ceee5984ee196e5d481a59cfa2d80c7947edeb522b",
+      "size": 2303
+    },
+    "modules/game_store/images/64/Night_Waccoon.png": {
+      "sha256": "f6394e05016e18a2a32a7d69dd43ac40f9a4fb11e00d0cf2ef6281cf48e36b60",
+      "size": 2021
+    },
+    "modules/game_store/images/64/Nightdweller.png": {
+      "sha256": "a9c20c1aa9bb6e37527c415154de5262704ee1af0bfabf745602186458efc990",
+      "size": 1356
+    },
+    "modules/game_store/images/64/Nightmarish_Crocovile.png": {
+      "sha256": "a5c59e8b84afd01bed1740f1dec35ee1c54b6aa3ed376f5da07720df35fcf0d2",
+      "size": 1297
+    },
+    "modules/game_store/images/64/Nightstinger.png": {
+      "sha256": "ac8172decc39a5be866f222417db03e64bbc2cca66c6c474b083bda0a516f9c6",
+      "size": 2186
+    },
+    "modules/game_store/images/64/Noctungra.png": {
+      "sha256": "cf380fad4352f4e893c21efeac5baa0620e6cddd6c4586ce3cb373d6c90964ea",
+      "size": 1904
+    },
+    "modules/game_store/images/64/Obsidian_Shrine.png": {
+      "sha256": "35933578fbf3445f0f3156c0e529fda50df20f27714944bf455f94d2cc40f3c3",
+      "size": 1403
+    },
+    "modules/game_store/images/64/Octoputz.png": {
+      "sha256": "9a7ef75939d690eaca12ca42bbb0d232ee98259781e13ef0fc04afbfaa7beb81",
+      "size": 1021
+    },
+    "modules/game_store/images/64/Ogre_Rowdy_Doll.png": {
+      "sha256": "cd0227cdf2bd1647d57b12ec1b435358cc9644f2941543e15f6771041fc338bf",
+      "size": 1750
+    },
+    "modules/game_store/images/64/Opulent_Book_Case.png": {
+      "sha256": "fd37360d6b5978f7febc062545d9a88dd444532346ccfb7e46c63eb2516c75d3",
+      "size": 950
+    },
+    "modules/game_store/images/64/Opulent_Chair.png": {
+      "sha256": "765b2e5a342ec7823b92e4c69e59cb7e3af926218cae7f04a757a9790730a02a",
+      "size": 743
+    },
+    "modules/game_store/images/64/Opulent_Chest.png": {
+      "sha256": "a10c363ad02aa26371036b779217e27022074fa13aaded8daf15dff1f99240cd",
+      "size": 1052
+    },
+    "modules/game_store/images/64/Opulent_Floor_Intarsia.png": {
+      "sha256": "a24c820fce685655d5984fa84e96ccca9ac8eeb8175b4ac84df7f0e570a75c49",
+      "size": 900
+    },
+    "modules/game_store/images/64/Opulent_Item_Stand.png": {
+      "sha256": "83d4f4a559c724f5601772f3942eb911a44283e2a55cb451fb48e54419390d4b",
+      "size": 705
     },
     "modules/game_store/images/64/Opulent_Kline.png": {
       "sha256": "1ccdfbb9447ad40076ddabf148f27ba682172e5abaa35660fa0b3cfa80534968",
       "size": 3787
     },
+    "modules/game_store/images/64/Opulent_Spice_Rack.png": {
+      "sha256": "6f8ed942bdf8a5da93a59ca4a82e1a47a3b0ee26759da8db11c70970120fde18",
+      "size": 850
+    },
+    "modules/game_store/images/64/Opulent_Table.png": {
+      "sha256": "7b02c5d7bc537f2749adc13989c792309433bd69756f920b91733ddf4ea8100b",
+      "size": 881
+    },
+    "modules/game_store/images/64/Opulent_Wood_Floor_Planks.png": {
+      "sha256": "9b72eaa2c573ee9d06dc5bb3ae13c0f0aa20b3406a35940ebefb2a0836915f03",
+      "size": 755
+    },
+    "modules/game_store/images/64/Opulent_Wooden_Floor.png": {
+      "sha256": "4d4e72e9e1ee58cff6fdf82fd3c34d10dd9b7bf266b65bd3904b48e55b355907",
+      "size": 1136
+    },
     "modules/game_store/images/64/Ornate_Bed.png": {
       "sha256": "a1471aee2e6d8768518c5c544ff0a6210c4ebc0cb412fe6a1a4b8d9f12878661",
       "size": 3771
+    },
+    "modules/game_store/images/64/Ornate_Cabinet.png": {
+      "sha256": "8accb09ec3c3797c66e1d9f221c38a7969f5fd3b0166a7e2098855a2577abd97",
+      "size": 1451
+    },
+    "modules/game_store/images/64/Ornate_Chair.png": {
+      "sha256": "38f65da4b1b110585b9b59f6122d0f9a15c5ef827593f75a72c71d64a1d65cb9",
+      "size": 1369
+    },
+    "modules/game_store/images/64/Ornate_Chest.png": {
+      "sha256": "dbcc73e86a412cf151343deb459d4009c11661d1ad1ac75104d3a006fca25899",
+      "size": 1029
+    },
+    "modules/game_store/images/64/Ornate_Mailbox.png": {
+      "sha256": "a4793c62de41455a9b4cd8338cffd25fc51225832b142a5b3c83a372a39ae4f6",
+      "size": 16328
+    },
+    "modules/game_store/images/64/Ornate_Table.png": {
+      "sha256": "11644154a2ebdf9cc177a026959c16fbc62452e49945f13de96e03e1b5d155b6",
+      "size": 1230
+    },
+    "modules/game_store/images/64/Outfit_Arbalester_Female_Addon_3.png": {
+      "sha256": "e4630cb0b381afa70cc939af3ad1be95bb862bc69dee50ebc27c25ecebc18773",
+      "size": 1450
+    },
+    "modules/game_store/images/64/Outfit_Arbalester_Male_Addon_3.png": {
+      "sha256": "47d1a94e26582d3527195abb6da35d7d0f73385bef349bbb32d89fb5fc574ceb",
+      "size": 1439
+    },
+    "modules/game_store/images/64/Outfit_Arena_Champion_Female_Addon_3.png": {
+      "sha256": "43d2c8de610aafb7b54d847854236ece500b0839d83633b9a2e3ec84a7c96acb",
+      "size": 1526
+    },
+    "modules/game_store/images/64/Outfit_Arena_Champion_Male_Addon_3.png": {
+      "sha256": "b9787a3c1a668ac677274a01e4632ee94bd958fa5ba9ddeffcbc1128868aa6be",
+      "size": 1567
+    },
+    "modules/game_store/images/64/Outfit_Armoured_Archer_Female_Addon_3.png": {
+      "sha256": "e8d7901f2f6ed6aed919653ceb5c9478299df376788b178813c6caf4491866f8",
+      "size": 1194
+    },
+    "modules/game_store/images/64/Outfit_Armoured_Archer_Male_Addon_3.png": {
+      "sha256": "d2802cdad818eb51b481dfaa4086014bc14b9f59c130b442266fccf08b957223",
+      "size": 1220
+    },
+    "modules/game_store/images/64/Outfit_Beastmaster_Female_Addon_3.png": {
+      "sha256": "a417d4e745bbaf422a63cefa76b3ad47c9560713c067d03cf1a8553973c6e8a3",
+      "size": 2230
+    },
+    "modules/game_store/images/64/Outfit_Beastmaster_Male_Addon_3.png": {
+      "sha256": "40143595b787ab4a0a6f5cd31a1b32d65376ba4b91524088bdcc4ed7f6d4c87d",
+      "size": 2066
+    },
+    "modules/game_store/images/64/Outfit_Breezy_Garb_Female_Addon_3.png": {
+      "sha256": "26f4d09e22ea34ca2b79093b33e6e902b0af0338bf13cf4e26421b783ba8761e",
+      "size": 1525
+    },
+    "modules/game_store/images/64/Outfit_Breezy_Garb_Male_Addon_3.png": {
+      "sha256": "b229cf8762738063a4f6f3c0ba138c3ffe22b9a8dce2c3435172abbb1ec78f8e",
+      "size": 1331
+    },
+    "modules/game_store/images/64/Outfit_Ceremonial_Garb_Female_Addon_3.png": {
+      "sha256": "78ee6186000524b2b8783f97327fb31e27854fbf79822f0b3d774e712c918d5b",
+      "size": 2377
+    },
+    "modules/game_store/images/64/Outfit_Ceremonial_Garb_Male_Addon_3.png": {
+      "sha256": "9d440f6f6b39ad5afc6bf359b51e480de1e3fa1b9d7c8b598356a08cd98605fe",
+      "size": 1662
+    },
+    "modules/game_store/images/64/Outfit_Champion_Female_Addon_3.png": {
+      "sha256": "5c7ae4c7e7ffb105202c469c217fb7b7037d0ba0ce1b8338c3452c1340aadc4b",
+      "size": 1868
+    },
+    "modules/game_store/images/64/Outfit_Champion_Male_Addon_3.png": {
+      "sha256": "96c87a7cf57e9f9d59137a77fcae19798111ed66170233b9f7542b5698e4770b",
+      "size": 1992
+    },
+    "modules/game_store/images/64/Outfit_Chaos_Acolyte_Female_Addon_3.png": {
+      "sha256": "92821c1f337d1d78137ea623e7cea4c68d4228b00b48761031c2d58c6c73067c",
+      "size": 1686
+    },
+    "modules/game_store/images/64/Outfit_Chaos_Acolyte_Male_Addon_3.png": {
+      "sha256": "a70beea25f97c1bd34f8eda7ec3cd59e8a1247c26376c6bef1c76305fe06e2d3",
+      "size": 1875
+    },
+    "modules/game_store/images/64/Outfit_Conjurer_Female_Addon_3.png": {
+      "sha256": "49bf8a3d62e13e52a85d572bbce2fa9faa1c74372ed6c5478be80287d8b04f23",
+      "size": 2280
+    },
+    "modules/game_store/images/64/Outfit_Conjurer_Male_Addon_3.png": {
+      "sha256": "c6fd3fc9eccc033bf9482b520418c99c0938b4c0f0d1410be2363cdb308250c3",
+      "size": 2050
+    },
+    "modules/game_store/images/64/Outfit_Death_Herald_Female_Addon_3.png": {
+      "sha256": "0b6852f1135ed0bde8ccc541f2d5d2e66087a625837040c5ad2e1e75f89a26f1",
+      "size": 1285
+    },
+    "modules/game_store/images/64/Outfit_Death_Herald_Male_Addon_3.png": {
+      "sha256": "e9ba4fe1dd7e391958a30d33aed782fc6cee2c85a04c445112d2df289e1b21e8",
+      "size": 1257
+    },
+    "modules/game_store/images/64/Outfit_Dragon_Knight_Female_Addon_3.png": {
+      "sha256": "8630c665395831c92b3f6d61ca0b2b06cac70af22ee96564d255f8b8773d9888",
+      "size": 1886
+    },
+    "modules/game_store/images/64/Outfit_Dragon_Knight_Male_Addon_3.png": {
+      "sha256": "f224f8c9206de1a348f8940cc486eb662290a00a32af779ff934d6c6bff2dcda",
+      "size": 2025
+    },
+    "modules/game_store/images/64/Outfit_Dragon_Slayer_Female_Addon_3.png": {
+      "sha256": "6878d3f03532d45acd66f0954e8c11f41445c3cdccda228271dc4d26b0ee0390",
+      "size": 1262
+    },
+    "modules/game_store/images/64/Outfit_Dragon_Slayer_Male_Addon_3.png": {
+      "sha256": "1c92b16e2f2ae15daa114c13c873f82204f83be49ff69d1493166158516a0537",
+      "size": 1275
+    },
+    "modules/game_store/images/64/Outfit_Entrepreneur_Female_Addon_3.png": {
+      "sha256": "f85eede762cdcc13302b485436d87f108635ac23681a3561bdaaa693425e14a1",
+      "size": 1513
+    },
+    "modules/game_store/images/64/Outfit_Entrepreneur_Male_Addon_3.png": {
+      "sha256": "5ce140e72e91c0a6859e66fd7538b1145616fbc522aa2353ca7c34c0f2e93759",
+      "size": 1476
+    },
+    "modules/game_store/images/64/Outfit_Evoker_Female_Addon_3.png": {
+      "sha256": "9eb5939384d496980cae67058acbde21f513ab099b4a7e9da8fc852351ae898a",
+      "size": 1468
+    },
+    "modules/game_store/images/64/Outfit_Evoker_Male_Addon_3.png": {
+      "sha256": "d99757fc7f8feb40389de6a4d0f3a457e8fa64a02e4b91b8b9447614d3fa6517",
+      "size": 1558
+    },
+    "modules/game_store/images/64/Outfit_Flamefury_Mage_Female_Addon_3.png": {
+      "sha256": "2b3333c9780a021dab4af0ab867aeabab9e80d728e605110f96cc78c1dea7fcc",
+      "size": 1730
+    },
+    "modules/game_store/images/64/Outfit_Flamefury_Mage_Male_Addon_3.png": {
+      "sha256": "faecf7e2b67bd155b1217d29bd5bd056d8473d7c33e4c596505d3860693846f5",
+      "size": 1856
+    },
+    "modules/game_store/images/64/Outfit_Forest_Warden_Female_Addon_3.png": {
+      "sha256": "c8fb8cdc1450fa4536ee0d0d0c9e5fdb3554872f664421e0351075b809ddd7c2",
+      "size": 1430
+    },
+    "modules/game_store/images/64/Outfit_Forest_Warden_Male_Addon_3.png": {
+      "sha256": "85fd960a514c51a2cfd0bbb21bbb6bd1e17e860baad48c14ae7d36a5559a0338",
+      "size": 1409
+    },
+    "modules/game_store/images/64/Outfit_Frost_Tracer_Female_Addon_3.png": {
+      "sha256": "7caf4201742f1ae070579b555d2301cc2788b5252a5b3a8c7766dddb1ff0f5fb",
+      "size": 2039
+    },
+    "modules/game_store/images/64/Outfit_Frost_Tracer_Male_Addon_3.png": {
+      "sha256": "38025b6e6539893cfdb4d3053ce5c4fd3124595a51b3b5256066f247b5c2d1da",
+      "size": 1924
+    },
+    "modules/game_store/images/64/Outfit_Ghost_Blade_Female_Addon_3.png": {
+      "sha256": "dd6d914bbd21bbfd7a27acc9ad7b11470269542fa7c898757a205aec261cbc23",
+      "size": 1269
+    },
+    "modules/game_store/images/64/Outfit_Ghost_Blade_Male_Addon_3.png": {
+      "sha256": "fc04602811d7c14e744b3b681a0fbccbe07b75e3dc0baac7f45d60b659c38497",
+      "size": 1283
+    },
+    "modules/game_store/images/64/Outfit_Grove_Keeper_Female_Addon_3.png": {
+      "sha256": "7221e5f99d47653aca0f23126d4845a3d4b27911399889afa2aeb365e05b6b6a",
+      "size": 1934
+    },
+    "modules/game_store/images/64/Outfit_Grove_Keeper_Male_Addon_3.png": {
+      "sha256": "d3130d4e4990639d37430ea9d4c8a8c76c10420fdbca0d03bf4ea2c9c0a60a2f",
+      "size": 1793
+    },
+    "modules/game_store/images/64/Outfit_Guidon_Bearer_Female_Addon_3.png": {
+      "sha256": "1b9a11f4d2ad1be48893ff43986dee9963ba37073af7dcf8bb332af3c7ef5b1b",
+      "size": 1940
+    },
+    "modules/game_store/images/64/Outfit_Guidon_Bearer_Male_Addon_3.png": {
+      "sha256": "7e7708bfc146853a205444725d355cd4e24267ffb83d5bc6c56632cd2c2797a0",
+      "size": 1886
+    },
+    "modules/game_store/images/64/Outfit_Herbalist_Female_Addon_3.png": {
+      "sha256": "d3b2e575c371cb06cc47964e459454fed3fb51d77c65df7f49663e66aba37d72",
+      "size": 1905
+    },
+    "modules/game_store/images/64/Outfit_Herbalist_Male_Addon_3.png": {
+      "sha256": "4f4a7130bae5d77bf3748d175c2029f96990782927a8ec6a576b87d5e82c7e08",
+      "size": 1910
+    },
+    "modules/game_store/images/64/Outfit_Herder_Female_Addon_3.png": {
+      "sha256": "e65ba8916d8ccce3c913383359900ee15847132363f0a651b0542f553f97de80",
+      "size": 1542
+    },
+    "modules/game_store/images/64/Outfit_Herder_Male_Addon_3.png": {
+      "sha256": "adab04191f75d99c9b4e7c27e82fa8c58551893d1e0e883aece45712d0ddfb64",
+      "size": 1614
+    },
+    "modules/game_store/images/64/Outfit_Jouster_Female_Addon_3.png": {
+      "sha256": "5573569ee08b729a30a3a2221d8c55cf5dd5b661393d482cddfecc920c212ad1",
+      "size": 1624
+    },
+    "modules/game_store/images/64/Outfit_Jouster_Male_Addon_3.png": {
+      "sha256": "71ae48b4ee3e52c7f4d8ef3247deb4a28ba8b0219e3fa0aa73d712f9f0bffcfd",
+      "size": 1620
+    },
+    "modules/game_store/images/64/Outfit_Lion_of_War_Female_Addon_3.png": {
+      "sha256": "c4236fa2a0ad6aea20732d3c0aaee6bd2ed83ad359197fa695de00f9e0cc54e4",
+      "size": 2002
+    },
+    "modules/game_store/images/64/Outfit_Lion_of_War_Male_Addon_3.png": {
+      "sha256": "4cf3d155c99e040801670c350e0990b4d961f98ee02811acf61d8a13b2aa06bb",
+      "size": 2026
+    },
+    "modules/game_store/images/64/Outfit_Lupine_Warden_Female_Addon_3.png": {
+      "sha256": "8d165d5c88db84e34c1e37b1d08b95aec863cd9414e30cb3bb4f3b39829cbea6",
+      "size": 1724
+    },
+    "modules/game_store/images/64/Outfit_Lupine_Warden_Male_Addon_3.png": {
+      "sha256": "8df8755a80d7d2709c2fa89ae90a73c0a2665bf66726e69781c0e533eb50b472",
+      "size": 1766
+    },
+    "modules/game_store/images/64/Outfit_Mercenary_Female_Addon_3.png": {
+      "sha256": "47a1bf669afe778435cc2d08d376af091980b14fe20f6b21787419985b193e97",
+      "size": 2020
+    },
+    "modules/game_store/images/64/Outfit_Mercenary_Male_Addon_3.png": {
+      "sha256": "2723502dcdf25f9f3c513f16bdb983a06e2ae469fc8a6e9a8d5f68adce51acab",
+      "size": 1812
+    },
+    "modules/game_store/images/64/Outfit_Merry_Garb_Female_Addon_3.png": {
+      "sha256": "374d35d87b9e337de77cf59b27f30797a5542ad7ce6afa45aeaa2ab27bea746a",
+      "size": 1965
+    },
+    "modules/game_store/images/64/Outfit_Merry_Garb_Male_Addon_3.png": {
+      "sha256": "041036c55ee9aa37f5181e592a463f121baf900d4334c68086f2451ff14348ce",
+      "size": 2027
+    },
+    "modules/game_store/images/64/Outfit_Moth_Cape_Female_Addon_3.png": {
+      "sha256": "44a7406590071111cacaaa00b83f4e88e084acdfb1fc7651d924b75d6685c452",
+      "size": 1712
+    },
+    "modules/game_store/images/64/Outfit_Moth_Cape_Male_Addon_3.png": {
+      "sha256": "26b685b8043d398156f79216631318166cfae26ed57cc805d5639e90439d5548",
+      "size": 1702
+    },
+    "modules/game_store/images/64/Outfit_Nordic_Chieftain_Female_Addon_3.png": {
+      "sha256": "039d9179abfab92b40ee6b343f54abbd9ad72dfe4aeb02b13dfcbbbc49b17f23",
+      "size": 1236
+    },
+    "modules/game_store/images/64/Outfit_Nordic_Chieftain_Male_Addon_3.png": {
+      "sha256": "5baa54ebc924ce49bb11c844d9aee9b3f1f544ccf901fdd3146efee7b6b9acc5",
+      "size": 1318
+    },
+    "modules/game_store/images/64/Outfit_Owl_Keeper_Female_Addon_3.png": {
+      "sha256": "ee70c356ffdaa32fe62400169c1199650bb38b51a4274ea8a9bcf6727c0dea7d",
+      "size": 2024
+    },
+    "modules/game_store/images/64/Outfit_Owl_Keeper_Male_Addon_3.png": {
+      "sha256": "31f9464bbcbd80a0a1bb273da91e787110e763f238e971277ee3ada1a7f37d4a",
+      "size": 1987
+    },
+    "modules/game_store/images/64/Outfit_Pharaoh_Female_Addon_3.png": {
+      "sha256": "b4be2be68fe50c08bb8994ec6d7d46ff5aac91004db4cfb425e6a5e1b51770e2",
+      "size": 1870
+    },
+    "modules/game_store/images/64/Outfit_Pharaoh_Male_Addon_3.png": {
+      "sha256": "af5fcf7a2c0883ae7169cade1c0bddf4fb8d7366d607eb0e53a5999bb7ee8f7f",
+      "size": 1631
+    },
+    "modules/game_store/images/64/Outfit_Philosopher_Female_Addon_3.png": {
+      "sha256": "f3bde84f4a1c5489bee3a1c716ffb573d549492bcfeb8f8d757de5e7f7c15fd3",
+      "size": 1620
+    },
+    "modules/game_store/images/64/Outfit_Philosopher_Male_Addon_3.png": {
+      "sha256": "c6c12e98ccd2f82c41d66980adc7a4f0dd65bac8818118c695fffa2d6017d34a",
+      "size": 1724
+    },
+    "modules/game_store/images/64/Outfit_Pumpkin_Mummy_Female_Addon_3.png": {
+      "sha256": "780f51c4eb6b1bd0e35c95716b59a65b9dd5eb89aafb93d80fa8e33b61b4a632",
+      "size": 1728
+    },
+    "modules/game_store/images/64/Outfit_Pumpkin_Mummy_Male_Addon_3.png": {
+      "sha256": "b253e0729c19d87553e4256361b8a64b6fd17387dbf08a9f1fbac0ff73fc1799",
+      "size": 1661
+    },
+    "modules/game_store/images/64/Outfit_Puppeteer_Female_Addon_3.png": {
+      "sha256": "c4d5c63a7c42aa0586ec10b5212730901d04d6d04892b7611131cd94088d17ab",
+      "size": 1981
+    },
+    "modules/game_store/images/64/Outfit_Puppeteer_Male_Addon_3.png": {
+      "sha256": "2b0d1b8496065689dc54a6e7e25157dab0648d754158832d7421f003278bb84f",
+      "size": 1624
+    },
+    "modules/game_store/images/64/Outfit_Ranger_Female_Addon_3.png": {
+      "sha256": "981e67850548ff191b67358e20f8ecf656a41be4ac8a84fb1d8fc72a5e2f359c",
+      "size": 1844
+    },
+    "modules/game_store/images/64/Outfit_Ranger_Male_Addon_3.png": {
+      "sha256": "487bab4a084446d7100e44b46f44bc6adf53734ef31825c5c8c663d1a7beadf9",
+      "size": 2154
+    },
+    "modules/game_store/images/64/Outfit_Retro_Citizen_Female.png": {
+      "sha256": "d2e8a0cd9c91ba69a6b98b53b23526ef1791abf2d303cd3475b96092a99ca096",
+      "size": 1308
+    },
+    "modules/game_store/images/64/Outfit_Retro_Citizen_Male.png": {
+      "sha256": "c4c4b48ff1e3eec014743f596d241bc7dc7a1d0aaf71851307ebafefa151c080",
+      "size": 1299
+    },
+    "modules/game_store/images/64/Outfit_Retro_Hunter_Female.png": {
+      "sha256": "b18208e9f15812280b476c514b56fa03a556de42d6c7d63b3526efa44ad7a3ad",
+      "size": 1464
+    },
+    "modules/game_store/images/64/Outfit_Retro_Hunter_Male.png": {
+      "sha256": "8fd2825884ae846117600ab017d744b156b6db94aaf9c6be2ec9147efbcafd3f",
+      "size": 1326
+    },
+    "modules/game_store/images/64/Outfit_Retro_Knight_Female.png": {
+      "sha256": "0ee6def5c59a7df97ed80ed8962521701d232b747b894dddaff68dff4de8507e",
+      "size": 1411
+    },
+    "modules/game_store/images/64/Outfit_Retro_Knight_Male.png": {
+      "sha256": "e42a417511eeb729bd1822be577ed61c38c6b6f45923812c315727b05281b050",
+      "size": 1368
+    },
+    "modules/game_store/images/64/Outfit_Retro_Mage_Female.png": {
+      "sha256": "1d854cc22082d41ef95ab5416755344695825c19a1fd997636eb2dabe8fd159d",
+      "size": 1853
+    },
+    "modules/game_store/images/64/Outfit_Retro_Mage_Male.png": {
+      "sha256": "177f7f0e455813ed8f0a52458efd6c0c708e5c9a8c500307e3a4584a4fb4c48e",
+      "size": 1362
+    },
+    "modules/game_store/images/64/Outfit_Retro_Nobleman_Female.png": {
+      "sha256": "3e791c8740a88cf722ea8576c1aa17af8615768bb18e48e324684ea83d214fcb",
+      "size": 1507
+    },
+    "modules/game_store/images/64/Outfit_Retro_Nobleman_Male.png": {
+      "sha256": "31376baa45256bb58cef64b273f182a71cc22093d18b871bcf86a026f728e0c5",
+      "size": 1452
+    },
+    "modules/game_store/images/64/Outfit_Retro_Summoner_Female.png": {
+      "sha256": "cfc3e778b2b65c3ed98fdbb8026ade18d35cf32e9690f8c9e803d22ea04ae502",
+      "size": 1431
+    },
+    "modules/game_store/images/64/Outfit_Retro_Summoner_Male.png": {
+      "sha256": "4026e0bbea37ee2a4d3b226590bcdb84d55eb348c009a9038de38054dff10809",
+      "size": 1424
+    },
+    "modules/game_store/images/64/Outfit_Retro_Warrior_Female.png": {
+      "sha256": "b0d8932a5d6077c77452638b9985748e825b30be351a77374be17105e868e5d8",
+      "size": 1330
+    },
+    "modules/game_store/images/64/Outfit_Retro_Warrior_Male.png": {
+      "sha256": "3c44131b195cb81e306e0df3a42763b8231c063e7679941a0d79f5bd2216ab6e",
+      "size": 1432
+    },
+    "modules/game_store/images/64/Outfit_Royal_Pumpkin_Female_Addon_3.png": {
+      "sha256": "0bdd6b79f74fa25b382e16791221140cd65ddb7fd6269877be271135d84c4ea3",
+      "size": 1764
+    },
+    "modules/game_store/images/64/Outfit_Royal_Pumpkin_Male_Addon_3.png": {
+      "sha256": "0206659deba184cc03aed2d0585ff6f137918e5c72fc4554f45f9924a5a00fae",
+      "size": 1562
+    },
+    "modules/game_store/images/64/Outfit_Rune_Master_Female_Addon_3.png": {
+      "sha256": "bb03ef70d0bde39305d6e83499fe22a750ae4082892eae63b24dbc90a9be9987",
+      "size": 1640
+    },
+    "modules/game_store/images/64/Outfit_Rune_Master_Male_Addon_3.png": {
+      "sha256": "1a1d26e51274b9f016310dd417b0191f5b758bcf37f19eafcbaca68a207cc3f6",
+      "size": 1753
+    },
+    "modules/game_store/images/64/Outfit_Sea_Dog_Female_Addon_3.png": {
+      "sha256": "68190378323968235e32ed4c00cb567883836ced6a458b26b03d7acbe96bf89f",
+      "size": 1528
+    },
+    "modules/game_store/images/64/Outfit_Sea_Dog_Male_Addon_3.png": {
+      "sha256": "28c81709f78008e81a317ba0d77c45d7d7a57bc03ef15437c9f4b04156356008",
+      "size": 1519
+    },
+    "modules/game_store/images/64/Outfit_Seaweaver_Female_Addon_3.png": {
+      "sha256": "6ccafa1d7a3cac687fe68a7441e35e25c1363dd6daa209e5b19fd8b5da6e4023",
+      "size": 1168
+    },
+    "modules/game_store/images/64/Outfit_Seaweaver_Male_Addon_3.png": {
+      "sha256": "977c1447dda38485a79be1a4c6785fb84ed4ed506f6518171dcac33a0ffe1ca6",
+      "size": 1158
+    },
+    "modules/game_store/images/64/Outfit_Shadowlotus_Disciple_Female_Addon_3.png": {
+      "sha256": "028861b1b249eadcc0231ddcebf32d29a62d50be7f00095cfdc0925dd6c6379e",
+      "size": 1617
+    },
+    "modules/game_store/images/64/Outfit_Shadowlotus_Disciple_Male_Addon_3.png": {
+      "sha256": "b506c24e5374f2feb7db10f335256e063e41f39f342c1adf26aa439ccb2f3701",
+      "size": 1597
+    },
+    "modules/game_store/images/64/Outfit_Siege_Master_Female_Addon_3.png": {
+      "sha256": "1ecf40889bc8071a02a39c870d06ce603de0ba0e41e2489effead3e755dca53a",
+      "size": 1852
+    },
+    "modules/game_store/images/64/Outfit_Siege_Master_Male_Addon_3.png": {
+      "sha256": "10a79a29afc9787ed79420540c78472a7e9d216bf9ae568cc74efa5af2477041",
+      "size": 1784
+    },
+    "modules/game_store/images/64/Outfit_Sinister_Archer_Female_Addon_3.png": {
+      "sha256": "81e185824658f0ba2f137d4da946210a35737418adc644d400f980d21f807210",
+      "size": 1584
+    },
+    "modules/game_store/images/64/Outfit_Sinister_Archer_Male_Addon_3.png": {
+      "sha256": "e93fc87a7f7834fb8176403975f50d0599d666cc67b4a85dd9876fdefed95c6a",
+      "size": 1493
+    },
+    "modules/game_store/images/64/Outfit_Spirit_Caller_Female_Addon_3.png": {
+      "sha256": "bce6ad8124f3905d0d4f06005bd58fefd70571ce7373a3d6dfea69891d3fabd3",
+      "size": 1437
+    },
+    "modules/game_store/images/64/Outfit_Spirit_Caller_Male_Addon_3.png": {
+      "sha256": "f1e7a86392d6fc75bd7505e361d7fe61aab0707b8941743d54575a320e3f4824",
+      "size": 2021
+    },
+    "modules/game_store/images/64/Outfit_Sun_Priest_Female_Addon_3.png": {
+      "sha256": "ef812db924c9dfa4d6dc0fae1ea61d4b2eb840d1fea99d732a74027c8122bb72",
+      "size": 1770
+    },
+    "modules/game_store/images/64/Outfit_Sun_Priest_Male_Addon_3.png": {
+      "sha256": "9125a75c2de92ebfd77ae8e6f65cfe5b9e980dda3bef4427e2a198f7a3523e1c",
+      "size": 1789
+    },
+    "modules/game_store/images/64/Outfit_Trailblazer_Female_Addon_3.png": {
+      "sha256": "980e076c7afc546a7364ca280bc9abc6349e7e2a3e4722d333d8199c9f420471",
+      "size": 1785
+    },
+    "modules/game_store/images/64/Outfit_Trailblazer_Male_Addon_3.png": {
+      "sha256": "f4f4884a6384660fd2d7d528b78e94d8a71c1087498f079b1ed2b1a70dfbf79b",
+      "size": 1610
+    },
+    "modules/game_store/images/64/Outfit_Trophy_Hunter_Female_Addon_3.png": {
+      "sha256": "b2c5e1eadab7329c5d9cd32f3f97d9afed41b26b8d714c7eaa15292c1b54e838",
+      "size": 1997
+    },
+    "modules/game_store/images/64/Outfit_Trophy_Hunter_Male_Addon_3.png": {
+      "sha256": "fa1494d5da44674dd1e77d0d5d0f5864ab1a8a80cbcfb412b2c035f76ba4c583",
+      "size": 2010
+    },
+    "modules/game_store/images/64/Outfit_Veteran_Paladin_Female_Addon_3.png": {
+      "sha256": "7ed46078de322d813af54aaafdbe124e6c174b29b1f051410754d2943ced4154",
+      "size": 1462
+    },
+    "modules/game_store/images/64/Outfit_Veteran_Paladin_Male_Addon_3.png": {
+      "sha256": "c5f1462e93281f18df4b1586bd1e4ee67d6f7c0d33646a017ecb839a4369cfc5",
+      "size": 1413
+    },
+    "modules/game_store/images/64/Outfit_Void_Master_Female_Addon_3.png": {
+      "sha256": "138db2e88406abbbf454c21c84ba131eceffcc9c9cd4ee6a800e9eab14b92e94",
+      "size": 1465
+    },
+    "modules/game_store/images/64/Outfit_Void_Master_Male_Addon_3.png": {
+      "sha256": "b70fd04c4c5451d68a53e21492abea7ee537bdb7377c9ce2da23dd758cfbb157",
+      "size": 1541
+    },
+    "modules/game_store/images/64/Outfit_Winged_Druid_Female_Addon_3.png": {
+      "sha256": "59abceea20baaeab95fd8d539fdc317385c10a38ac21095e40a0056494e46791",
+      "size": 1993
+    },
+    "modules/game_store/images/64/Outfit_Winged_Druid_Male_Addon_3.png": {
+      "sha256": "388772974d37e563394441c8b1dd72b2692858c91424faac8a345f715886d35d",
+      "size": 1932
+    },
+    "modules/game_store/images/64/Outfit_Winter_Warden_Female_Addon_3.png": {
+      "sha256": "1fe63c4bab0be4d2831bd7e2fec5b00cbc3b7fe44651b92ce8d4c8a9f8f7f3a8",
+      "size": 2363
+    },
+    "modules/game_store/images/64/Outfit_Winter_Warden_Male_Addon_3.png": {
+      "sha256": "b2091cf49e45d67b46daaf9b509fb6cd443c1558b55b3fc6ae674d65dbc57ef1",
+      "size": 2325
+    },
+    "modules/game_store/images/64/Oven.png": {
+      "sha256": "ce0c7d7d786b74d16e734ece17875c45a07072219ecdc4dae8067d46d37f70af",
+      "size": 2008
+    },
+    "modules/game_store/images/64/Owin_Rug.png": {
+      "sha256": "9a9346db2897c40ff12e0e54a03ff3f7d7b77bb963cd51570b81cc5806cddfa1",
+      "size": 2396
+    },
+    "modules/game_store/images/64/Painting_of_Tibiasula.png": {
+      "sha256": "f5a74661a5a0a29024d6cd3065c42c42ba45752e9352b4248c417416a90d754b",
+      "size": 2062
+    },
+    "modules/game_store/images/64/Pair_of_Bellows.png": {
+      "sha256": "f7ef200235367e221c2568604d9cf1e83eef9e1da88556d637cda047b425c65d",
+      "size": 957
+    },
+    "modules/game_store/images/64/Parade_Horse.png": {
+      "sha256": "f8de3085e790501ca28da60d5ae73b33f0180f986322e252944ddcef3431bc2d",
+      "size": 2577
+    },
+    "modules/game_store/images/64/Parrot.png": {
+      "sha256": "9ee3388d69567556d1148a632c628130eda884d5c64e5407e6f03590759ba108",
+      "size": 1243
+    },
+    "modules/game_store/images/64/Pearl_Locust.png": {
+      "sha256": "7261222b5a25bc4516c65203e5e24a4ee7df0653e58393e0450a8c78d7fcdfd6",
+      "size": 2443
+    },
+    "modules/game_store/images/64/Peony.png": {
+      "sha256": "0a32fbb59f737dad771c5a8f126ff476426653619fed5cb439d393bf02931085",
+      "size": 1383
     },
     "modules/game_store/images/64/Permanent_Hunting_Task_Slot.png": {
       "sha256": "2f60fd06b21ecdae2f83bcfc986f9adc231cb3f178c7e0075a0255f8ac2eaf3b",
@@ -58504,6 +60464,78 @@
     "modules/game_store/images/64/Permanent_Prey_Slot.png": {
       "sha256": "dea824d892ab729e96968da498d6ad88efbbb6cc4a5a0cd54d04ce4bd8f749b6",
       "size": 3954
+    },
+    "modules/game_store/images/64/Pile_of_Alchemistic_Books.png": {
+      "sha256": "1e3a6862ad2a30fd6158a35bbb50afcb770eb61a7b16f9f738edbada2f16a38a",
+      "size": 1186
+    },
+    "modules/game_store/images/64/Pile_of_Riches.png": {
+      "sha256": "21011cc03ef1f20597d6417d4937ac12dfa27935e12973438af565b028c6e1ff",
+      "size": 1203
+    },
+    "modules/game_store/images/64/Piled-up_Stone_Tiles.png": {
+      "sha256": "5cc5e03104acf9822f8bdbf664c6087bcd63dd17bc87d75255e3e72f978688e0",
+      "size": 1444
+    },
+    "modules/game_store/images/64/Pink_Roses.png": {
+      "sha256": "58165bc14fd46ce0d36cdac403adadec181968248f6d8c079894090132700c99",
+      "size": 1861
+    },
+    "modules/game_store/images/64/Pink_Shroom_Lamp.png": {
+      "sha256": "454f0490b4755b2078f813ac222293694cf3564c3a4fe95033c42a9fe53b7e77",
+      "size": 684
+    },
+    "modules/game_store/images/64/Pirate_Flag.png": {
+      "sha256": "d3e51ad13b9040351521bba6c4f840040f4e1844d02581e42b19c3f875b2b615",
+      "size": 406
+    },
+    "modules/game_store/images/64/Pirate_Ship_Ballista.png": {
+      "sha256": "d0276eeba1ca0df1c5dda2b0b37447f2fa04e2351f721893acf31d70528d4408",
+      "size": 1302
+    },
+    "modules/game_store/images/64/Pirate_Skeleton_Cage.png": {
+      "sha256": "d9fbb07ddb7fe91905d424cd81139c211e4de60d2e0d84e141e6d205f4a25c31",
+      "size": 1405
+    },
+    "modules/game_store/images/64/Pirate_Treasure_Chest.png": {
+      "sha256": "cfafcf47c545f475f7ff3c730b7bab8c26f87f9cfac5f8eff0639e71f2ad2815",
+      "size": 9427
+    },
+    "modules/game_store/images/64/Pirate_Treasure_Map.png": {
+      "sha256": "9a4fae44afed3db759f683fd2a4632c6e6a3e18a15829a70a5f3cfb082f31c79",
+      "size": 522
+    },
+    "modules/game_store/images/64/Plumfish.png": {
+      "sha256": "a74f056fe2d4aabdcb240cce6da6dfa6607634394c518e50f01c17decba04e14",
+      "size": 1856
+    },
+    "modules/game_store/images/64/Podium_of_Renown.png": {
+      "sha256": "95caab1c20e40086b307dcb01d7f8f58e4c5a707a5b38f732616ecd9da33e77a",
+      "size": 796
+    },
+    "modules/game_store/images/64/Podium_of_Tenacity.png": {
+      "sha256": "b12a580ed6b579f664f820a30272e44ecf6b39f6b114289415e64cb5c9719924",
+      "size": 1141
+    },
+    "modules/game_store/images/64/Poison_Bomb_Rune.png": {
+      "sha256": "c5b60d897d6cac3322578067732a999e96357082d2c08a8af42ad4780d2806cf",
+      "size": 1109
+    },
+    "modules/game_store/images/64/Poison_Wall_Rune.png": {
+      "sha256": "e64431ae7fb6eeb9c0b3ce1fb27ffd02435c53b580c6cb0eb7794cd5dacc5de8",
+      "size": 1091
+    },
+    "modules/game_store/images/64/Poisonbane.png": {
+      "sha256": "bf7362163364f1f7148724c1527ff6e26ed0c31c09d2a6b3928c3f13e25d07dd",
+      "size": 2046
+    },
+    "modules/game_store/images/64/Poppy_Ibex.png": {
+      "sha256": "76239b0271becd4625951787243423c2e4fb067058933f40d9f023af735150b1",
+      "size": 1539
+    },
+    "modules/game_store/images/64/Portable_Aqueduct.png": {
+      "sha256": "8dfc62abfed02906fada8cfe358da917c3414e5d511f5874410f3b53a0d4dbd7",
+      "size": 1353
     },
     "modules/game_store/images/64/Premium_Time_180.png": {
       "sha256": "7de910f8615c4bc730aad49bcc4ff5d35d271f4962104a231b8b264b115c6b58",
@@ -58525,49 +60557,729 @@
       "sha256": "0577f9fed07f3f557c60d62148be7dbee90d16fe5208751c11e61377db897499",
       "size": 3513
     },
+    "modules/game_store/images/64/Prismatic_Unicorn.png": {
+      "sha256": "86bbdf2f91188918338cf8d16463cb3a5984e0ea2063ccb3e6f389d3e93771fa",
+      "size": 3464
+    },
+    "modules/game_store/images/64/Queen_Eloise_Bust.png": {
+      "sha256": "fd7fb8197e7572a88ccb4c58e963c005824350f0a4cb3e29e9e509bb3396e46a",
+      "size": 1393
+    },
+    "modules/game_store/images/64/Rabbit_Rickshaw.png": {
+      "sha256": "f78b15f2a889150455daf9af2dff4e9755d9223ce49be1cbc4c5e2574446546c",
+      "size": 1962
+    },
+    "modules/game_store/images/64/Radiant_Raven.png": {
+      "sha256": "e36e852f127a9d4ed7e27190925ea3871719b2558024d296dd2865281e493077",
+      "size": 1493
+    },
+    "modules/game_store/images/64/Razorcreep.png": {
+      "sha256": "0fafc369d2d4dbecb1da3bee081dbb14f4efac6de8dbb3fecdaf6e0b1e846873",
+      "size": 2186
+    },
+    "modules/game_store/images/64/Red_Geranium.png": {
+      "sha256": "782ae29a82335faf51e2c9c2e5d7270bb20849726635ba2714f31a5d019c0791",
+      "size": 876
+    },
+    "modules/game_store/images/64/Red_Roses.png": {
+      "sha256": "ea8bb3a67e84bae674d564f94ab68c1062c9026305021d9e290142d028c98b3e",
+      "size": 1860
+    },
+    "modules/game_store/images/64/Reed_Lurker.png": {
+      "sha256": "71940052bf4f1bd29f72fea8eb3929af5f2a01260936e708208070181c2103d4",
+      "size": 1474
+    },
+    "modules/game_store/images/64/Retching_Horror_Doll.png": {
+      "sha256": "ca66c34d1728be403bd967beebe837ba450c6f5a2d71ce41542857382855824f",
+      "size": 2100
+    },
+    "modules/game_store/images/64/Reward_Shrine.png": {
+      "sha256": "dcc6e22ae758db9f02aa9996870dec55150ebb57031e3bb47373b1e81b5caf37",
+      "size": 618
+    },
+    "modules/game_store/images/64/Rift_Watcher.png": {
+      "sha256": "9a3c5d4968d2dd235013a16f4e720ecc87f007e84c709650c4bef0b6a5023933",
+      "size": 2035
+    },
+    "modules/game_store/images/64/Ringtail_Waccoon.png": {
+      "sha256": "0156613373e443069ac1a9a19aa9619d9b259f8e71e3566125ff877bce46fd88",
+      "size": 1970
+    },
+    "modules/game_store/images/64/River_Crocovile.png": {
+      "sha256": "120746e045dc266de1365e30b2ef57824324034b6bb67b45a01cf1ff80f6f200",
+      "size": 1298
+    },
+    "modules/game_store/images/64/Rolled-Up_Opulent_Carpet.png": {
+      "sha256": "01e139f2cd0abfdc2d0f2c18360cff2351d7b6440e672b0fdeb99b07c1ca925f",
+      "size": 843
+    },
+    "modules/game_store/images/64/Rolled-up_Azure_Carpet.png": {
+      "sha256": "edcceedb0b9390a3fc73d173aa199d9e5f08a4bd81d611fffb682886c811cc44",
+      "size": 1677
+    },
+    "modules/game_store/images/64/Rolled-up_Bamboo_Mat.png": {
+      "sha256": "60f1f92a976c2356934e90d395a07cee5b2ee5015bf94c710aa332b29fa73ce4",
+      "size": 15536
+    },
+    "modules/game_store/images/64/Rolled-up_Colourful_Carpet.png": {
+      "sha256": "8d33e62cf9bdbfee2bfe094489d22eee42cd6050344a57a37c2b87636797b0ac",
+      "size": 1833
+    },
+    "modules/game_store/images/64/Rolled-up_Crested_Carpet.png": {
+      "sha256": "3d9f9f97730165ed2192cbebd06b2b7240ae2177b5abb29175d3bd3306b7f686",
+      "size": 655
+    },
+    "modules/game_store/images/64/Rolled-up_Crimson_Carpet.png": {
+      "sha256": "9acf4fdef7e2f8342905695a5119694efac9485efa9cdbd14b6ae82632b4487c",
+      "size": 1652
+    },
+    "modules/game_store/images/64/Rolled-up_Decorated_Carpet.png": {
+      "sha256": "1f5f91465e35dd40649e20bf59d4791d5f2b473b0312a3cca2b91098f4667f00",
+      "size": 715
+    },
+    "modules/game_store/images/64/Rolled-up_Diamond_Carpet.png": {
+      "sha256": "05b21ef11e958b467a3406d0db4dd9120c6d234990a5f2967e256a484b5d08d4",
+      "size": 1879
+    },
+    "modules/game_store/images/64/Rolled-up_Emerald_Carpet.png": {
+      "sha256": "078fb16748affc182b1720ffdcf9599298bd6f3beebce0d60665042672701f65",
+      "size": 1679
+    },
+    "modules/game_store/images/64/Rolled-up_Flowery_Carpet.png": {
+      "sha256": "ab223d89f2a0cec242acf14ad7612c4192acb93d3d384a548dfd65a98d053ea5",
+      "size": 1823
+    },
+    "modules/game_store/images/64/Rolled-up_Fur_Carpet.png": {
+      "sha256": "5bd6e7559cd32ef82e9b12d681713744415ac4178d9cb7f0d98b0e401eba890e",
+      "size": 2573
+    },
+    "modules/game_store/images/64/Rolled-up_Mystic_Carpet.png": {
+      "sha256": "52de77f35e78c59ae8526259e8b7f970c8cf5fa3540eb419b7f241f1dcad5c59",
+      "size": 1439
+    },
+    "modules/game_store/images/64/Rolled-up_Night_Sky_Carpet.png": {
+      "sha256": "7c0826215cbd892026a3f135395421928299bf5358517094f86128ccfa1ea610",
+      "size": 2049
+    },
+    "modules/game_store/images/64/Rolled-up_Patterned_Carpet.png": {
+      "sha256": "2e56790b81402e1b292d1d316290177c1e705be4f005207506187698634d6ef4",
+      "size": 1646
+    },
+    "modules/game_store/images/64/Rolled-up_Shaggy_Carpet.png": {
+      "sha256": "3e46853bd078538b1c87f9cc0ff80105d49142b7f42a80fcf0be5d61c9d35da3",
+      "size": 769
+    },
+    "modules/game_store/images/64/Rolled-up_Star_Carpet.png": {
+      "sha256": "14b0c02a5bf791bc864b4198f9e88ee7a6301caa021153894abb8afb647760f0",
+      "size": 1773
+    },
+    "modules/game_store/images/64/Rolled-up_Striped_Carpet .png": {
+      "sha256": "fef0fca9570861051a3c532a132b8598804e8688ca178076e4d6f1eb356fdf6d",
+      "size": 1559
+    },
+    "modules/game_store/images/64/Rolled-up_Verdant_Carpet.png": {
+      "sha256": "0d0a829bbcd5bcabf94a564c296f527d6228b85c785f9b57f462e5cdccd788d7",
+      "size": 1679
+    },
+    "modules/game_store/images/64/Rolled-up_Wheat_Carpet.png": {
+      "sha256": "7c7fe1d198ee964f5964c4c8243d78338d2293b19450062041f2a03fcabffc1a",
+      "size": 522
+    },
+    "modules/game_store/images/64/Rolled-up_White_Fur_Carpet.png": {
+      "sha256": "b2aaffef8d7788d2e9b65268bff3e2c9fa5224775c4a0d01fd589d9583d930a5",
+      "size": 15839
+    },
+    "modules/game_store/images/64/Rolled-up_Wooden_Planks.png": {
+      "sha256": "5a297520e130892d1b833d99dcbdf2acdbebba21b654bf1cd3ab4f92b7919640",
+      "size": 1129
+    },
+    "modules/game_store/images/64/Rolled-up_Yalaharian_Carpet.png": {
+      "sha256": "35b10c3453abb2a7ee42644ab2557624920b3127968efeb80a67e9bd38b29617",
+      "size": 15669
+    },
+    "modules/game_store/images/64/Romantic_Carpet.png": {
+      "sha256": "4bb9f9ddfaf40047dc6210eb95f4116fb31dbaa6b90c80935c3da0edac6533ea",
+      "size": 2214
+    },
+    "modules/game_store/images/64/Round_Side_Table.png": {
+      "sha256": "e6fa7ee54264e22b28e06381e384c8762b8127ed7988e200fef191d333411945",
+      "size": 834
+    },
+    "modules/game_store/images/64/Rune_Watcher.png": {
+      "sha256": "8956292ccd9b35bc399417edb3ce088c4db957d16a05132d85435e0dad30eaff",
+      "size": 2017
+    },
+    "modules/game_store/images/64/Rustic_Cabinet.png": {
+      "sha256": "6947532d7e17c2917294017425479856cb9815d9b6644c9d4e0a9c4e56fee00d",
+      "size": 784
+    },
+    "modules/game_store/images/64/Rustic_Chair.png": {
+      "sha256": "5769e153c87e7e832367053ba931e58d8bf8044dd5f95cefd7380f051b414f02",
+      "size": 689
+    },
+    "modules/game_store/images/64/Rustic_Table.png": {
+      "sha256": "5a774f183b54c23f3b0224ebd5421566288aa51c630bef37ae3d81e65ba58c96",
+      "size": 718
+    },
+    "modules/game_store/images/64/Rustic_Trunk.png": {
+      "sha256": "55a32c3a1df7b81b4f2055755f848ad4a2aff9ee0ddc8d138d24418c861cd64b",
+      "size": 522
+    },
+    "modules/game_store/images/64/Rustwurm.png": {
+      "sha256": "5acc68058f3fcbfa2529d9198618468c6a36f06e1577fe03bd3acce1b13d53c2",
+      "size": 1732
+    },
+    "modules/game_store/images/64/Sabertooth_Skull.png": {
+      "sha256": "bdffc7f80a9ae5793fd10ce1f2e15c3379d3f0a7780a6f872806828ae9c7ec79",
+      "size": 1890
+    },
+    "modules/game_store/images/64/Sanguine_Frog.png": {
+      "sha256": "1ef952c6675f09e3779eccf220dc26d7d72693d9bfd37e0c80ab6b9f0f3dbb53",
+      "size": 1566
+    },
+    "modules/game_store/images/64/Savanna_Ostrich.png": {
+      "sha256": "18f76e7865088f8b86e3e3789c808367490f70a5278cb3a589a4c667c4bc1564",
+      "size": 3099
+    },
+    "modules/game_store/images/64/Scruffy_Hyaena.png": {
+      "sha256": "2f2dc5c0cd3e228e5b68a59c3befc7826fd517e63aa76d811635bee5a19f6858",
+      "size": 2216
+    },
+    "modules/game_store/images/64/Sculptor_Chair.png": {
+      "sha256": "b1984f34349f95025951defae7816be9616437c4b364a50a702a2c0a0157ad52",
+      "size": 1356
+    },
+    "modules/game_store/images/64/Sculptor_Chest.png": {
+      "sha256": "722c9a366b23cb80fa8d889db81df17c13669aa5dfbd59bfd640d3bcdb0c44bf",
+      "size": 851
+    },
+    "modules/game_store/images/64/Sculptor_Shelf.png": {
+      "sha256": "ca4f328dba975b1a3c47a81f2a504910dc4c477a95bc046df7b94650b6f4bb1a",
+      "size": 3014
+    },
+    "modules/game_store/images/64/Sculptor_Table.png": {
+      "sha256": "5096587a09accb89040039be70ecf2fd9da5f918067e032b4f2d9f3694cf3766",
+      "size": 3013
+    },
+    "modules/game_store/images/64/Sculpture_of_a_Fox.png": {
+      "sha256": "47b608ad6f5a45ffd16ff727005c6210a60334bfd6e0a55ed74b6306eb2e9ff9",
+      "size": 1547
+    },
+    "modules/game_store/images/64/Sculpture_of_a_Noblewoman.png": {
+      "sha256": "e0943acf86b527beaa8047adb35c0aebe05f9e86756749202bf64e808f0c0d79",
+      "size": 776
+    },
+    "modules/game_store/images/64/Sea-devil_Wall_Lamp.png": {
+      "sha256": "efd2e3ae6ea4ce430266aaab515f980df02854bbac41feec6e3d48640e7ab3a2",
+      "size": 947
+    },
+    "modules/game_store/images/64/Sea_Devil.png": {
+      "sha256": "b54b4272b63a15b9e6d716263cbb7eea2bd36e61c9d18c3c19bcbbe56c59721c",
+      "size": 1841
+    },
     "modules/game_store/images/64/Seafarer_Bed.png": {
       "sha256": "4b8fb66e50d61d65fbca070130aab1ce06c96d8b22977b5109e0aa9724c1e3b7",
       "size": 4019
+    },
+    "modules/game_store/images/64/Seafarer_Cabinet.png": {
+      "sha256": "d8d5a7b9ee79bec63f3c47600324200d901d2a270fda72ece8ca2bdce9a30090",
+      "size": 2306
+    },
+    "modules/game_store/images/64/Seafarer_Chair.png": {
+      "sha256": "280fe300e45cddf0ecfe1ca04f1e2996d300ab50fa6337b6ff42a455cd6d23dd",
+      "size": 1230
+    },
+    "modules/game_store/images/64/Seafarer_Chest.png": {
+      "sha256": "a9fd6e276f5ebb294bd487934377d19f30c9dd570ab87a476543aaf440afc198",
+      "size": 1364
+    },
+    "modules/game_store/images/64/Seafarer_Table.png": {
+      "sha256": "76197c0f4f56ce633c2b4efa6708e42f2911fb36b6698836e14372b2b57922aa",
+      "size": 1565
+    },
+    "modules/game_store/images/64/Seafood_Bucket.png": {
+      "sha256": "fae6c489fead8f8b89172447ca323ca3895a280b33e6ecd121de9f178c3dff8c",
+      "size": 987
+    },
+    "modules/game_store/images/64/Seashell_Lamp.png": {
+      "sha256": "485a55809ced736015ea6bc7665f792b811c76186d61572f58a442602c389977",
+      "size": 1482
     },
     "modules/game_store/images/64/Sex_Change.png": {
       "sha256": "df8474508a8b9674b2fb816d53d1d82d40135c9ffd4d7449f047ce99f593e7ec",
       "size": 3567
     },
+    "modules/game_store/images/64/Shadow_Claw.png": {
+      "sha256": "e237d3e4e1de509e50dfa9866c23f3ff66f5ef6123ad3bf04e0695948ecd6a8c",
+      "size": 2586
+    },
+    "modules/game_store/images/64/Shadow_Draptor.png": {
+      "sha256": "c0cca8eca40f608d9415394511c3c4ddb30d2fa950f35474d42b2ad0306f29bf",
+      "size": 3434
+    },
+    "modules/game_store/images/64/Shadow_Hart.png": {
+      "sha256": "5c8b5e7f74caaeb91b354b40a8e01d39b3432e78f8621674ae8d4d432f8a2aae",
+      "size": 2332
+    },
+    "modules/game_store/images/64/Shadow_Sphinx.png": {
+      "sha256": "e76998d1e71f7909b7503996bfacdbb16fc3b4c64ab597e3436d64067724d613",
+      "size": 1700
+    },
+    "modules/game_store/images/64/Shiny_Reward_Shrine.png": {
+      "sha256": "4fa5a07c1cf5af0807e7392a0f3b3c122cdbff7ffe804dc1a12b72628a55ddbb",
+      "size": 704
+    },
+    "modules/game_store/images/64/Ship's_Wheel.png": {
+      "sha256": "b1640913b2bdb5b5106368c8239c427a3281645f47db2df30adb0e1d90515948",
+      "size": 865
+    },
+    "modules/game_store/images/64/Ship_Bell.png": {
+      "sha256": "4663e218df3e51b2b2616bb9d35ebf84bf2ab50f0c6f105f2ee12a12bf8f65d4",
+      "size": 635
+    },
+    "modules/game_store/images/64/Shroom_Cupboard.png": {
+      "sha256": "d559019b0fd64f0c0d6ec871fd49dd7f6304fee3d343409d4d660eeaab67cefd",
+      "size": 1226
+    },
+    "modules/game_store/images/64/Siegebreaker.png": {
+      "sha256": "4cf7b998115d7f74254fe6f1173451ae44849b32edcf0a92ba1726a33b626ad2",
+      "size": 2046
+    },
+    "modules/game_store/images/64/Silverneck.png": {
+      "sha256": "e9cac3903a70040144ec7803899859d9c19e6847ba4788bd5f07e85801dc68c4",
+      "size": 1933
+    },
+    "modules/game_store/images/64/Skeletal_Cabinet.png": {
+      "sha256": "c19b05aa5e94e7dea924ddae75d7f25840377c378283b3712a91c3c15a56b8a2",
+      "size": 967
+    },
+    "modules/game_store/images/64/Skeletal_Chair.png": {
+      "sha256": "280f44de53cdd694d35d0c64e174476e7267082068e961289488e3aab9c05c36",
+      "size": 1065
+    },
+    "modules/game_store/images/64/Skeletal_Chest.png": {
+      "sha256": "83d378439e5cf0f35c6aebf75942c9e1a95a7738e657e6d17f1a2c193c3a8ac8",
+      "size": 958
+    },
+    "modules/game_store/images/64/Skeletal_Table.png": {
+      "sha256": "574a0a1849efcc19e729a9db24421ac899e7a9db1338589a7446ff0de59b03c0",
+      "size": 1157
+    },
+    "modules/game_store/images/64/Slagsnare.png": {
+      "sha256": "ca3b6759abdc6bed74d4cf9038f1004614a7dc6c20b565b65ec0424aeacaaf5e",
+      "size": 2076
+    },
     "modules/game_store/images/64/Sleeping_Mat.png": {
       "sha256": "1c7b7ef7670437f430d2c9ab4deb12ffe61ec2acc97d566a8923914cf06e5483",
       "size": 3998
+    },
+    "modules/game_store/images/64/Small_Hearts_Lamp.png": {
+      "sha256": "7be314e1c5ff2b153d1f98ab6f57b2b8f2a75cb0305c28743bfa29dc7b1a6bdc",
+      "size": 1067
+    },
+    "modules/game_store/images/64/Snow_Pelt.png": {
+      "sha256": "c0e56f4361b175d5f5b65f2d46a979b300cb86dce461e7abf7705c9a899070cc",
+      "size": 2705
+    },
+    "modules/game_store/images/64/Snow_Strider.png": {
+      "sha256": "8ef9ee41fbf9d150da33d4880b72ce6c23f3024aa9be2aaf2d9a4392b6c64927",
+      "size": 2122
+    },
+    "modules/game_store/images/64/Snowy_Owl.png": {
+      "sha256": "4f5e141ffec51a489069b87cd1bf4416b0ead0fba54ae0bc19ad24f42ff8aa99",
+      "size": 1849
+    },
+    "modules/game_store/images/64/Soulfire_Rune.png": {
+      "sha256": "071e733aeb82fb7719a6c3be4f93c259189982cae5eccdb17f899de8a3ec8aee",
+      "size": 1144
     },
     "modules/game_store/images/64/Spark_of_the_Phoenix.png": {
       "sha256": "9a0d6baca830833294dcaaf647d977a4267d21c4c70891b17ed9498488c0da57",
       "size": 3857
     },
+    "modules/game_store/images/64/Spider_in_a_Terrarium.png": {
+      "sha256": "09a3ddcf9fbd046f2245f9573f0e1febfc00aeb4627497d87623d24c28bd8b13",
+      "size": 1770
+    },
     "modules/game_store/images/64/Spiritual_Shielding.png": {
       "sha256": "9100aec09360dedcc0662f2bf978d46d4d0593d75761a826ffc9d99d6e060a78",
       "size": 3911
+    },
+    "modules/game_store/images/64/Square_Side_Table.png": {
+      "sha256": "c75f46cf09572c4d314974d5caad7e863e98e5b8e058bb2cc9b263765187dd89",
+      "size": 892
+    },
+    "modules/game_store/images/64/Steel_Bee.png": {
+      "sha256": "429443c4dcf798516f0e50535733b4107442db13816b0c138035486e9cd789b5",
+      "size": 2061
+    },
+    "modules/game_store/images/64/Steelbeak.png": {
+      "sha256": "60bc3a950c7025f48c65047d48a1847028b2c7e0419b1a599f24a9e14b28c005",
+      "size": 2742
+    },
+    "modules/game_store/images/64/Stone_Shower_Rune.png": {
+      "sha256": "9201b253ba851c0e5a3c0332bab15c6282148ea7fe4275f8bc46c76706e234d6",
+      "size": 1138
+    },
+    "modules/game_store/images/64/Strong_Health_Cask.png": {
+      "sha256": "02562132fba092f06766d3780220542c382b0d3fefda7e8c5a17d83f4d7a7b2e",
+      "size": 829
+    },
+    "modules/game_store/images/64/Strong_Health_Keg.png": {
+      "sha256": "51ccde2d4bd01f52239350fa620779de352376194e373ae7398c69133212b2ef",
+      "size": 414
+    },
+    "modules/game_store/images/64/Strong_Health_Potion.png": {
+      "sha256": "e23f2863e25b23cc2ec8351f9d63899a0c0bf759b1f7f6f897988710beeeedb0",
+      "size": 963
+    },
+    "modules/game_store/images/64/Strong_Mana_Cask.png": {
+      "sha256": "f0b3dfcc16fe1553e6b5fe46f69c1652e34203e993db04e0453c1e42c27fe2e7",
+      "size": 830
+    },
+    "modules/game_store/images/64/Strong_Mana_Keg.png": {
+      "sha256": "3a03004ead0d52016ce4a40143f0bc2ea8d37db2b666f24b0df16fab44348003",
+      "size": 937
+    },
+    "modules/game_store/images/64/Strong_Mana_Potion.png": {
+      "sha256": "3bf5b1688d42f035fe29a2d6b0415a0a5cd12ebe38b96399d13622911397d0da",
+      "size": 879
+    },
+    "modules/game_store/images/64/Stuffed_Bear_Display.png": {
+      "sha256": "daa09e1d660a549177c501172bded6197a10939ea4476c8beae82bad50db35af",
+      "size": 1777
+    },
+    "modules/game_store/images/64/Stuffed_Teddy_Display.png": {
+      "sha256": "cc9f4bc57875e2e7dcca61d60003e29530a28ff25eae8271a336bee8575737da",
+      "size": 1208
+    },
+    "modules/game_store/images/64/Stump_Table.png": {
+      "sha256": "b4696e87b8f21cd78912e2a62433a890c8b87b7f53f284a227a0c23cb04db959",
+      "size": 749
+    },
+    "modules/game_store/images/64/Sublime_Tournament_Accolade.png": {
+      "sha256": "1e96f0e98df3fcf1f05e312f398304918e51e9945322bf0ed228d647de61e989",
+      "size": 702
+    },
+    "modules/game_store/images/64/Sublime_Tournament_Carpet.png": {
+      "sha256": "3546fedbb582e5b428b84c3a27861b4f0922b62d03afb0a9b2df8865fedc3a95",
+      "size": 3198
+    },
+    "modules/game_store/images/64/Sudden_Death_Rune.png": {
+      "sha256": "48f336e89d012295cb5fd116bb684f131e76251742ffb8d1ee50a6bc1164aa03",
+      "size": 1235
+    },
+    "modules/game_store/images/64/Sulphur_Blossom_Lamp.png": {
+      "sha256": "477440379498ac6ac251084be13315576b153458b1a141ec7f22d3b3376b0612",
+      "size": 864
+    },
+    "modules/game_store/images/64/Supreme_Health_Cask.png": {
+      "sha256": "8486654767519528c88ae8647e749e1f3e8671266a5e0b2ca0c5705a9d21a501",
+      "size": 984
+    },
+    "modules/game_store/images/64/Supreme_Health_Keg.png": {
+      "sha256": "a50ae7b12c070527431f97a80a2b0cc4d4dbe92dc5a733d4f95c848754bb16e8",
+      "size": 568
+    },
+    "modules/game_store/images/64/Supreme_Health_Potion.png": {
+      "sha256": "ed3064b7436f80156d4b3515301e51b107053f7265ff7179c67d4222de8f8bbe",
+      "size": 16157
+    },
+    "modules/game_store/images/64/Swamp_Crocovile.png": {
+      "sha256": "814098ae6f95ac04087ed1c4bbb9805f1e120f9df7d85f8c83776d45c00c5d2f",
+      "size": 1298
+    },
+    "modules/game_store/images/64/Swamp_Snapper.png": {
+      "sha256": "ce48092a72ef3f6c2d3b1cf97a280a9e68666aba19a71f2d0e5d1bfbe8b61e6d",
+      "size": 1496
+    },
+    "modules/game_store/images/64/Sword_Tapestry.png": {
+      "sha256": "5d8f3f95dbf6f7d3f79eef33b4fc1d8e9a9ab40591ddfd4754c29b5f2bedf8d7",
+      "size": 2009
+    },
+    "modules/game_store/images/64/Tangerine_Flecked_Koi.png": {
+      "sha256": "b57ac5c7a867441eb8388ae411bacfc432bc0059d63e9f3972b324dc9922be4a",
+      "size": 1437
+    },
+    "modules/game_store/images/64/Tawny_Owl.png": {
+      "sha256": "6746e869068d4fb92b1f1893997aec8a5f334f35e01234d78c1fbe0e8a0e5bc8",
+      "size": 1845
+    },
+    "modules/game_store/images/64/Tempest.png": {
+      "sha256": "c865688704bb45ddec258e76b5b1ec9ad8d76fe4d58a0f76dcfeb0988c5323d4",
+      "size": 2049
     },
     "modules/game_store/images/64/Temple_Teleport.png": {
       "sha256": "f7ea817d719ae7cf21310138111487285a91144776c272760b51b1793829d8d8",
       "size": 3687
     },
+    "modules/game_store/images/64/Tentacle_Lamp.png": {
+      "sha256": "cf7cece46d5dd9815208d99820cee6b96d12c457172756bfc3b957716bdc2529",
+      "size": 1475
+    },
+    "modules/game_store/images/64/Terrarium_Snake.png": {
+      "sha256": "56f969c91b576055c7fecaff26b29ef07634e736f7c85dbb463a66e5fc6f8c44",
+      "size": 3251
+    },
+    "modules/game_store/images/64/Thunderstorm_Rune.png": {
+      "sha256": "e95236cc4c73185aa950e1eea77e0ecc40fb3e7758d2aa8d328c0391c73bdd7c",
+      "size": 1198
+    },
+    "modules/game_store/images/64/Tibia_Streets_Painting.png": {
+      "sha256": "00d3f7bb3b56f1ca3e4f227526a6f90c3e3d46835edf632b6dd6f220574fb9cc",
+      "size": 2077
+    },
+    "modules/game_store/images/64/Tombstinger.png": {
+      "sha256": "cbe197f08b77b146fa6065455623a37e4ae9d6b2b3cc293735bf217b9a3efd7e",
+      "size": 2321
+    },
+    "modules/game_store/images/64/Toolbox.png": {
+      "sha256": "cdb7d2ffa5bd1b7de58500486a77e383694ff1a2146458a0ecaf3385668490b8",
+      "size": 518
+    },
+    "modules/game_store/images/64/Topaz_Shrine.png": {
+      "sha256": "9f4d3df734d6afe69240eb35411408ead324f9ff8d36f1879388da9ec00fff61",
+      "size": 1404
+    },
+    "modules/game_store/images/64/Torch_of_Change.png": {
+      "sha256": "5127549f917113d6f179428e7ee1bef0e178d1afa7ddd9340402560e8d0b17e4",
+      "size": 679
+    },
+    "modules/game_store/images/64/Tournament_Accolade.png": {
+      "sha256": "015c98034f7932ac23afdcb4722788b8bc5b26c1ff5b65e62bb2f0d30bb7088d",
+      "size": 698
+    },
+    "modules/game_store/images/64/Tournament_Carpet.png": {
+      "sha256": "8e4c58e704708a17a13c40612e2c6f9e8d75a1c47c51d131fe6881b9c0a34580",
+      "size": 3171
+    },
     "modules/game_store/images/64/Tournament_Restricted.png": {
       "sha256": "723c30d9b47a0b26a94d37118014703229e8e0e713e491573d6fdfa31122f35f",
       "size": 3751
+    },
+    "modules/game_store/images/64/Tourney_Horse.png": {
+      "sha256": "27f571bbd5a66e9ae29693e9ee932e01052c036de9049826dd0665b7d21dafc3",
+      "size": 2550
+    },
+    "modules/game_store/images/64/Toxic_Toad.png": {
+      "sha256": "9536834e983c94ef5b399ae5f296793a387bd0aa6ed0e6b2917711857ea16599",
+      "size": 2202
+    },
+    "modules/game_store/images/64/Tundra_Rambler.png": {
+      "sha256": "304481e1a336711ab4e1a2397ce1b05eb25e284d94337ce323934c0b8e25d442",
+      "size": 3920
     },
     "modules/game_store/images/64/Twist_of_Fate.png": {
       "sha256": "ecd205e09e8dcd938b11ca28936f2087a0416d4b630401bf5a38653218fef95e",
       "size": 3877
     },
+    "modules/game_store/images/64/Ultimate_Healing_Rune.png": {
+      "sha256": "a8b7832eba983c111e8924a46e69436b4870d010552cbadb87685ac3296266e1",
+      "size": 1014
+    },
+    "modules/game_store/images/64/Ultimate_Health_Cask.png": {
+      "sha256": "6a122c526c534d21b380505dae380691c441ff51724d9097e252fbbecd9f4ee0",
+      "size": 815
+    },
+    "modules/game_store/images/64/Ultimate_Health_Keg.png": {
+      "sha256": "c427121466bb23ed2c5cee9e2845ecb2bae3b35fa4dc6c75967b112663bf0bbc",
+      "size": 528
+    },
+    "modules/game_store/images/64/Ultimate_Health_Potion.png": {
+      "sha256": "f98f474393535cfd1b84154457e156d8d87bbc100b00ec00085f83c9d0d1203c",
+      "size": 1749
+    },
+    "modules/game_store/images/64/Ultimate_Mana_Cask.png": {
+      "sha256": "f95c73fecb037587c015cb1f2c1d4c436127370ef20dd2cce44f2f0f4f3a588c",
+      "size": 816
+    },
+    "modules/game_store/images/64/Ultimate_Mana_Keg.png": {
+      "sha256": "289351c0e3566901445704871c58d37532b26a5376cd703f3a7d131505f5d8c3",
+      "size": 1198
+    },
+    "modules/game_store/images/64/Ultimate_Mana_Potion.png": {
+      "sha256": "c208a82f2b90e9cd22a1248608e2c92d132e0fa2ace64257fbaf73b2dbed97da",
+      "size": 16230
+    },
+    "modules/game_store/images/64/Ultimate_Spirit_Cask.png": {
+      "sha256": "dddd0b8b3009b98e33790fdc3f6ee8f2249f24b102f8a4559f4984f3fe88fafa",
+      "size": 3839
+    },
+    "modules/game_store/images/64/Ultimate_Spirit_Keg.png": {
+      "sha256": "2bd6a708a7f43881783b051eae9d1f281edaa435a4b5ccbd75a32e52343237e9",
+      "size": 1192
+    },
+    "modules/game_store/images/64/Ultimate_Spirit_Potion.png": {
+      "sha256": "3a6c3267fd41ce8c607a763e50ca83ecd21849749f92a89a8d8141fede7a589d",
+      "size": 16122
+    },
+    "modules/game_store/images/64/Vegetable_Basket.png": {
+      "sha256": "0984d65d49ae40b959612737a09113a2baafcbe6738fb00a83a986e04b24e5ca",
+      "size": 1396
+    },
     "modules/game_store/images/64/Vengothic_Bed.png": {
       "sha256": "d8ff3554c01206ca5407a37d008841c4793fee6a129770c8d602864d768f937b",
       "size": 3783
+    },
+    "modules/game_store/images/64/Vengothic_Cabinet.png": {
+      "sha256": "74dfd29fd0dabf93f13b6ef545e9ae40df25ad3cb5ccf4ce670514a42572256f",
+      "size": 1535
+    },
+    "modules/game_store/images/64/Vengothic_Chair.png": {
+      "sha256": "80483e5512d2cee0a758cc9f2cb0a8de527f5cd8359eec9ed71914fca3312cd2",
+      "size": 1257
+    },
+    "modules/game_store/images/64/Vengothic_Chest.png": {
+      "sha256": "d877924b9c340ba8bfbfc9e74a3bb27378d17b1bcc8f797c5ac0cd9bba88d3c5",
+      "size": 655
+    },
+    "modules/game_store/images/64/Vengothic_Lamp.png": {
+      "sha256": "8aa22497cacf491c8c3b6620f771d1be13a1d767bf1fe9c2b6949201021e74ad",
+      "size": 3890
+    },
+    "modules/game_store/images/64/Vengothic_Table.png": {
+      "sha256": "d79f9441934742163a2943df5ae04f29a89ff5fa08206da567f25fe59d5072d1",
+      "size": 870
+    },
+    "modules/game_store/images/64/Venompaw.png": {
+      "sha256": "0e2be41621338c59aa5c9c90abc002c418a7df35ec4fa0dd27d7ec51f5e65a8e",
+      "size": 2239
+    },
+    "modules/game_store/images/64/Venorean_Table_Clock.png": {
+      "sha256": "c19b608c7a74eef9a19ccedf7b54aed5fd9332bc190b764a51d81cec888fc0e2",
+      "size": 560
     },
     "modules/game_store/images/64/Verdant_Bed.png": {
       "sha256": "90b8911f4ca9f6d6e505b3ee43453e1df07504e0b3e36f43d87866cd12b783dd",
       "size": 3806
     },
+    "modules/game_store/images/64/Verdant_Cabinet.png": {
+      "sha256": "8cb7bfa79406631cc4b23c8898356fa691fa65ba0c9a539d68f7ac76aa331b0e",
+      "size": 1046
+    },
+    "modules/game_store/images/64/Verdant_Chair.png": {
+      "sha256": "bad5725c4c069d6df0e20c41eb632e716fa5971fdb6c4e10e6c9328d77cb9731",
+      "size": 941
+    },
+    "modules/game_store/images/64/Verdant_Table.png": {
+      "sha256": "f7c5a224f5f9c7a77655f0c3abf237cb2305c3a7b30c82dc4ab0bb2693997914",
+      "size": 886
+    },
+    "modules/game_store/images/64/Verdant_Trunk.png": {
+      "sha256": "ca74f31a150ace1033f625e4508dceb12eac3f500bb364e5dc449f7baefc087c",
+      "size": 594
+    },
+    "modules/game_store/images/64/Vexclaw_Doll.png": {
+      "sha256": "118c327776f6bf1d766e0a664accb2a54868300354f4d9fbb0e5f4617457565a",
+      "size": 1630
+    },
+    "modules/game_store/images/64/Violet_Round_Cushion.png": {
+      "sha256": "76fbdd8ab586b4b0d525285c9ed7a630c779c8522a1f621eb8b047250715200a",
+      "size": 800
+    },
+    "modules/game_store/images/64/Violet_Square_Cushion.png": {
+      "sha256": "a6c649878bc23857cdce6f38e0e14a4978da818a5f7d27606187d26346574b6e",
+      "size": 843
+    },
+    "modules/game_store/images/64/Void_Watcher.png": {
+      "sha256": "452e46c75157449cdd17611d50c54939f9978aa124b1c00c68c3dc1d47327521",
+      "size": 2071
+    },
+    "modules/game_store/images/64/Volcanic_Basin.png": {
+      "sha256": "859327649ac66ba1c139a14e5d1d471f7becdb7982890014d2788f03940a3ffd",
+      "size": 1835
+    },
+    "modules/game_store/images/64/Volcanic_Bulb.png": {
+      "sha256": "fa6a25f0e72e015b30ac90cae3465eee6b0ad69104c0ee005ae10f67a8bf8549",
+      "size": 1407
+    },
+    "modules/game_store/images/64/Volcanic_Chair.png": {
+      "sha256": "fa9169ab6c302784fab3039f14df21ed2ae453a58958c5abdd84feb404447237",
+      "size": 751
+    },
+    "modules/game_store/images/64/Volcanic_Chest.png": {
+      "sha256": "b91fe716531b170f634babb0d8a9bb05b8bccfd85852047d25be0d60add4b11a",
+      "size": 1304
+    },
+    "modules/game_store/images/64/Volcanic_Mirror.png": {
+      "sha256": "86f2fd47959215e4137bc44d262d6c7934e5f6230df9b178ebe2c82292044a71",
+      "size": 2667
+    },
+    "modules/game_store/images/64/Volcanic_Shelf.png": {
+      "sha256": "b176e2fddf8e86aa7212cd119cada73823178e5844cec9fc15b23bfb5302a8fc",
+      "size": 2386
+    },
+    "modules/game_store/images/64/Volcanic_Sphere.png": {
+      "sha256": "2080c03b9f5fbddca629fca353edb53e9a74842518f94f7ecafddfceab5ca261",
+      "size": 1705
+    },
+    "modules/game_store/images/64/Volcanic_Spire.png": {
+      "sha256": "23c82e8f1aeb654f668b6dc0e99410a26edfaaef744f25ff22d292163e40f541",
+      "size": 1369
+    },
+    "modules/game_store/images/64/Volcanic_Table.png": {
+      "sha256": "8c4b934b123eb8e9865083d2ccf8d3eef6d72bfcb0946c4b0b719eb11f14c0cb",
+      "size": 2076
+    },
+    "modules/game_store/images/64/Voracious_Hyaena.png": {
+      "sha256": "b171f5be1b58295c5a492579cf79f57b4d4a1a5869f0fcb8ab27bff5ace0fe8c",
+      "size": 2189
+    },
+    "modules/game_store/images/64/Wallcupboard.png": {
+      "sha256": "2e14f44e4bd270e6f67b1e3a564009ff41c08eba7809674f8d2f10e891efb83c",
+      "size": 1013
+    },
+    "modules/game_store/images/64/Water_Bucket.png": {
+      "sha256": "9d00cb6dadd8b08f7255fd8fdc5a6194b19459a6e10872fd9d6d012290fdb895",
+      "size": 891
+    },
+    "modules/game_store/images/64/White_Shark_Trophy.png": {
+      "sha256": "88e7e9df47642ebac8bc06d41027723409516e07f6274579798ba796b482ae74",
+      "size": 1195
+    },
+    "modules/game_store/images/64/Wild_Growth_Rune.png": {
+      "sha256": "79a4676b5c44562bb8f4d8ceccc7a98a77445d491b549d1e09728c653a85f58f",
+      "size": 1212
+    },
+    "modules/game_store/images/64/Winter_King.png": {
+      "sha256": "97247218664e956029accac63093d3cf2e24472ca6df424e7750bd42088cdd48",
+      "size": 1951
+    },
+    "modules/game_store/images/64/Winterstride.png": {
+      "sha256": "6ec52ad8f7ec5578916ba256f14ff4b6db1e3961e8d2aac0c0af32dd1f63af71",
+      "size": 2687
+    },
     "modules/game_store/images/64/Wisdom_of_Solitude.png": {
       "sha256": "883d29062808cd367e7462284e11e1fecf3006d51a6c754cc7ce8417148104b0",
       "size": 3745
+    },
+    "modules/game_store/images/64/Wolpertinger.png": {
+      "sha256": "219a0bcd03674c5c98b57b86c094b7d673a6beecd61cf33ce5205f0d4ce7173a",
+      "size": 2604
+    },
+    "modules/game_store/images/64/Wooden_Bookcase.png": {
+      "sha256": "954f9a836ac562c095e43206fcb90e6164d4b33f774faab139fc2a13f9a24c0e",
+      "size": 1231
+    },
+    "modules/game_store/images/64/Wooden_Cabinet.png": {
+      "sha256": "6702d10b2513472361fa052b9da1d500cd15f874c93ecf4dc41e50c4642e2209",
+      "size": 1114
+    },
+    "modules/game_store/images/64/Wooden_Sandals.png": {
+      "sha256": "4f9445c5bb2c64104d263f779c169c792211de3ac848d7586c6fdb659073fdfd",
+      "size": 634
+    },
+    "modules/game_store/images/64/Wooden_Stool.png": {
+      "sha256": "763b2905de4a1f1370b64d5c2e3d28c41371d4a0ef8d540182fe1c8864d0e6cf",
+      "size": 645
+    },
+    "modules/game_store/images/64/Woodland_Prince.png": {
+      "sha256": "d76325b177359010e20854bdd6d98b42d2a19bcf8697c53d7012a9dbf8164252",
+      "size": 2521
+    },
+    "modules/game_store/images/64/Workbench.png": {
+      "sha256": "cf80cc416f791387949379548ed467e7f7b61a80e394ec1cb635aa7f38a44a3e",
+      "size": 888
     },
     "modules/game_store/images/64/Wrought-Iron_Bed.png": {
       "sha256": "5a53ed8b154e1ad971730f501d328b4548d8e1d4184162a89e59dc3fc168bdf6",
@@ -58576,6 +61288,66 @@
     "modules/game_store/images/64/XP_Boost.png": {
       "sha256": "b06a5c5e58f280b0f50c4383443e51440f08a3dbc4cb4f6850cb127d5d73217e",
       "size": 4006
+    },
+    "modules/game_store/images/64/Yellow_Roses.png": {
+      "sha256": "30e7f8bc6db6f9944adb3ac51d21b6b806840cc652f278f4fa242900fc0f03e2",
+      "size": 1879
+    },
+    "modules/game_store/images/64/Yellow_Shroom_Lamp.png": {
+      "sha256": "1412abacecb0aca840fac0c104af493b7dfef31968d330d791c5e4a9df889c35",
+      "size": 569
+    },
+    "modules/game_store/images/64/Zaoan_Badger.png": {
+      "sha256": "26342e06841f3dbaa08cb95a2575b2fa521e2ba708931d9ab90e0e22d6bd3940",
+      "size": 1264
+    },
+    "modules/game_store/images/64/Zaoan_Bonsai.png": {
+      "sha256": "fa4d0e0d938c4b5169f9f12a949e8e65fe8988a50dd36b68b39c6b8c7f48b8ea",
+      "size": 1169
+    },
+    "modules/game_store/images/64/Zaoan_Cabinet.png": {
+      "sha256": "aea8183c912111a64b8d72ed922f270667cf841db6bdb5dede0b29324e4c2cc9",
+      "size": 862
+    },
+    "modules/game_store/images/64/Zaoan_Divider.png": {
+      "sha256": "8cbd0895c734ef82bcd19cdad66ffc67d9233d93e387b8ea0b05680830f0d31b",
+      "size": 483
+    },
+    "modules/game_store/images/64/Zaoan_Drawing.png": {
+      "sha256": "96b96f69caa34efdec9d5f3d1d0956c522e18262693c4cfd024aca87f1ac4bcb",
+      "size": 599
+    },
+    "modules/game_store/images/64/Zaoan_Hassock.png": {
+      "sha256": "a6f4dc16eb8cb6e3e69e46c16675987a77a91a68177629c6e9440f62b305ea18",
+      "size": 559
+    },
+    "modules/game_store/images/64/Zaoan_Panel.png": {
+      "sha256": "474e683e1f43ac142845198cc44d2f90927bb294c1001c85bfbc62b3b85ca68b",
+      "size": 689
+    },
+    "modules/game_store/images/64/Zaoan_Panel_Base.png": {
+      "sha256": "b284ae3ed6ef4fc9842e969a2f6d1014cbbc2ffaec7012dd5271c803fcf2d817",
+      "size": 638
+    },
+    "modules/game_store/images/64/Zaoan_Paravent.png": {
+      "sha256": "66e231f5dec2c3635782cbcf775b8f91351cc58bfb503c043e10510fba82b589",
+      "size": 516
+    },
+    "modules/game_store/images/64/Zaoan_Pot_Bamboo.png": {
+      "sha256": "6827fb6a09d4202d9fbe94460bf66fe8b2ca98ef35ca89fb8102d72bf6b9164f",
+      "size": 622
+    },
+    "modules/game_store/images/64/Zaoan_Side_Table.png": {
+      "sha256": "77d5afad48768ff12b906a4a6f1835eafa530d5e7918f16b9ccd8f3d20ae6400",
+      "size": 862
+    },
+    "modules/game_store/images/64/Zaoan_Wall_Lamp.png": {
+      "sha256": "a1f90af6b087bdb6d719a11cff3b39e8e767d6b80ca7740f2079a0b41f0a0392",
+      "size": 554
+    },
+    "modules/game_store/images/64/Zaoan_Wall_Lamps.png": {
+      "sha256": "d105f6cd03754b4e2e7d894977bb5e069507fedd21726b0901597c0a83a49c3c",
+      "size": 605
     },
     "modules/game_store/images/64/default.png": {
       "sha256": "7729b226fcda8a1d8a5eb20ffba21afdc38c8a18ae249742e1ddb8b68d552397",
