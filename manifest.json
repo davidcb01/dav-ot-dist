@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2249",
-  "updated_at": "2026-12-02T22:49:48",
-  "changelog": "Busca da Cyclopedia: Items acha por qualquer trecho (com espera de 200ms e limite de 200), Bestiario sem diferenciar maiuscula, Bosstiary/Charms mais seguros",
+  "version": "15.25.261202.2315",
+  "updated_at": "2026-12-02T23:15:51",
+  "changelog": "Quick Loot: marcador de container branco e menor, marca so o container escolhido",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -55358,8 +55358,8 @@
       "size": 4842
     },
     "modules/game_containers/containers.lua": {
-      "sha256": "98abb6c1160ac7d2cb409e9eb8a5a6aa550ee75573b5bbe77cae83cc971d5e25",
-      "size": 69141
+      "sha256": "f61096c848c81c27622196f9abdce454a570b1da7f538ca93903e4d1f78ffc58",
+      "size": 68956
     },
     "modules/game_containers/containers.otmod": {
       "sha256": "24f4e0df67e2e4d1f468355256ac6bab7ba6da35df45c93f8376e7d7f7b93e9a",
@@ -56826,8 +56826,8 @@
       "size": 6749
     },
     "modules/game_inventory/inventory.lua": {
-      "sha256": "0aecfe3e96a4c8b3674be184b99bad850e7305ced8eb9551ca6acb51a90c861b",
-      "size": 19730
+      "sha256": "aadfb331f5f2465b26558bac7bce5704af793492e6589b46cf5f61eed7453495",
+      "size": 19660
     },
     "modules/game_inventory/inventory.otmod": {
       "sha256": "cc0f3d4e1b65844378245656c76dcaae1352eb934f8ba71cbbcac4af45542f72",
@@ -57510,8 +57510,8 @@
       "size": 5256
     },
     "modules/game_quickloot/quickloot.lua": {
-      "sha256": "87dab21a544c9a801ce5b423905a63682f309da3293b2917eb2e4596e9f1ea8a",
-      "size": 23435
+      "sha256": "c6cac84158708ab62e4d809d6b224b04fac92aecfdb30a8ec707feb47b3a6f12",
+      "size": 23764
     },
     "modules/game_quickloot/quickloot.otmod": {
       "sha256": "5eea8610fc9e8e78b404923bbe30168778cd430c0df16d8b1a0aa18ab1926a9a",
