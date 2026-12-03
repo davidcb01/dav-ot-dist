@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261203.1802",
-  "updated_at": "2026-12-03T18:02:03",
-  "changelog": "Launcher 1.3.5 com botao Comprar Coins; Prey com visual novo, store nova, Major Charm Points, ping e Consumable Timer",
+  "version": "15.25.261203.1931",
+  "updated_at": "2026-12-03T19:31:32",
+  "changelog": "Correcao do historico da store (icone do Dav Coin) e ajustes",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -58194,8 +58194,8 @@
       "size": 4605
     },
     "modules/game_store/game_store.lua": {
-      "sha256": "059b6c41bee8b5465b91be9e04d8a5eb94c82484105b3831eda87848c4ca7ecb",
-      "size": 57925
+      "sha256": "a15063aa8036b4a00558de73d7c399ed2bee8d03287d4b974247e3fe64510f7a",
+      "size": 59563
     },
     "modules/game_store/game_store.otmod": {
       "sha256": "588e9544f3dcefaecdbbd963e89bfd8ff7d9684f6066d8c562d2730a23e5f430",
@@ -61430,8 +61430,8 @@
       "size": 3073
     },
     "modules/game_store/style/ui.otui": {
-      "sha256": "549c7f84a74480a0d4151359cffc696a841da72d6ea3ed1996083657d8991897",
-      "size": 7711
+      "sha256": "acd2cea9faf5ee31706b9aca7be2a31dcb2a2ab0d5545516bbe1e3a1c0756776",
+      "size": 8080
     },
     "modules/game_taskboard/tasks.lua": {
       "sha256": "b4b459b6628e5895e00365cf1d7ba1f5ef67c2b589a6a5c73fd48ccac1aa9697",
