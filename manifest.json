@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261203.1758",
-  "updated_at": "2026-12-03T17:58:01",
-  "changelog": "Prey com visual novo igual ao global, store com novos itens e Major Charm Points, historico da store, Dav Coins em multiplos de 5, ping e Consumable Timer ajustados",
+  "version": "15.25.261203.1802",
+  "updated_at": "2026-12-03T18:02:03",
+  "changelog": "Launcher 1.3.5 com botao Comprar Coins; Prey com visual novo, store nova, Major Charm Points, ping e Consumable Timer",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -61978,7 +61978,7 @@
       "size": 964
     }
   },
-  "launcher_version": "1.3.4",
-  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.4/DavOTLauncher.exe",
-  "launcher_sha256": "947a537197bf4c9e8e9c3ccb7124e0ab00b4082c284e5bbe7157f19c6f2f642d"
+  "launcher_version": "1.3.5",
+  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.5/DavOTLauncher.exe",
+  "launcher_sha256": "6dc85f9ceefd22cea8c238be37db5653771c153399e6c79f8394fcf4612a67c2"
 }
