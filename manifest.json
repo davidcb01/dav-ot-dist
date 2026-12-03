@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2231",
-  "updated_at": "2026-12-02T22:31:36",
-  "changelog": "Helper: Anti-Trap melhorado (contar paredes opcional, pausa ao andar manual, fuga simples, evitar campos de dano)",
+  "version": "15.25.261202.2249",
+  "updated_at": "2026-12-02T22:49:48",
+  "changelog": "Busca da Cyclopedia: Items acha por qualquer trecho (com espera de 200ms e limite de 200), Bestiario sem diferenciar maiuscula, Bosstiary/Charms mais seguros",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -18,8 +18,8 @@
       "size": 6462
     },
     "otclient.exe": {
-      "sha256": "7fb34fcad84a61a761be8c06924c8b58cbc65d609e543017fc76c6c598487873",
-      "size": 23372800
+      "sha256": "320f1238a07595d2155a4bd32ee1ef50d0eb6ff3d6a9549a57744909467dfd80",
+      "size": 23373312
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -54586,8 +54586,8 @@
       "size": 3861
     },
     "modules/client_options/styles/interface/interface.otui": {
-      "sha256": "d467074e248285e7cbc562b1284f47fe5eb3b0cc56edb819791e5af9d2203d4c",
-      "size": 6515
+      "sha256": "177053b11e4d8732a4f9cc5305dde406dc74af1d95e07f8e05e5018341b8bd69",
+      "size": 7373
     },
     "modules/client_options/styles/misc/help.otui": {
       "sha256": "5cc4b432406ab592baf8e73b888cb8149a1aa6b2c42e91e6f49a09eacdae9d4c",
@@ -56190,8 +56190,8 @@
       "size": 3292
     },
     "modules/game_cyclopedia/tab/bosstiary/bosstiary.lua": {
-      "sha256": "03d55e6bf774f1ce65b3a5793c0bebc2e0b1b479577ebde5eaa029e90643ef84",
-      "size": 24195
+      "sha256": "4ff62697de582095981cfb299e49affe197f93662276090f660051a3c43cc625",
+      "size": 24204
     },
     "modules/game_cyclopedia/tab/bosstiary/bosstiary.otui": {
       "sha256": "eb98e5aa11f389ca1857703c2c8021369b8704caad00537dc42e04a72dc56a68",
@@ -56206,8 +56206,8 @@
       "size": 55629
     },
     "modules/game_cyclopedia/tab/charms/charms.lua": {
-      "sha256": "7bb355bd75ee902082c64a33a81a87167fec782ae69f5c439b99657315b27c2f",
-      "size": 45172
+      "sha256": "eb1b18288edec8894351b5a649952a5215f609d7313f53d9137436419f09c850",
+      "size": 45181
     },
     "modules/game_cyclopedia/tab/charms/charms.otui": {
       "sha256": "34e42d9463b72477541b0fa0860010de0754fcfe3672037be9a8f6f193095966",
@@ -56226,12 +56226,12 @@
       "size": 36196
     },
     "modules/game_cyclopedia/tab/items/items.lua": {
-      "sha256": "fb6649ff78645009e1ebce6e8a8a7d1d835f329ce498655afce84c766bf6bc18",
-      "size": 48068
+      "sha256": "16dcabd54107c86ce31e057e8ab70f99e152d10df250111b174a258336de2896",
+      "size": 50209
     },
     "modules/game_cyclopedia/tab/items/items.otui": {
-      "sha256": "8085c5ed6d12c425199bf6cf5f7a0e5d0b49a83f148251896ab90e3c80d709a6",
-      "size": 16955
+      "sha256": "ab80585b9993133094e193c7ce94a88bfdbc3d25683b499ccf154d76ba7df3f9",
+      "size": 17626
     },
     "modules/game_cyclopedia/tab/magicalArchives/magicalArchives.lua": {
       "sha256": "6ec55174edd2fa477ddb1dd94037cf481804be17fecf1078cc3c5abf2e157b65",
