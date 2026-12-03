@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2324",
-  "updated_at": "2026-12-02T23:24:36",
-  "changelog": "Quick Loot: marcador da loot pouch estavel (compara slot absoluto ou do widget)",
+  "version": "15.25.261202.2331",
+  "updated_at": "2026-12-02T23:31:03",
+  "changelog": "Quick Loot: corrige troca de loot/obtain no Manage Containers e salvamento",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -57510,15 +57510,15 @@
       "size": 5256
     },
     "modules/game_quickloot/quickloot.lua": {
-      "sha256": "47a830904206aa5e4fd1f44299988bcca9d3b024cd6c28a8eaab059387014a76",
-      "size": 24336
+      "sha256": "26df08cdfd160e886f75e5661a513529be98d5448e4845b969eafbb937bd88c1",
+      "size": 25663
     },
     "modules/game_quickloot/quickloot.otmod": {
       "sha256": "5eea8610fc9e8e78b404923bbe30168778cd430c0df16d8b1a0aa18ab1926a9a",
       "size": 257
     },
     "modules/game_quickloot/quickloot.otui": {
-      "sha256": "173f88b93290fc8bd991d450ee8a336e0817f42ad88a8555448878a057ac3dfe",
+      "sha256": "22c165a34894d0a3b4315a0d641a9ebc6f1c3878321fe9ad3291c9a29f2b640e",
       "size": 8814
     },
     "modules/game_quickloot/images/choose.png": {
