@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2331",
-  "updated_at": "2026-12-02T23:31:03",
-  "changelog": "Quick Loot: corrige troca de loot/obtain no Manage Containers e salvamento",
+  "version": "15.25.261202.2340",
+  "updated_at": "2026-12-02T23:40:07",
+  "changelog": "Filtros Level/Voc/Class de Cyclopedia e Market corrigidos",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -56226,8 +56226,8 @@
       "size": 36196
     },
     "modules/game_cyclopedia/tab/items/items.lua": {
-      "sha256": "16dcabd54107c86ce31e057e8ab70f99e152d10df250111b174a258336de2896",
-      "size": 50209
+      "sha256": "87f7bd84071f729fccf72fcc4109f074ae0efbb150c12c468e1329d036664fa0",
+      "size": 51470
     },
     "modules/game_cyclopedia/tab/items/items.otui": {
       "sha256": "ab80585b9993133094e193c7ce94a88bfdbc3d25683b499ccf154d76ba7df3f9",
@@ -56890,8 +56890,8 @@
       "size": 4343
     },
     "modules/game_market/t_market.lua": {
-      "sha256": "910d02274d54a18b53778c908af43675a02c6f8e1d9c47b71f4d0420f4f92517",
-      "size": 98581
+      "sha256": "86a6e229ff6d43d51bb82183d4d677ab3821e501e730090a4386a800f8758ec9",
+      "size": 99698
     },
     "modules/game_market/t_market.otmod": {
       "sha256": "af7f625e15c259216977d9a0aebe24655ef8bc9a62b5e9d40bf5874f8095f03a",
