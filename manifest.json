@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261203.1931",
-  "updated_at": "2026-12-03T19:31:32",
-  "changelog": "Correcao do historico da store (icone do Dav Coin) e ajustes",
+  "version": "15.25.261203.1941",
+  "updated_at": "2026-12-03T19:41:56",
+  "changelog": "Janelas de carregamento do login no visual novo",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -54502,8 +54502,8 @@
       "size": 2782
     },
     "modules/client_entergame/characterlist.lua": {
-      "sha256": "4d281732e892d5f7c0dd15a88bd15ad0b2106d49f5894360281651b544c68473",
-      "size": 39782
+      "sha256": "39a129693f0f8e7e77661ffa2a74f920e835e758f65843c48e703dca732b16df",
+      "size": 41056
     },
     "modules/client_entergame/characterlist.otui": {
       "sha256": "10a7f1e4ceef271f642b3d83b1ceb7313a47a77241f4f983d4ba4f8134a9d05d",
@@ -54518,8 +54518,8 @@
       "size": 18296
     },
     "modules/client_entergame/entergame.lua": {
-      "sha256": "10c8d4c1256c9521823ffe8594f3e645cc56c41edd1cab69c17e7e91c6531748",
-      "size": 37689
+      "sha256": "49168cf91ecf1235c3ea60cb7a9bdd0fa6827f047df1f65913e5e2883b9143db",
+      "size": 38735
     },
     "modules/client_entergame/entergame.otmod": {
       "sha256": "ceca4417eeeffd0facbb6c3a7e492c71f594c88f1548938f370ae841eceed2c4",
@@ -54528,6 +54528,10 @@
     "modules/client_entergame/entergame.otui": {
       "sha256": "7c70389580f5d27abee6683eaac48c9cdf1d0eb4551ab24c1faa76541a64852f",
       "size": 10200
+    },
+    "modules/client_entergame/loadingbox.otui": {
+      "sha256": "2b25b5a1e939d846852064afd121ff4bdd1512d73f337479ae431dae40c8ab68",
+      "size": 1191
     },
     "modules/client_entergame/waitinglist.otui": {
       "sha256": "ecd3b34f502efa45949f0ca9f6ab20dd0c22694cd105d58ad71e41fa05a970cc",
