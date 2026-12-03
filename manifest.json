@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261203.0002",
-  "updated_at": "2026-12-03T00:02:57",
-  "changelog": "Imbuement tracker atualiza ao imbuir; cap do inventario verde com bonus",
+  "version": "15.25.261203.0011",
+  "updated_at": "2026-12-03T00:11:31",
+  "changelog": "Imbuement tracker: refresh mais rapido ao trocar item",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -56658,8 +56658,8 @@
       "size": 215
     },
     "modules/game_imbuementtracker/imbuementtracker.lua": {
-      "sha256": "d7e4240c6975f8406a418bfeb8ce9a3110b8ccba8b3fd076eadbe66fdb1da154",
-      "size": 11610
+      "sha256": "a6744afa743f7ea9a27f42570799539264e7a5aa5c44b94ac012ea5ae1838397",
+      "size": 11574
     },
     "modules/game_imbuementtracker/imbuementtracker.otmod": {
       "sha256": "474181ed03dba223600bf3374b1b4ceb1e9893416984b116d8ebdd1360251a63",
