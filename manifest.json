@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2154",
-  "updated_at": "2026-12-02T21:54:06",
-  "changelog": "Store: imagens das ofertas e categorias",
+  "version": "15.25.261202.2215",
+  "updated_at": "2026-12-02T22:15:51",
+  "changelog": "Brilho dourado de novidade nos botoes: Wheel (pontos livres), Cyclopedia (novo stage de bestiario abre na criatura), Proficiency (novo nivel) e Tasks (task concluida)",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -18,7 +18,7 @@
       "size": 6462
     },
     "otclient.exe": {
-      "sha256": "c7fea7d435af0a36bfd53a6ee0a14e6af1f00738c43d743d9962e7ba483f37d7",
+      "sha256": "7fb34fcad84a61a761be8c06924c8b58cbc65d609e543017fc76c6c598487873",
       "size": 23372800
     },
     "data/minimap_default.otmm": {
@@ -55398,8 +55398,8 @@
       "size": 36421
     },
     "modules/game_cyclopedia/game_cyclopedia.lua": {
-      "sha256": "c6d910dfaf905300adaeddbf981cad1f13595685a8460519ae3f5ca47acf337b",
-      "size": 20096
+      "sha256": "164e85bb6f2c18863dfa604052428222f5eac9aebedb6ee52841212576579d1a",
+      "size": 22044
     },
     "modules/game_cyclopedia/game_cyclopedia.otmod": {
       "sha256": "0c4fdfc9f69220eda71aec40a904fda673d870d8a255f43b459a656227cf888d",
@@ -56174,8 +56174,8 @@
       "size": 2796
     },
     "modules/game_cyclopedia/tab/bestiary/bestiary.lua": {
-      "sha256": "b3744b9a91583107e9de0801bdd6750b93f2ee6694d2d42556005c9eec2db644",
-      "size": 51514
+      "sha256": "18fbfed120370b266372388336af330861292bd6dc0a0d9863a2d0078dd03050",
+      "size": 51648
     },
     "modules/game_cyclopedia/tab/bestiary/bestiary.otui": {
       "sha256": "c596159d993ca710214c98870ac5a62936c71427cd5420b71d07deb9ccb0d983",
@@ -56794,8 +56794,8 @@
       "size": 10415
     },
     "modules/game_interface/gameinterface.lua": {
-      "sha256": "aebb4d781a6607788c1708cbb9d67432a4ff8fbc90a3a861457c3b23d83312f0",
-      "size": 98322
+      "sha256": "f18c83a8c39c43c25170357f4c04f018bec2c522d84e75b7af7b5f3ab067c000",
+      "size": 101163
     },
     "modules/game_interface/gameinterface.otui": {
       "sha256": "a8ecc18b1ddd7db5993ccc517cbbf617e0399c760a8e51eb0f43961dc000c6e4",
@@ -56870,8 +56870,8 @@
       "size": 2144
     },
     "modules/game_mainpanel/mainpanel.lua": {
-      "sha256": "8dddcd7926a5d0bd2daf0e922d84584ad75c14ab4cd617fdd4725156b43fca20",
-      "size": 20299
+      "sha256": "8d5329c2bf303ae582dabbd87b6db9803b34e1c599c6cc7fd66f4fffd2966d8f",
+      "size": 20876
     },
     "modules/game_mainpanel/mainpanel.otmod": {
       "sha256": "cfe01099470a326ba86d7749af0c4d5929d4a3fb4ae60eaaae51be6e6081032e",
@@ -57254,8 +57254,8 @@
       "size": 19282
     },
     "modules/game_proficiency/proficiency.lua": {
-      "sha256": "cd170bbea71c859f72844350744a7c5952c6d539531642558f08f41da9b97124",
-      "size": 91649
+      "sha256": "853375483eb7fb82ce67df160dc784f2b1112d0861d2b653ea71ecfbfa4759c4",
+      "size": 95035
     },
     "modules/game_proficiency/proficiency.otmod": {
       "sha256": "5adb5f39dde78104e9248f4c02956f2a891bdbc3869f981597318e5d71257430",
@@ -61382,8 +61382,8 @@
       "size": 7891
     },
     "modules/game_taskboard/tasks.lua": {
-      "sha256": "962f43945c94496cc557dda9b57dc62f33878cec8f7efb38f912c5175df40f4d",
-      "size": 12833
+      "sha256": "b4b459b6628e5895e00365cf1d7ba1f5ef67c2b589a6a5c73fd48ccac1aa9697",
+      "size": 13712
     },
     "modules/game_taskboard/tasks.otmod": {
       "sha256": "dac53b9e092a26d392cf345b77057f7cd277797369a463daa4973250da6685eb",
@@ -61522,16 +61522,16 @@
       "size": 21951
     },
     "modules/game_taskboard/controller/tab_bounty.lua": {
-      "sha256": "ee3485c5196219cd70d615f0a20d679a900dfc026db0a8c806b5bae53a69ad7e",
-      "size": 9014
+      "sha256": "aa60128ccceab88d6b3195a62b1d97031b23f610207e74eab2247ca6b5cdb494",
+      "size": 9640
     },
     "modules/game_taskboard/controller/tab_shop.lua": {
       "sha256": "fdbdbb14918a6a6a1800e1f789ca13424ac254aff16daa095c1f490374826af6",
       "size": 6598
     },
     "modules/game_taskboard/controller/tab_weekly.lua": {
-      "sha256": "a9baf31cd91df63c39029de37cd80abe0cd12c6c05978f1bd9d2b6da2bc8db1a",
-      "size": 14216
+      "sha256": "9c550c61e369ff16f81b90a4fccc142bf0a83e45dbf2cbccd68511d4f60902b4",
+      "size": 15113
     },
     "modules/game_taskboard/template/css/modal_preferred.css": {
       "sha256": "d3acc3634856e8e640fbfc1dd3d0046158173cff475d7dfd41ffddfd40ebae13",
@@ -61754,8 +61754,8 @@
       "size": 3121
     },
     "modules/game_wheel/wheel.lua": {
-      "sha256": "f2d1dd6f470171cf22285f237884426b91794c6e999118823e46bdac037ef909",
-      "size": 11206
+      "sha256": "172eb66ff850f76f148cfa23a5311410cd0b58c8bc85fa10894f13b58de36f90",
+      "size": 14164
     },
     "modules/game_wheel/wheel.otmod": {
       "sha256": "86a47197c78d782b1e36fa5d6f922de869c324d3f33370cbc2f3edd237e4ea1f",
