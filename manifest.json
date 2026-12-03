@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2351",
-  "updated_at": "2026-12-02T23:51:33",
-  "changelog": "Quiver: remove log de diagnostico",
+  "version": "15.25.261203.0002",
+  "updated_at": "2026-12-03T00:02:57",
+  "changelog": "Imbuement tracker atualiza ao imbuir; cap do inventario verde com bonus",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -56658,8 +56658,8 @@
       "size": 215
     },
     "modules/game_imbuementtracker/imbuementtracker.lua": {
-      "sha256": "76432e811bca84972a1971c86267d0638e5a1e40bff8b1d88d61ae6202c0901a",
-      "size": 11280
+      "sha256": "d7e4240c6975f8406a418bfeb8ce9a3110b8ccba8b3fd076eadbe66fdb1da154",
+      "size": 11610
     },
     "modules/game_imbuementtracker/imbuementtracker.otmod": {
       "sha256": "474181ed03dba223600bf3374b1b4ceb1e9893416984b116d8ebdd1360251a63",
@@ -56826,8 +56826,8 @@
       "size": 6749
     },
     "modules/game_inventory/inventory.lua": {
-      "sha256": "aadfb331f5f2465b26558bac7bce5704af793492e6589b46cf5f61eed7453495",
-      "size": 19660
+      "sha256": "50c8e174dbf23cc129fee2ac799e7a1f000b47cbf71da2e6dec9e395e80f1dad",
+      "size": 20433
     },
     "modules/game_inventory/inventory.otmod": {
       "sha256": "cc0f3d4e1b65844378245656c76dcaae1352eb934f8ba71cbbcac4af45542f72",
