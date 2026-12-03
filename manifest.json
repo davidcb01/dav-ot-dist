@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261203.0011",
-  "updated_at": "2026-12-03T00:11:31",
-  "changelog": "Imbuement tracker: refresh mais rapido ao trocar item",
+  "version": "15.25.261203.1758",
+  "updated_at": "2026-12-03T17:58:01",
+  "changelog": "Prey com visual novo igual ao global, store com novos itens e Major Charm Points, historico da store, Dav Coins em multiplos de 5, ping e Consumable Timer ajustados",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -14,12 +14,12 @@
       "size": 798
     },
     "init.lua": {
-      "sha256": "7569d9a3dcaaf23366c47b1aff6409572f89ec8aacbdddadd0d73a7f2018e28e",
-      "size": 6462
+      "sha256": "41b0407b38bc72548306acbe86878063386f4736a1aacd8c7b452060f710b803",
+      "size": 6271
     },
     "otclient.exe": {
-      "sha256": "aa78862adba93295c2f718b85412354176d576d9118347db2bc34f6f83216a61",
-      "size": 23373312
+      "sha256": "46a89a4b2a20860d11b36322f16a90fb5b4deb57815daba63acce5d39af7ad42",
+      "size": 23376896
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -2157,6 +2157,18 @@
       "sha256": "d87845639cb17f114a49b68e4260da920ae0ff1808f0260b3261fc57ce23ce72",
       "size": 15590
     },
+    "data/images/game/prey/prey_bar_bg.png": {
+      "sha256": "370f7226c4dc08a272c0977d638e6da620ac97d4cb31e65e9366d3e8e164740e",
+      "size": 1220
+    },
+    "data/images/game/prey/prey_bar_fill.png": {
+      "sha256": "ef2ad7bab84b38e0fb0ad776e42004e43720a716d19632df135527d92cb79b9f",
+      "size": 147
+    },
+    "data/images/game/prey/prey_bar_fill_small.png": {
+      "sha256": "99f9302278bb4f612ac76ea4e3f2b10513a27ec013e9bb68ffa6f50e36bd9ac6",
+      "size": 149
+    },
     "data/images/game/prey/prey_bigdamage.png": {
       "sha256": "59bb864dd10cce1fc400b0b34a6d0d970f0885bbfa5c4b2bd8d761c4e0625151",
       "size": 31286
@@ -2182,16 +2194,20 @@
       "size": 31286
     },
     "data/images/game/prey/prey_bonus_reroll.png": {
-      "sha256": "1055fa2ed28bc21d5b26c2c7eb1d5ef751468ac329a543cd02c45dea72785c25",
-      "size": 30797
+      "sha256": "8cfc2e05e69f3f64bb650f9cb3a317b836192bc1af81d379d0a9d5f6b893b31f",
+      "size": 632
+    },
+    "data/images/game/prey/prey_box.png": {
+      "sha256": "a48ae8d4fd7a53305b7f01569d83daab3cd739e9f4909c9fcf862c8181c6fd0c",
+      "size": 131
     },
     "data/images/game/prey/prey_choose.png": {
-      "sha256": "3ead1a96049b81873c40f83cdea3ec5d3fa431a153ed517ae73916efbd623c6f",
-      "size": 29884
+      "sha256": "770bba10b23bfb2e5dd2817bc61cfd0ed13fb68901f0ccb6913ac5755253d0f4",
+      "size": 1068
     },
     "data/images/game/prey/prey_choose_blocked.png": {
-      "sha256": "cd85b0519fa41047cdfab4d33d79cb4ce2eb7759d752a6328a50858e45d8dd03",
-      "size": 1288
+      "sha256": "9d8dcbb757509e6e41e005e3792ced607383e990e9fcc7a3df4d71d90193d7ab",
+      "size": 1736
     },
     "data/images/game/prey/prey_damage.png": {
       "sha256": "3a7a5348322d91bb3885fde1078e2c8286b4b95e84b1d0d895f9335e6d7f8a61",
@@ -2230,20 +2246,24 @@
       "size": 16477
     },
     "data/images/game/prey/prey_reroll.png": {
-      "sha256": "b5f26a0cee49401a6212738decd6709158ff2d80d8ec4888a95adf834a9bdf63",
-      "size": 38551
+      "sha256": "51368c8d1a2f3a0ab8528ed27757586d6e2042b8e300bea86c8db317cf499dc7",
+      "size": 1302
     },
     "data/images/game/prey/prey_reroll_blocked.png": {
-      "sha256": "7a5ae2b9d98e42ff112a66818576965f32197ae1fd6c904a08f21e6dc79f56c1",
-      "size": 25780
+      "sha256": "4a25e9593f4d44c023165284d178c6005e364daa29eedc9abf8a09fdadaadded",
+      "size": 1195
     },
     "data/images/game/prey/prey_select.png": {
-      "sha256": "c74326f9ab05cee221b51e882397405daba43d344c9912b3f5d1f73d83d35a99",
-      "size": 31450
+      "sha256": "b964d62621a1b2d5eee1e6aa3d0218da95d5c0ee8655060b30236d8ffc358c6d",
+      "size": 1155
     },
     "data/images/game/prey/prey_select_blocked.png": {
-      "sha256": "655997a65ef14334d68cce3c4d0e415b89149241b9f58859b8f1b167259ccb61",
-      "size": 31450
+      "sha256": "55bf574db9e4baac8f258cd4102673726d34e86054cbac9457dc9ff39af44afb",
+      "size": 1062
+    },
+    "data/images/game/prey/prey_slot_frame.png": {
+      "sha256": "5a33d1e038bc4babad346838326ee13acc6af7de165afe4029159c14e3e13d61",
+      "size": 148
     },
     "data/images/game/prey/prey_smallstore.png": {
       "sha256": "dc4c287d83ce72868aab3770eaada09caeecbd8affacc7c7c52b8cc6802e8956",
@@ -2264,6 +2284,10 @@
     "data/images/game/prey/prey_temp_test.png": {
       "sha256": "d4d9839d7068bbd1a5f7b55ae2493059719ce2486da1e3761b65c5eb14427f48",
       "size": 16951
+    },
+    "data/images/game/prey/prey_title_bg.png": {
+      "sha256": "9b93085c8afd87d6a52eb56573febafc8bb6c4cad1ef94c9d8ee47e9e16eb035",
+      "size": 2737
     },
     "data/images/game/prey/prey_wildcard.png": {
       "sha256": "d87845639cb17f114a49b68e4260da920ae0ff1808f0260b3261fc57ce23ce72",
@@ -54662,8 +54686,8 @@
       "size": 822
     },
     "modules/client_topmenu/topmenu.lua": {
-      "sha256": "b163442f4fee8977a0ad441ca4b9a3403462cd7d89d0182624a6ab8b9bed04d9",
-      "size": 16597
+      "sha256": "aa2299713835e00e73749035755ba44637e390a37e43423fc767f1ff303a8844",
+      "size": 16523
     },
     "modules/client_topmenu/topmenu.otmod": {
       "sha256": "49085d863286fb77b907d3f14f34ec7d476af170c9a61fb63fdc65d223c8271e",
@@ -54810,8 +54834,8 @@
       "size": 583
     },
     "modules/corelib/ui/uimessagebox.lua": {
-      "sha256": "6126626b93d9ad7d88340ec7647bae041d90b8df3ad59a3265a8699617f99637",
-      "size": 7437
+      "sha256": "ae7284ff584b59c10a06483e8e0257eb58f987c54e46a3f93315caf2ed9669fa",
+      "size": 7582
     },
     "modules/corelib/ui/uiminiwindow.lua": {
       "sha256": "0762b16e1c1a27c19c0b9b6a6d2ea7c6239f0e5462d33800069de58af2b6b380",
@@ -54838,8 +54862,8 @@
       "size": 3968
     },
     "modules/corelib/ui/uiprogressbar.lua": {
-      "sha256": "a37ad10761e691ab504c6887928c1c32f4c1c131396d6d1dc9f08ab03195fdc3",
-      "size": 2992
+      "sha256": "4185ae0612720dde9892da7a9367c1393817bca3d5e8bddc0fbca1840fb3bd6f",
+      "size": 3658
     },
     "modules/corelib/ui/uiprogressbarsd.lua": {
       "sha256": "915ab218328a3127d8913e60e63d47534de5bd3e4f0cdcca64295a8a4178f2de",
@@ -55026,8 +55050,8 @@
       "size": 15277
     },
     "modules/game_analyser/classes/ConsumableAnalyser.lua": {
-      "sha256": "00c5912aa265a58fa35a6f383b4c67052bffe1c808a10f6c7ac0bd9766cf45e3",
-      "size": 13797
+      "sha256": "e07d38e28179c3ba67da87f3360ed458dc31e8f6345d9e12c8570cb497987061",
+      "size": 13827
     },
     "modules/game_analyser/classes/Controller.lua": {
       "sha256": "01552425c49bef375f4d7a92b047cf926390c2ea8a26f606aafc934b0c72bff9",
@@ -55074,8 +55098,8 @@
       "size": 3648
     },
     "modules/game_analyser/styles/consumable.otui": {
-      "sha256": "6d4e7fa0436fa6df9f3a5ef4f8636f33825fd540a05dd8335ff1210f3a5f179d",
-      "size": 2115
+      "sha256": "d8f124a3914ab50aa2b0e1e5c28d50ee2377d1a95f5f540b41d01c28493483f9",
+      "size": 2352
     },
     "modules/game_analyser/styles/dpshpsTarget.otui": {
       "sha256": "82a03a742b3dc35964ecc2642df6daeae2f33bcdb50b4d01720e1099512ef422",
@@ -56794,8 +56818,8 @@
       "size": 10415
     },
     "modules/game_interface/gameinterface.lua": {
-      "sha256": "f18c83a8c39c43c25170357f4c04f018bec2c522d84e75b7af7b5f3ab067c000",
-      "size": 101163
+      "sha256": "b3eaa695e2155648acdc90357d650d22e8514e6dc77b7636259e9108789ab3ca",
+      "size": 98587
     },
     "modules/game_interface/gameinterface.otui": {
       "sha256": "a8ecc18b1ddd7db5993ccc517cbbf617e0399c760a8e51eb0f43961dc000c6e4",
@@ -56890,8 +56914,8 @@
       "size": 4343
     },
     "modules/game_market/t_market.lua": {
-      "sha256": "86a6e229ff6d43d51bb82183d4d677ab3821e501e730090a4386a800f8758ec9",
-      "size": 99698
+      "sha256": "68aa159ba5dd9a7def4744802789b961d0e14512285eebf1c8d4d67388b8dc01",
+      "size": 99670
     },
     "modules/game_market/t_market.otmod": {
       "sha256": "af7f625e15c259216977d9a0aebe24655ef8bc9a62b5e9d40bf5874f8095f03a",
@@ -57238,32 +57262,32 @@
       "size": 2620
     },
     "modules/game_prey/prey.lua": {
-      "sha256": "ec73acf14f78ce0caa60895cf888542f4fb8d2f1a10df2822c90f8c50376bc60",
-      "size": 66692
+      "sha256": "e8ec375118e409aff9ff8ff66705f5f63294b18f65e6064a92bc9d1a35834cdb",
+      "size": 68022
     },
     "modules/game_prey/prey.otmod": {
       "sha256": "9350ff77728e780065008dc4dbdf5d301efdce7abf982835c945a894b0d9133a",
       "size": 331
     },
     "modules/game_prey/prey.otui": {
-      "sha256": "6985b011683dc1ee2c5826270712274b887987a8883aa8792c21472d15d0b615",
-      "size": 19903
+      "sha256": "de153f4e28eee196dcbf70409480a6d3964c76b27fb6777b3ba73f6e0e95d3c1",
+      "size": 24119
     },
     "modules/game_proficiency/const.lua": {
       "sha256": "5ec7bd8f1dba6f4e1fb07c8133e51a48f04ccf121d119890f656ca51b1d5254e",
       "size": 19282
     },
     "modules/game_proficiency/proficiency.lua": {
-      "sha256": "853375483eb7fb82ce67df160dc784f2b1112d0861d2b653ea71ecfbfa4759c4",
-      "size": 95035
+      "sha256": "3130cdea55c7c3a8fd231d6d42c240818654468e6e195be38cb67f90ebd9fa21",
+      "size": 95239
     },
     "modules/game_proficiency/proficiency.otmod": {
       "sha256": "5adb5f39dde78104e9248f4c02956f2a891bdbc3869f981597318e5d71257430",
       "size": 316
     },
     "modules/game_proficiency/proficiency.otui": {
-      "sha256": "611a70b202ca6c31c9652a7ec46d40f7e7824e24a29faa4ebcd1cba9f7ec8b13",
-      "size": 13902
+      "sha256": "829a9369751cb270f41719c296779455ad163a7f4ad504c05ba075d5b241c7da",
+      "size": 13901
     },
     "modules/game_proficiency/proficiency_data.lua": {
       "sha256": "c672660c9aeb4eb76af2b475f2b649ac4a169168ab541d49f4b35b3ca8524505",
@@ -57510,8 +57534,8 @@
       "size": 5256
     },
     "modules/game_quickloot/quickloot.lua": {
-      "sha256": "26df08cdfd160e886f75e5661a513529be98d5448e4845b969eafbb937bd88c1",
-      "size": 25663
+      "sha256": "fa9f4d3e9e0726a50851368bd5f4649027fe9af11f4a3db5105f673ebe649496",
+      "size": 26874
     },
     "modules/game_quickloot/quickloot.otmod": {
       "sha256": "5eea8610fc9e8e78b404923bbe30168778cd430c0df16d8b1a0aa18ab1926a9a",
@@ -58170,8 +58194,8 @@
       "size": 4605
     },
     "modules/game_store/game_store.lua": {
-      "sha256": "8c54cc191b4886ea181c40182ed95f7231556050d66940578f8a9f744781f3d9",
-      "size": 56128
+      "sha256": "059b6c41bee8b5465b91be9e04d8a5eb94c82484105b3831eda87848c4ca7ecb",
+      "size": 57925
     },
     "modules/game_store/game_store.otmod": {
       "sha256": "588e9544f3dcefaecdbbd963e89bfd8ff7d9684f6066d8c562d2730a23e5f430",
@@ -58214,8 +58238,8 @@
       "size": 207
     },
     "modules/game_store/images/icon-store-home.png": {
-      "sha256": "d688fa517339aa8b799a603fea7eb41aea3de49e80cabae2901ec6dfc6074666",
-      "size": 226
+      "sha256": "ab0299ac16326424a6eedcb542c3c19ff6823eed73f36c9a43bb7ca34f2e1a28",
+      "size": 221
     },
     "modules/game_store/images/icon-tibiacointransferable.png": {
       "sha256": "debf1cde935653d64fd89bf1c5cd1ca142af07ff2ed062c2a522f2561c4ec43d",
@@ -58253,6 +58277,10 @@
       "sha256": "d6e2cbde7df0de36da69f644852530dae7770e69323b5a927af358e2b2005c88",
       "size": 2497
     },
+    "modules/game_store/images/success_check.png": {
+      "sha256": "1a37beaab27770163756e98ffebeac4cedc1150a4e9213d12d6989712f932f03",
+      "size": 6771
+    },
     "modules/game_store/images/textedit.png": {
       "sha256": "aab43531710cfbc1c722cfa504fb2e33ddb24f6e2c1f66ab34bfc567fcf0bad2",
       "size": 230
@@ -58262,108 +58290,116 @@
       "size": 36037
     },
     "modules/game_store/images/13/Category_Beds.png": {
-      "sha256": "fdfb22509caed4fd8f22500e0f13ff4e4aee85c188e04b6eca007fb642a628f9",
-      "size": 221
+      "sha256": "548df5c64de5cdb40dcff95ac145fa70ac5b05ef5d6a732358ff19c4394d52e8",
+      "size": 805
     },
     "modules/game_store/images/13/Category_Blessings.png": {
-      "sha256": "37a5539ce37021e3b6a934bc7a410e336972b1e77fd0f686d4d76c24ea78a1ef",
-      "size": 216
+      "sha256": "7bba62d5fcb372752a9b9cb71ee76fd342be8faaf73dca9ea64df2fa0761ea3d",
+      "size": 953
     },
     "modules/game_store/images/13/Category_Boosts.png": {
-      "sha256": "0c18967a075ff2cf4d8abec81521142a9a77bc88653f1ffab0211688b1183da2",
-      "size": 206
+      "sha256": "6a74b4d480e7b04c443bd4f5c1d34336d1e5ce828749d811119030608f7e2b4d",
+      "size": 260
     },
     "modules/game_store/images/13/Category_Casks.png": {
-      "sha256": "ad59f36e10819f6a5fd908b906035219603e73b9ede3b117e7719580e52d6933",
-      "size": 232
+      "sha256": "4169a07672a9ef99b924e39b108e685f2aa36a6eece50e3477e134bfd273e230",
+      "size": 826
     },
     "modules/game_store/images/13/Category_Consumables.png": {
-      "sha256": "d7c6f81cb24a2c5ed702a5e9e16a1a6d27abc6f557f0e4f5b8c8f37fb0103835",
-      "size": 239
+      "sha256": "be468ad46f9e9bac88d7e3a056a8d3876147e2cc7df4d8a0cff9c115679e3884",
+      "size": 284
     },
     "modules/game_store/images/13/Category_Cosmetics.png": {
-      "sha256": "8ea28da2215e9c2ae08aec12b62b28d923c906bd3127fbb80c92ccacc27d1649",
-      "size": 235
+      "sha256": "5829f5e72f89bc55213e942ab8001682905b4cf2a719ef12f279975e7d7a67f9",
+      "size": 334
     },
     "modules/game_store/images/13/Category_DavOT.png": {
-      "sha256": "5cfc7682088e7c67a49d85caeee6d02cea8dc2449855eda53a1b732ee222e3f5",
-      "size": 250
+      "sha256": "4873835fb4f97641410386afe9e74ff93b1e7a5bd9a834a4c0c2327fb598029e",
+      "size": 290
     },
     "modules/game_store/images/13/Category_DavOT_Backpacks.png": {
-      "sha256": "906ea8361fc3a9cfa2dc8f1c6af65f46708acf86ab1dcd066a56d0046abbc907",
-      "size": 243
+      "sha256": "361288ede469478f09ec4798b65f982c29b6129ad5986df98d46feb2d57bd038",
+      "size": 303
     },
     "modules/game_store/images/13/Category_DavOT_Geral.png": {
-      "sha256": "34311d40cf423786e8678281c840aaf806788156001a575bfe06a422d20ec6a3",
-      "size": 240
+      "sha256": "fbad699c070e20f99dd4cd956acadb412802d9bea1437bdfe5444f3bff79ed09",
+      "size": 306
     },
     "modules/game_store/images/13/Category_DavOT_Tokens.png": {
-      "sha256": "556810eb668ceef72775c65a02a3c0b09039f0d419e6d348fb3892b4ced41a66",
-      "size": 266
+      "sha256": "c5d9f0b0d90db0ad1ea3a9ead4871c5350cb35418f712b7a25025f8f6f80d0a4",
+      "size": 232
     },
     "modules/game_store/images/13/Category_ExclusiveOffers.png": {
-      "sha256": "deb1ed84c85e50ef36b1f33f7e59624bb94687fc5370de099759b377e21601ef",
-      "size": 238
+      "sha256": "4873835fb4f97641410386afe9e74ff93b1e7a5bd9a834a4c0c2327fb598029e",
+      "size": 290
     },
     "modules/game_store/images/13/Category_ExerciseWeapons.png": {
-      "sha256": "74eb1192dfb748d4aed8a1ca094b71d548e5f30b8c10b4069d07dcd3a8497c61",
-      "size": 200
+      "sha256": "4a80beb4b1f828bf2f3e298403af7bcdc37d8c5c648e516ded4fd4902be49dfb",
+      "size": 225
     },
     "modules/game_store/images/13/Category_ExtraServices.png": {
-      "sha256": "9fdb768a339285ae949a2bcea0a46043eff27aecf95a8caf062cd48c303bdff1",
-      "size": 208
+      "sha256": "361288ede469478f09ec4798b65f982c29b6129ad5986df98d46feb2d57bd038",
+      "size": 303
     },
     "modules/game_store/images/13/Category_Extras.png": {
-      "sha256": "a6fd5cae03fff07d3b0af0489dcdccd4f0d18ce8f7510fe5bb5d29d14fb68b8a",
-      "size": 251
+      "sha256": "4873835fb4f97641410386afe9e74ff93b1e7a5bd9a834a4c0c2327fb598029e",
+      "size": 290
+    },
+    "modules/game_store/images/13/Category_Forge.png": {
+      "sha256": "3ef0786f2a77f3f6daae583bcdaeb9884e1efc6a1178e5d2b359b297db9c925b",
+      "size": 666
     },
     "modules/game_store/images/13/Category_HouseDecorations.png": {
-      "sha256": "7ac741c5db1d69800ce7603152d9c4a9e644ed0610fa298f0f9f0ebd17b5d0bf",
-      "size": 223
+      "sha256": "2990203103b29e24b1b5f4743432a7434af8a5202450e5cabc809b55ac58e4a2",
+      "size": 255
     },
     "modules/game_store/images/13/Category_HouseFurniture.png": {
-      "sha256": "3a7ccd60328c88f57329bf31a8073ce30d67855fcd3ae1fe4b19381f92d3b80e",
-      "size": 234
+      "sha256": "45961090c0c8b1cf6955dd39307cf44f53ba079762d1fd9d31b4d908bcf6949e",
+      "size": 314
     },
     "modules/game_store/images/13/Category_HouseTools.png": {
-      "sha256": "d266d7e423707606f0b037107110a109a5256fefc31853a689147512169b7098",
-      "size": 240
+      "sha256": "d4312919d508625dedc9b7543d9563a86c43f34da82921bb40eab2ba41cd689f",
+      "size": 264
     },
     "modules/game_store/images/13/Category_HouseTools_NPCApprenticeships.png": {
-      "sha256": "83f9f4802c158bee53473263f792b2b86d2b3b24af14df088f03ce949497ae31",
-      "size": 263
+      "sha256": "0f1b71bf5e67294c66a3cb12ecf9b051ed52b5bf960f3274b4c4a34d98ee506b",
+      "size": 194
     },
     "modules/game_store/images/13/Category_HouseTools_NPCDresses.png": {
-      "sha256": "9614f6b7d58187be1ef22a2903942e0ef1ef14e6a8191bcf09104b4a186ebbb5",
-      "size": 218
+      "sha256": "7f3a2f7a287946fff1fe766867026d0ee34f21a88234effabd0cd7ad02873e2d",
+      "size": 249
     },
     "modules/game_store/images/13/Category_HouseUpgrades.png": {
-      "sha256": "9985ad7e56b5ffdb73c0f96626c60c81e1b11be7794a66f427928fad78078bf7",
-      "size": 181
+      "sha256": "62fb1e6163eec15646584297cbadc14b3788aa6f621b4beb9cb6789d97bb26d9",
+      "size": 251
+    },
+    "modules/game_store/images/13/Category_Imbuements.png": {
+      "sha256": "d012e79c2a387cf50ef2464c911d7d753d8610dcc4d9afe35a980e7d86a717e5",
+      "size": 922
     },
     "modules/game_store/images/13/Category_Kegs.png": {
-      "sha256": "aeec68fc6929671ddf05f51c2ccede702f473920044ee31ca6d791de0923007d",
-      "size": 248
+      "sha256": "67c043898f4fe9d392c3dff162b103b3b249d81ae272e1def3d9905555bfdb47",
+      "size": 759
     },
     "modules/game_store/images/13/Category_Mounts.png": {
-      "sha256": "a3120099353f715b6024abacc2c8143e90c06c989f1b284d968da919df1705b9",
-      "size": 201
+      "sha256": "3938ff7efa86d354af3674164ecae57a4e90feb416ffa7c102896b9bd0a4399f",
+      "size": 332
     },
     "modules/game_store/images/13/Category_Outfits.png": {
-      "sha256": "556e8d97bee62fac8385b1b812c862273e96af992bb30ae4aa0472d419463e6a",
-      "size": 238
+      "sha256": "cd55676962185058f1b274a16339cc41b7889456f2b4063e01ecce7347127ef8",
+      "size": 260
     },
     "modules/game_store/images/13/Category_Potions.png": {
-      "sha256": "4e293ad7e9015f485a16214cda27c2832942badde14cd4b32f5dccf2733b92ff",
-      "size": 236
+      "sha256": "b12ccdecd764ba90d1f4c7f7d15e2b7f93e885ff2605f23624c18f625fc39c94",
+      "size": 308
     },
     "modules/game_store/images/13/Category_PremiumTime.png": {
-      "sha256": "76f826700e4b58ab679ef8b34744d656bb466b7a69745231f2ac99d6f56647f2",
-      "size": 278
+      "sha256": "6edabe882547fe4ad4e30b2e7f42b495ff15e040c2c89ef1fbc80b47067414d7",
+      "size": 295
     },
     "modules/game_store/images/13/Category_Runes.png": {
-      "sha256": "ab222b7a71d9ea75401d1c660fce49680a1f0c35be613c344b4ca039e570a6e3",
-      "size": 221
+      "sha256": "f227451600f81c17a471ced29c60aa9b9b599e35fb463926cc553bf74dfefc38",
+      "size": 327
     },
     "modules/game_store/images/13/Category_Tickets.png": {
       "sha256": "e40e2833fc7f23201616eb143c534663bcff40579aa976ac6056b3e3ccda323c",
@@ -58374,8 +58410,8 @@
       "size": 240
     },
     "modules/game_store/images/13/Category_UsefulThings.png": {
-      "sha256": "ff3e7ef70c96efcbb2b0a75ea5628770ad0e716cba5e45c13cbb17c28893ae47",
-      "size": 209
+      "sha256": "c5d9f0b0d90db0ad1ea3a9ead4871c5350cb35418f712b7a25025f8f6f80d0a4",
+      "size": 232
     },
     "modules/game_store/images/13/default.png": {
       "sha256": "d606af00060d4f4db820f11cd9fe3c428163a455793c9f65e2ef4a51e878a973",
@@ -58410,8 +58446,8 @@
       "size": 15781
     },
     "modules/game_store/images/64/All_PvE_Blessings.png": {
-      "sha256": "59ada9313c71d539542f50dbebd09f5008cd19af2152753733a5fe8bf1739801",
-      "size": 3592
+      "sha256": "dd1425f19fb7869591d7d71e10fac0e648e24cf1c0ab8e76231e127d09d929c5",
+      "size": 4427
     },
     "modules/game_store/images/64/Anglerfish_Lamp.png": {
       "sha256": "65229f5369178336cc9b277455813b4e2c31173bed1bd97f6b6c5134c4eaa60f",
@@ -58546,8 +58582,8 @@
       "size": 3421
     },
     "modules/game_store/images/64/Blood_of_the_Mountain.png": {
-      "sha256": "b20f410eac2eaeeb76ae32d8e918eacf0f1471ca3fe154546ba0f4851cfa8abf",
-      "size": 3854
+      "sha256": "41766568f384d5af601215636e5310762bd6a40449ea23d6c8c14733dc3cfa4c",
+      "size": 4303
     },
     "modules/game_store/images/64/Bloodcurl.png": {
       "sha256": "8d947ee577debec4ceba56f97ebce111b440184328fdc6955664f8e4e672923b",
@@ -58633,9 +58669,13 @@
       "sha256": "f613ac3266b1b71ab00298c39e4c5feb1092870ec615f45d33e06451e794f80d",
       "size": 1172
     },
+    "modules/game_store/images/64/Charm_Expansion.png": {
+      "sha256": "a49d6910d968fe5b2cc31bd0c49425af2bbbbb916bc347dbb9ab1b7d3433949f",
+      "size": 1195
+    },
     "modules/game_store/images/64/Charm_Expansion_Offer.png": {
-      "sha256": "f4053e5d48a2c45b822a4760f4bf46ca858b861d3d70585d618397dff5359b3f",
-      "size": 4074
+      "sha256": "ccd565662674ce06292c0cbee813df3440a231fd9aaa0c82dfb02f9a4847fcc6",
+      "size": 2286
     },
     "modules/game_store/images/64/Chest_of_Abundance.png": {
       "sha256": "57f7e0be89fef294cd74bc292f411b6ddae6a7bed488171857eb961e8d5de68f",
@@ -58750,8 +58790,8 @@
       "size": 2321
     },
     "modules/game_store/images/64/Death_Redemption.png": {
-      "sha256": "d018f13e95bace39663f1f94afcaff9eccee11b7da6e8d3cb2fef34486a07a3d",
-      "size": 3772
+      "sha256": "386f9426697d4c7b154bb536221e74eb7bb0220d5db92db5c19dae0ca2bc851a",
+      "size": 4810
     },
     "modules/game_store/images/64/Demon_Baller.png": {
       "sha256": "c43de59b661c137680612b9a9359a4d31f34ec87c0bd5082692a82f275340373",
@@ -58878,8 +58918,8 @@
       "size": 1886
     },
     "modules/game_store/images/64/Embrace_of_Tibia.png": {
-      "sha256": "2da602cf4c367f8146ec169d98c8bb62a32c3b9f7f1b554aa3be789a2949c82d",
-      "size": 3751
+      "sha256": "d19283babedf35c6b5ae9c5ed09b74ac9e3754cbd960457bf1dde7ac874f7952",
+      "size": 3279
     },
     "modules/game_store/images/64/Emerald_Raven.png": {
       "sha256": "a7fe0e255346970cd600cca1e26b6cdaf316d605b9de96ca32c5de52ae7f99aa",
@@ -59054,8 +59094,8 @@
       "size": 1077
     },
     "modules/game_store/images/64/Fire_of_the_Suns.png": {
-      "sha256": "4167680d5ff1ca869f326de22e7f3fd5f2d25c087389c792c5cb51c65b500396",
-      "size": 3723
+      "sha256": "8bb1837dca735bf70927d93238eb2e4eb785b92b2e8e9e966cabbef303400eaf",
+      "size": 3326
     },
     "modules/game_store/images/64/Fireball_Rune.png": {
       "sha256": "0a1c9f63900c74cf993bbbbb07ec773208aaafafcfd5898223c21e756d406546",
@@ -59178,8 +59218,8 @@
       "size": 1452
     },
     "modules/game_store/images/64/Gold_Pouch.png": {
-      "sha256": "0e5ca001f63fafccedf6526513deced5b0a536699af84af8db9bfc76e3656db4",
-      "size": 3964
+      "sha256": "f0c58e5672ecaa8ce51f50ae78c49f377570c5dbcd0d675b041170e3409ab3cc",
+      "size": 8907
     },
     "modules/game_store/images/64/Gold_Sphinx.png": {
       "sha256": "1ac605fdf9e19c36d7606ec8b946b043bb5aa1511a2c138a7ee2503952ef0337",
@@ -59354,8 +59394,8 @@
       "size": 1094
     },
     "modules/game_store/images/64/Heart_of_the_Mountain.png": {
-      "sha256": "6f790b29fa5993323c05928fbe187fee799929d3f82412bd3237ff9cb3ee7f23",
-      "size": 3895
+      "sha256": "407f839701a629c68ceb9632fbdae48c5329d9e6b8f87aa3b87a929da268af22",
+      "size": 4277
     },
     "modules/game_store/images/64/Highland_Yak.png": {
       "sha256": "36efc485ff2b808828898c0d53b5172a64f4866a63f86d7d5c5fb4522b7af640",
@@ -59478,8 +59518,8 @@
       "size": 1425
     },
     "modules/game_store/images/64/Instant_Reward_Access.png": {
-      "sha256": "8722d5f58dcf3a0ab6c19254fb9a319dd8b8db08de395a0d9af79c21895940f8",
-      "size": 4050
+      "sha256": "226d4d0760546062c102cc8d0a9230077a5cdba59912a81281114ed541297ba1",
+      "size": 1631
     },
     "modules/game_store/images/64/Intense_Healing_Rune.png": {
       "sha256": "c736ed74139eca272bad517116a01d7d7887104fc403415b29d97a8dc0125fee",
@@ -59777,6 +59817,10 @@
       "sha256": "534d28d1b1f30d3918500a01b17729f5e9d98451c49e7ecf95e40b62c4d5421c",
       "size": 1987
     },
+    "modules/game_store/images/64/Major_Charm_Points.png": {
+      "sha256": "29dea76051ac6ef21546e8b53f33047d6e534f1fec62bdbb3fd00e5287b63586",
+      "size": 7015
+    },
     "modules/game_store/images/64/Mana_Cask.png": {
       "sha256": "369a958e54bb590782dcfb494aa6b6beca6c6185e6b397635070aee8aba0efe8",
       "size": 795
@@ -59862,8 +59906,8 @@
       "size": 1498
     },
     "modules/game_store/images/64/Name_Change.png": {
-      "sha256": "0623e1ac8d16a54d302dde9facbb460ffcd99a91dc19686c0d9e40fcb122bb52",
-      "size": 3725
+      "sha256": "6eb7c10e346b999bcd65e48d5cce8c844a09822a8ea9b3f5648f8400bf44e017",
+      "size": 1171
     },
     "modules/game_store/images/64/Nethersteed.png": {
       "sha256": "460955516a7b8669992cf756386f4df71de635f4fe356e036ada47ad88ebfd8b",
@@ -60458,12 +60502,12 @@
       "size": 1383
     },
     "modules/game_store/images/64/Permanent_Hunting_Task_Slot.png": {
-      "sha256": "2f60fd06b21ecdae2f83bcfc986f9adc231cb3f178c7e0075a0255f8ac2eaf3b",
-      "size": 3946
+      "sha256": "117966bf72052a125be5d48b6c731d6c3280e27cf3f6f15e2187a7a29d847bf3",
+      "size": 1308
     },
     "modules/game_store/images/64/Permanent_Prey_Slot.png": {
-      "sha256": "dea824d892ab729e96968da498d6ad88efbbb6cc4a5a0cd54d04ce4bd8f749b6",
-      "size": 3954
+      "sha256": "cbadb66376d680d714daa7703a64a83fd4b96b9348091c5c16a06ceacea75a81",
+      "size": 1002
     },
     "modules/game_store/images/64/Pile_of_Alchemistic_Books.png": {
       "sha256": "1e3a6862ad2a30fd6158a35bbb50afcb770eb61a7b16f9f738edbada2f16a38a",
@@ -60537,25 +60581,29 @@
       "sha256": "8dfc62abfed02906fada8cfe358da917c3414e5d511f5874410f3b53a0d4dbd7",
       "size": 1353
     },
+    "modules/game_store/images/64/Premium_Time_15.png": {
+      "sha256": "95deed55144e01bf6d8396a695010f5dfad4d4380b9d66fcc745c3d4c09ecb70",
+      "size": 1182
+    },
     "modules/game_store/images/64/Premium_Time_180.png": {
-      "sha256": "7de910f8615c4bc730aad49bcc4ff5d35d271f4962104a231b8b264b115c6b58",
-      "size": 4227
+      "sha256": "227becc992bcc03a30ae618a17541f87794201c21b24a072c34f1775456a4a45",
+      "size": 1055
     },
     "modules/game_store/images/64/Premium_Time_30.png": {
-      "sha256": "3ff28f35ac2ad485c29b19310b939ad4e8f9c367471c7ab5f9a48d7d5a762370",
-      "size": 3965
+      "sha256": "9b559d584227533935773d3ac287ea568496f01a01ca3ffdcfe660e03fa364a6",
+      "size": 765
     },
     "modules/game_store/images/64/Premium_Time_360.png": {
-      "sha256": "244c0b1b6fa6f218e2a3008f6a55c20830ace79c15ce9e9aa484d80f50c0117c",
-      "size": 4282
+      "sha256": "74b5f99f2f7eb56570801b17a1a26b32d5eb10e6cd88b04871cb1f1966217b57",
+      "size": 1267
     },
     "modules/game_store/images/64/Premium_Time_90.png": {
-      "sha256": "051b05c3ab3ec7fb725082196713339fe70ad04cbaf79ddd68cc1f9e5e17a83e",
-      "size": 3978
+      "sha256": "67d0d3e8f256bb21d0472eaed4e18f07fd4ca6434e6a7fb89ce7774cdb919171",
+      "size": 938
     },
     "modules/game_store/images/64/Prey_Bonus_Reroll.png": {
-      "sha256": "0577f9fed07f3f557c60d62148be7dbee90d16fe5208751c11e61377db897499",
-      "size": 3513
+      "sha256": "b716719dc28bee7eb2d01cfa72fceb808082e0cd4f52f0b8afe74d31c1837811",
+      "size": 861
     },
     "modules/game_store/images/64/Prismatic_Unicorn.png": {
       "sha256": "86bbdf2f91188918338cf8d16463cb3a5984e0ea2063ccb3e6f389d3e93771fa",
@@ -60806,8 +60854,8 @@
       "size": 1482
     },
     "modules/game_store/images/64/Sex_Change.png": {
-      "sha256": "df8474508a8b9674b2fb816d53d1d82d40135c9ffd4d7449f047ce99f593e7ec",
-      "size": 3567
+      "sha256": "e9a74d410ed2883acabc1ca975939dca31a7c48ee40028e4d280862f752f015a",
+      "size": 789
     },
     "modules/game_store/images/64/Shadow_Claw.png": {
       "sha256": "e237d3e4e1de509e50dfa9866c23f3ff66f5ef6123ad3bf04e0695948ecd6a8c",
@@ -60894,16 +60942,16 @@
       "size": 1144
     },
     "modules/game_store/images/64/Spark_of_the_Phoenix.png": {
-      "sha256": "9a0d6baca830833294dcaaf647d977a4267d21c4c70891b17ed9498488c0da57",
-      "size": 3857
+      "sha256": "db6c4ff867ab15e281fa85d13990459545184b769ab484ab7490b95fc59c2458",
+      "size": 3292
     },
     "modules/game_store/images/64/Spider_in_a_Terrarium.png": {
       "sha256": "09a3ddcf9fbd046f2245f9573f0e1febfc00aeb4627497d87623d24c28bd8b13",
       "size": 1770
     },
     "modules/game_store/images/64/Spiritual_Shielding.png": {
-      "sha256": "9100aec09360dedcc0662f2bf978d46d4d0593d75761a826ffc9d99d6e060a78",
-      "size": 3911
+      "sha256": "2980ef2b84820fde3055ca1996befbaaf86bd9abadaed7895782f86a73121bdb",
+      "size": 3263
     },
     "modules/game_store/images/64/Square_Side_Table.png": {
       "sha256": "c75f46cf09572c4d314974d5caad7e863e98e5b8e058bb2cc9b263765187dd89",
@@ -61010,8 +61058,8 @@
       "size": 2049
     },
     "modules/game_store/images/64/Temple_Teleport.png": {
-      "sha256": "f7ea817d719ae7cf21310138111487285a91144776c272760b51b1793829d8d8",
-      "size": 3687
+      "sha256": "51ceec7e046e22c63f648c480b284931eb34044069cc63d748da5ccc1cc63eb7",
+      "size": 1510
     },
     "modules/game_store/images/64/Tentacle_Lamp.png": {
       "sha256": "cf7cece46d5dd9815208d99820cee6b96d12c457172756bfc3b957716bdc2529",
@@ -61070,8 +61118,8 @@
       "size": 3920
     },
     "modules/game_store/images/64/Twist_of_Fate.png": {
-      "sha256": "ecd205e09e8dcd938b11ca28936f2087a0416d4b630401bf5a38653218fef95e",
-      "size": 3877
+      "sha256": "a88704034769dc63a51e724d3b838f2238d5d98b78a2c1edcbf43399ff7c674d",
+      "size": 2994
     },
     "modules/game_store/images/64/Ultimate_Healing_Rune.png": {
       "sha256": "a8b7832eba983c111e8924a46e69436b4870d010552cbadb87685ac3296266e1",
@@ -61250,8 +61298,8 @@
       "size": 2687
     },
     "modules/game_store/images/64/Wisdom_of_Solitude.png": {
-      "sha256": "883d29062808cd367e7462284e11e1fecf3006d51a6c754cc7ce8417148104b0",
-      "size": 3745
+      "sha256": "8945f606b859428c11a80cd3de9cd9a38ee6956986f9790db08c5ae099f46f46",
+      "size": 3291
     },
     "modules/game_store/images/64/Wolpertinger.png": {
       "sha256": "219a0bcd03674c5c98b57b86c094b7d673a6beecd61cf33ce5205f0d4ce7173a",
@@ -61286,8 +61334,8 @@
       "size": 3858
     },
     "modules/game_store/images/64/XP_Boost.png": {
-      "sha256": "b06a5c5e58f280b0f50c4383443e51440f08a3dbc4cb4f6850cb127d5d73217e",
-      "size": 4006
+      "sha256": "72ab6f6cec6af3a90fcd3afc443267a147fd89cfdf9a5979f76a4fcf3572431d",
+      "size": 1511
     },
     "modules/game_store/images/64/Yellow_Roses.png": {
       "sha256": "30e7f8bc6db6f9944adb3ac51d21b6b806840cc652f278f4fa242900fc0f03e2",
@@ -61373,13 +61421,17 @@
       "sha256": "b769817129dc09885b8204d09ec7aa544e5fd48b9def333cc0f1d015d5d96eb6",
       "size": 1620
     },
+    "modules/game_store/style/purchasesuccess.otui": {
+      "sha256": "5dd520bf169d6602217d1471d72a22f6ae9c715cd96b21e0c64b38829fb228ad",
+      "size": 998
+    },
     "modules/game_store/style/transferpoints.otui": {
-      "sha256": "2336eeb654b6f35c7e709fbef5fddb784ea870d0c2e1de4d007a3d2416032be9",
-      "size": 3074
+      "sha256": "e81ece3bbdb0a294af706ff211df0ece9a7d1ae53127927218627137867fb89e",
+      "size": 3073
     },
     "modules/game_store/style/ui.otui": {
-      "sha256": "60edb313cdc8b9b568e6d02bd92b92dfba8f2b404cfbe0595bea4d01ef3c00a8",
-      "size": 7891
+      "sha256": "549c7f84a74480a0d4151359cffc696a841da72d6ea3ed1996083657d8991897",
+      "size": 7711
     },
     "modules/game_taskboard/tasks.lua": {
       "sha256": "b4b459b6628e5895e00365cf1d7ba1f5ef67c2b589a6a5c73fd48ccac1aa9697",
@@ -61786,8 +61838,8 @@
       "size": 49220
     },
     "modules/game_wheel/classes/wheelclass.lua": {
-      "sha256": "d2d659207ab052e995098b0485aa5a91e5ed1515e91b91d693955ce33a9ee97c",
-      "size": 118561
+      "sha256": "3d52dc4907a0fc144143033ed94576dbb9287fe6a0d813a7f69b6940274f2970",
+      "size": 118912
     },
     "modules/game_wheel/classes/wheelnode.lua": {
       "sha256": "d91b45cc25048bd47265cfbff870985086dd35a82858e604aa83f0c33b47b075",
