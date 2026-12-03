@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2315",
-  "updated_at": "2026-12-02T23:15:51",
-  "changelog": "Quick Loot: marcador de container branco e menor, marca so o container escolhido",
+  "version": "15.25.261202.2321",
+  "updated_at": "2026-12-02T23:21:53",
+  "changelog": "Quick Loot: marcador da loot pouch nao some mais ao atualizar o container",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -57510,8 +57510,8 @@
       "size": 5256
     },
     "modules/game_quickloot/quickloot.lua": {
-      "sha256": "c6cac84158708ab62e4d809d6b224b04fac92aecfdb30a8ec707feb47b3a6f12",
-      "size": 23764
+      "sha256": "7c896b64dc93658ce867bda3c3809b56131041b6f7f8aba9e9cc357e3ff2335d",
+      "size": 23934
     },
     "modules/game_quickloot/quickloot.otmod": {
       "sha256": "5eea8610fc9e8e78b404923bbe30168778cd430c0df16d8b1a0aa18ab1926a9a",
