@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261202.2215",
-  "updated_at": "2026-12-02T22:15:51",
-  "changelog": "Brilho dourado de novidade nos botoes: Wheel (pontos livres), Cyclopedia (novo stage de bestiario abre na criatura), Proficiency (novo nivel) e Tasks (task concluida)",
+  "version": "15.25.261202.2231",
+  "updated_at": "2026-12-02T22:31:36",
+  "changelog": "Helper: Anti-Trap melhorado (contar paredes opcional, pausa ao andar manual, fuga simples, evitar campos de dano)",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -54074,12 +54074,12 @@
       "size": 5665
     },
     "mods/game_helper/i18n.lua": {
-      "sha256": "1c580f0e07f2b12a6c6f6f354cf86c00916956ad2e561edf8a19c22eaab105aa",
-      "size": 29381
+      "sha256": "f7c85a6522c9dac88b7bf6b9baac9be5f3197ade6e1e05aa4e45e1385611102f",
+      "size": 29974
     },
     "mods/game_helper/modals.otui": {
-      "sha256": "9631a346340f2169227458ce338d70778aee7d9a8f1092d60dab571c417efbdc",
-      "size": 52911
+      "sha256": "e1172a07ba48a05a25d8fa52c53ec7534006854c4a13f5ed0414033889f732ff",
+      "size": 53596
     },
     "mods/game_helper/settings.otui": {
       "sha256": "7694206159ab112152b4762e8a3f9d4c2ab95f9c0d3a8e8fa88348241dd9cce0",
@@ -54314,12 +54314,12 @@
       "size": 233
     },
     "mods/game_helper/modules/cavebot.lua": {
-      "sha256": "6aba1925804545d177def2a616e2ab4264d6382d1b05d6aebb96a781ef19facd",
-      "size": 129349
+      "sha256": "7c18f35df5ae0cafd25e85f14be2313f2a02347aab40601022297068bbe3114f",
+      "size": 131957
     },
     "mods/game_helper/modules/config.lua": {
-      "sha256": "8f5857ce5d7fe382a154e991fca451bc6d2a63b5b78adb403fb29bcd5517b539",
-      "size": 44930
+      "sha256": "9d075e8ca6e1e29f06794d493f91931f5db417b7a4bce1703cbd367b0b83dacc",
+      "size": 45077
     },
     "mods/game_helper/modules/follow.lua": {
       "sha256": "0017acd37b73c8f59e44a7c7a5abf592fdfcf1b795f97d0ecadd571cd88042bc",
