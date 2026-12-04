@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261203.2312",
-  "updated_at": "2026-12-03T23:12:28",
-  "changelog": "NPCs: ESC da bye, janela nao reabre ao sair do alcance, Enter no NPC sempre Chat On; Sell All nao para mais no meio; ajustes visuais no trade",
+  "version": "15.25.261204.0014",
+  "updated_at": "2026-12-04T00:14:44",
+  "changelog": "Novo fundo do jogo; NPC trade: Sell All azul, rodape alinhado, troca de categoria fluida, Quick Sell nova, compra em shopping bags no clique direito",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -694,8 +694,8 @@
       "size": 130
     },
     "data/images/davot/background_davot.png": {
-      "sha256": "ac889ebd1100193f71e559eaf6f99315b04e62fb5f968afa84a82f9bb13ba6e4",
-      "size": 2831903
+      "sha256": "61ad5d5a6015c2f4a9b7263004ad513df644ba081d0ca45800485cd94535aab1",
+      "size": 3375242
     },
     "data/images/davot/btn_primary.png": {
       "sha256": "44bcc1f88431267ef71c1e25db1e4b7d5da643e64e055530c44dbb4ffca54698",
@@ -57110,16 +57110,16 @@
       "size": 4950
     },
     "modules/game_npctrade/game_npctrader.lua": {
-      "sha256": "634e49518bd27a9e66b2dab5d9b00c1f05996979924f9441de1b1f2463cdbcc4",
-      "size": 10647
+      "sha256": "73c81aedd8af63fa4213e8d15b02ae0740040a95e4ddbeafea4171269c86b0e2",
+      "size": 11380
     },
     "modules/game_npctrade/game_npctrader.otmod": {
       "sha256": "f04cca9a61ea73d5766341a56f4e18bc3e6be5f230d44993b4669d939e1aa5cd",
       "size": 433
     },
     "modules/game_npctrade/quick_sell.otui": {
-      "sha256": "9e1602589f94f496483bcb3b3b9c852dce50f9b353168425de47213cd0113376",
-      "size": 3896
+      "sha256": "f6d57afe81ad4d3541c333cae2ec31dac1d05d60b930ac3f34f54180390d001e",
+      "size": 7137
     },
     "modules/game_npctrade/assets/images/backdrop-npcdialog-podestal.png": {
       "sha256": "9da3c618ac12565b7bc21b013a0170363cbe8050ddda9ac963296f67b193ca6f",
@@ -57138,32 +57138,32 @@
       "size": 6088
     },
     "modules/game_npctrade/constants/trader_const.lua": {
-      "sha256": "c5503dc1538e1bf0d59ebc25daa1cd9e826bcb8194f7a4dcd084be1084259f39",
-      "size": 4862
+      "sha256": "40f821a6cb96fda38a3a572ed83e9e3921fb8b6df3215cd4af3690cacb199572",
+      "size": 5137
     },
     "modules/game_npctrade/controllers/npc_dialog.lua": {
-      "sha256": "6dba8920ff9bc39f7adb07d7e2a42184d2b126fa8dbfd4215f48d82c7b2f1df6",
-      "size": 11849
+      "sha256": "8ee00165841853fd997078f26a1a415c0da9eb6dc7537b03fd8cd02a993d4b84",
+      "size": 12304
     },
     "modules/game_npctrade/controllers/npc_legacy_ui.lua": {
       "sha256": "565e42e9c4f2b0e48f04f3e55a4b5f99c77c073974d5faefe6bcdd06bdad1327",
       "size": 16182
     },
     "modules/game_npctrade/controllers/npc_options.lua": {
-      "sha256": "cf370a5a82afe4d49f17bc77839ed4e1342e38e6e5a012dfa3dbfc6cae567714",
-      "size": 2589
+      "sha256": "404010000441667f63def2ec482930d3ef4d0e7c75a6fb29e558cc845a53a4ee",
+      "size": 2339
     },
     "modules/game_npctrade/controllers/npc_quicksell.lua": {
-      "sha256": "54e23add5aa1cd4430c67e7b4777706ebd13d38140cbc8e21219a74766ebbd1b",
-      "size": 9404
+      "sha256": "73503fa18e615a12295cba42c775f6d6687be5109d1b3ed77d324bdd495de2cb",
+      "size": 11558
     },
     "modules/game_npctrade/controllers/npc_trader.lua": {
-      "sha256": "f6a846ad584f351786a0100556abc4451a21567651087feeb7d341e55d233bd8",
-      "size": 28206
+      "sha256": "e5a3480ea4e37c64995354e27f4060d36aa6accf70c0e0e4905d73fe6ac8b89b",
+      "size": 29321
     },
     "modules/game_npctrade/templates/game_npctrader.html": {
-      "sha256": "3e3187c5e679d6b8999885dca2a5351b5a6873ab47e57769b56ba98be4e4a8b6",
-      "size": 13196
+      "sha256": "1a5bc1af5d107d2fc7143848c2b48cc2668f49a51f0fa04b87c5f5cc3a1e8147",
+      "size": 12445
     },
     "modules/game_npctrade/templates/npctrade_legacy.otui": {
       "sha256": "b50ed67dfb0d3ae0284bdc08bf31d20d456648b576197bd5eb12a2fa66614fb8",
