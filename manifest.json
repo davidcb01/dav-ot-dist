@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261204.2145",
-  "updated_at": "2026-12-04T21:45:39",
-  "changelog": "Menos travadas: GC do Lua incremental, sprites de item ficam 5 min em memoria e pre-carga das imagens de UI",
+  "version": "15.25.261204.2222",
+  "updated_at": "2026-12-04T22:22:37",
+  "changelog": "Menos travadas ao abrir janelas e ao pegar loot, correcao de quedas na hunt (rajada de pacotes) e cliente mais liso",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -18,8 +18,8 @@
       "size": 6271
     },
     "otclient.exe": {
-      "sha256": "fcb69346689c0b9aeaa180daba7b7579ebdfccd10fe49deb2c1871d619663f16",
-      "size": 23378944
+      "sha256": "a657bad2122d662ca0ba5a7bc918e6d0663a052aa94dc95eab6e48da2bf51dcb",
+      "size": 23388672
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -54086,8 +54086,8 @@
       "size": 23267
     },
     "mods/game_helper/helper.lua": {
-      "sha256": "fa0491ba86d68130ccdde606c10dd8c5d7b195b27882f469b3f5ceb997d1e153",
-      "size": 28725
+      "sha256": "5919884d12d3720e7e121df6ae0ec878a6e882643878ebb4e7439d624f1b0652",
+      "size": 30005
     },
     "mods/game_helper/helper.otmod": {
       "sha256": "08a59a6b903c3c93db7c657be06edaafcc52af7519f6f289879b5a4371ff11a8",
@@ -54366,8 +54366,8 @@
       "size": 43242
     },
     "mods/game_helper/modules/target.lua": {
-      "sha256": "6a30b3dd08a5aeb0a1246953390d380b0f1a68b437333f2f22bd8fbc8f78f5a9",
-      "size": 24563
+      "sha256": "bd27072c4b9a1dd6264cede9cbb08795001f9075ed60da5ad1ba08b76d2d53c9",
+      "size": 25187
     },
     "mods/game_helper/modules/tools.lua": {
       "sha256": "96ede62909fbc04738c6a9c94e80ecc9abc1615cad8d17bc0844c1d27e71335c",
@@ -55066,8 +55066,8 @@
       "size": 20196
     },
     "modules/game_analyser/classes/HuntingAnalyser.lua": {
-      "sha256": "2135584bf99dd0d38e55d95313d278c7080fb09c7637bd9ef26673b012041aeb",
-      "size": 39997
+      "sha256": "c2e101a52fc284415a3647ae65530ac08045cf4c2c0825f2144797478d681853",
+      "size": 40633
     },
     "modules/game_analyser/classes/ImpactAnalyser.lua": {
       "sha256": "fd741987cfc7f44f4321066b999faa7c82b4a02eec06e7219a6c0666925311ba",
@@ -55078,8 +55078,8 @@
       "size": 26324
     },
     "modules/game_analyser/classes/LootAnalyser.lua": {
-      "sha256": "970659ece00db05960581ebfb8abfedef1092dc6fcb3827bcd361a2024d700ca",
-      "size": 18048
+      "sha256": "1e6f7c65eb1640ffa327097d6bcb2373b53fab4e85fd2c0b8df3a9b23f51eb07",
+      "size": 18599
     },
     "modules/game_analyser/classes/MiscAnalyser.lua": {
       "sha256": "14c73f04e45983e0dfbb26c5d77679ed68fcd567d8e939fd4ede6f3f3d520995",
@@ -55386,8 +55386,8 @@
       "size": 4842
     },
     "modules/game_containers/containers.lua": {
-      "sha256": "f61096c848c81c27622196f9abdce454a570b1da7f538ca93903e4d1f78ffc58",
-      "size": 68956
+      "sha256": "d8edcf17d2e10b4b6b2ed1e1a0f41884fd91ad8242d5ffbe59f7314ac61e3e5a",
+      "size": 69557
     },
     "modules/game_containers/containers.otmod": {
       "sha256": "24f4e0df67e2e4d1f468355256ac6bab7ba6da35df45c93f8376e7d7f7b93e9a",
@@ -61890,8 +61890,8 @@
       "size": 4194
     },
     "modules/gamelib/gamelib.otmod": {
-      "sha256": "a0f2ddf846f82036d73460f94e48a9d047985a4e21ec3c5a291549182fe03c69",
-      "size": 511
+      "sha256": "c8e44ade8320cc8e024b93943d9342baf0889dd1aad8de03c84494dc662beb54",
+      "size": 533
     },
     "modules/gamelib/items.lua": {
       "sha256": "6eb754665f08ac886d875709602c1323d85b426dc0ae99e93b88fec83110e6b5",
@@ -61900,6 +61900,10 @@
     "modules/gamelib/market.lua": {
       "sha256": "074477e22e9de1e7e9ec921587cfda591bd457b99819de5e2176f9738f19ad6c",
       "size": 4274
+    },
+    "modules/gamelib/netguard.lua": {
+      "sha256": "177c0e67fa72a969bd8797b0683cf0f5e5e089b77f1b199264e228f05d7cf6c2",
+      "size": 3275
     },
     "modules/gamelib/player.lua": {
       "sha256": "d983ace3c23828abe7a0aa8ae835909ef1604f3c5ad2b768cbb5206968692c12",
