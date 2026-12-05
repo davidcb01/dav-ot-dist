@@ -60,8 +60,8 @@
     .bottonChat { display: inline; margin-left: 308px; margin-bottom: 10px; font: cipsoftFont; }
     
     /* Buttons Panel */
-    .panelBotons {height: 35px;  margin-bottom: 39px; --focusable: false; width: 100%; margin-left: 15px;}
-    .npc-button { width: 19px; height: 19px; --icon-source: /game_npctrade/assets/images/icons-npcdialog; margin-right: 2px; }
+    .panelBotons { height: 36px; margin-bottom: 38px; --focusable: false; width: 365px; margin-left: 15px; }
+    .npc-button { width: 34px; height: 34px; --icon-source: /game_npctrade/assets/images/icons-npcdialog; margin-right: 3px; }
 
     /* ==============================================================================================
        TRADE INTERFACE (RIGHT PANEL)
@@ -95,20 +95,8 @@
     .tradeSearchInput {  margin-left: -5px; --placeholder: "Type to search"; --placeholder-color: #6E706F; width: 100%;display: block; float: left;}
     .tradeSearchClear { --image-source: /game_cyclopedia/images/button_clear_search; float: right; margin-right: 5px; }
 
-    /* Trade Footer & Controls (fixed grid: everything absolutely placed, nothing reflows) */
-    .tradeFooter { height: 78px; width: 100%; position: relative; margin-top: 2px; }
-    #amountScrollBar { position: absolute; left: 0px; top: 2px; width: 145px; height: 12px; }
-    .footLabel { position: absolute; left: 2px; width: 50px; height: 15px; text-align: left; }
-    .footValue { position: absolute; left: 52px; width: 93px; height: 15px; text-align: right; }
-    .footAmount { position: absolute; left: 52px; top: 19px; width: 93px; height: 16px; text-align: right; padding-right: 3px; }
-    .footRow1 { top: 21px; }
-    .footRow2 { top: 40px; }
-    .footRow3 { top: 58px; }
-    .tradePreviewBox { position: absolute; right: 3px; top: 2px; background: #1a1a1a; }
-    .tradeBuyButton { position: absolute; right: 0px; top: 52px; width: 46px; height: 20px; }
-    .tradeSellAllBar { height: 24px; margin-top: 2px; width: 100%; }
-    .tradeSellAllButton { width: 100%; height: 24px; color: #ffffff; --image-source: /images/ui/button-blue-qt; --image-clip: 0 0 98 40; --image-border: 3; }
-    .tradeSellAllButton:active { --image-clip: 0 40 98 40; }
+    /* Trade footer: OTUI panel (trade_footer.otui) created inside this host by Lua */
+    .tradeFooterHost { width: 187px; height: 104px; margin-top: 2px; margin-left: 4px; display: block; }
 </style>
 
 
@@ -137,12 +125,8 @@
         <uicreature id="creatureOutfit" class="creature-display" placement="top-left"></uicreature>
 
 
-        <div id="panelBotons" placement="bottom-left" class="panelBotons">
-            <button *for="local buttonData in self.buttons" class="npc-button" *tooltip="buttonData.text"
-                *icon-clip="self:getIconClip(buttonData.id)" onclick="self:onConsoleTextClicked(buttonData.text)">
-
-            </button>
-        </div>
+        <!-- NPC keyword buttons: OTUI panel built by controllerNpcTrader:refreshDialogButtons -->
+        <div id="buttonsHost" placement="bottom-left" class="panelBotons"></div>
         <input id="chatInput" class="inputConsole" placement="bottom-left" onclick="self:focusChatInput()" />
         <button id="chatModeButton" class="bottonChat" placement="bottom-left" onclick="self:toggleChatMode()">{{self.chatMode}}</button>
     </div>
@@ -180,30 +164,11 @@
         <!-- Search -->
 
         <div class="tradeSearchRow borderGrey bgDark">
-            <input class="tradeSearchInput fontText colorLightGrey" onchange="self:filterTradeList(event.value)"/>
+            <input class="tradeSearchInput fontText colorLightGrey" onchange="self:onSearchChange(event.value)"/>
             <uibutton class="tradeSearchClear" onclick="self:clearSearch()"></uibutton>
         </div>
-        <!-- Footer -->
-        <div class="tradeFooter">
-            <HorizontalScrollBar id="amountScrollBar" minimum="1" maximum="100" step="1"
-                onchange="self:onAmountScrollBarChange(event.value)" disabled />
-
-            <label class="footLabel footRow1 fontText colorGrey" text="Amount:"></label>
-            <input id="amountInput" class="footAmount fontText colorWhite bgDark borderGrey" *text="self.amount" onchange="self:onAmountInputChange(event)" />
-
-            <label class="footLabel footRow2 fontText colorGrey" text="Price:"></label>
-            <label class="footValue footRow2 fontText colorWhite" *text="comma_value(self.totalPrice)"></label>
-
-            <label class="footLabel footRow3 fontText colorGrey" text="Gold:"></label>
-            <label id="playerMoneyDisplay" class="footValue footRow3 fontText colorWhite" text="0"></label>
-
-            <UIItem class="tradePreviewBox item borderGrey iconBox sunkenBorder" *item="self.selectedItem and self.selectedItem.ptr or nil" />
-            <button id="toggleButton" class="tradeBuyButton fontTitle" text="Buy" onclick="self:executeTrade()"></button>
-        </div>
-
-        <div class="tradeSellAllBar" *visible="self.isTradeOpen and self.hasSellItems">
-            <button id="sellAllButton" class="tradeSellAllButton fontTitle" text="Sell All" onclick="self:openQuickSellWindow()"></button>
-        </div>
+        <!-- Footer (OTUI, see trade_footer.otui / controllerNpcTrader:ensureTradeFooter) -->
+        <div id="footerHost" class="tradeFooterHost"></div>
 
     </div>
 
