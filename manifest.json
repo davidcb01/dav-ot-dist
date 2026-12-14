@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261204.2222",
-  "updated_at": "2026-12-04T22:22:37",
-  "changelog": "Menos travadas ao abrir janelas e ao pegar loot, correcao de quedas na hunt (rajada de pacotes) e cliente mais liso",
+  "version": "15.25.261214.1155",
+  "updated_at": "2026-12-14T11:55:18",
+  "changelog": "Servidor em maquina nova: launcher 1.3.6, novo endereco e cliente recompilado",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -14,12 +14,12 @@
       "size": 800
     },
     "init.lua": {
-      "sha256": "41b0407b38bc72548306acbe86878063386f4736a1aacd8c7b452060f710b803",
-      "size": 6271
+      "sha256": "79ec267b10accd2bcf3eb033240454d2f40a6a538c27e312c90386bbe54e1a6a",
+      "size": 6263
     },
     "otclient.exe": {
-      "sha256": "a657bad2122d662ca0ba5a7bc918e6d0663a052aa94dc95eab6e48da2bf51dcb",
-      "size": 23388672
+      "sha256": "dcac3a9eca22bd76df19bc69884e0b6b21b9d5710ecd01813f41ac123d1e9eb9",
+      "size": 34449408
     },
     "data/minimap_default.otmm": {
       "sha256": "e143e042182644ecefc21c142029d150b327a36e27cbde0658a25277cdd362b3",
@@ -54662,8 +54662,8 @@
       "size": 2569
     },
     "modules/client_styles/styles.lua": {
-      "sha256": "2dedd17d68cb1a865fbf29ba184b7ec7ae9bcf61c2d63712446eba3e110c4d6d",
-      "size": 3214
+      "sha256": "b5cb85ab2af66c6e7087dab2a23b6d639d1855fa707c7a76aa0d1e2f5255d472",
+      "size": 3310
     },
     "modules/client_styles/styles.otmod": {
       "sha256": "6091ce6c8b4e55d2a71577702d4826f7584e243440d18a1a69bbc2b68fc0688b",
@@ -54958,8 +54958,8 @@
       "size": 7760
     },
     "modules/game_actionbar/game_actionbar.lua": {
-      "sha256": "fb603e6886ce44824d7fd88702d439d3813abe9236ec3ec3ab5b8270063605a8",
-      "size": 25882
+      "sha256": "f882aac4f955843a3e14878d11f86f4f6d7f0fdbe896e75953bbfce92e0de88e",
+      "size": 26878
     },
     "modules/game_actionbar/game_actionbar.otmod": {
       "sha256": "1c29fcc236c7d437599824c24ba94263c89d561d487fff55ebf9bf456d5ffaec",
@@ -55002,8 +55002,8 @@
       "size": 12731
     },
     "modules/game_actionbar/logics/ActionButtonLogic.lua": {
-      "sha256": "d7dbaf414fd4afdd3079d71916fe48b0b1f7f3e049f3d18a6a9f637cfd848541",
-      "size": 55643
+      "sha256": "117a1e57d857777c61f2356593eacf111fab0e5aa8d109b2b76b4724a1853ee4",
+      "size": 55766
     },
     "modules/game_actionbar/logics/ActionHotkeys.lua": {
       "sha256": "1924551181c086c1bed63268eaa58b936d766367974198eb3b0f54a67440f414",
@@ -55038,8 +55038,8 @@
       "size": 1599
     },
     "modules/game_analyser/analyser.lua": {
-      "sha256": "f071097e5cd2f5434b291ac79658093319ebd7658c929b5fd7f7b7ddf00f9b45",
-      "size": 27953
+      "sha256": "8106b5c12cd432676eee7ef86ae6e216fb47b27e6a3c0528a2abdf31e51ca0be",
+      "size": 28754
     },
     "modules/game_analyser/analyser.otmod": {
       "sha256": "a186155241af5594f4db10a61852042934538ff8e99e44baf6d2c4f58c77e56c",
@@ -55066,16 +55066,16 @@
       "size": 20196
     },
     "modules/game_analyser/classes/HuntingAnalyser.lua": {
-      "sha256": "c2e101a52fc284415a3647ae65530ac08045cf4c2c0825f2144797478d681853",
-      "size": 40633
+      "sha256": "99d7ce21954e529679250676867bd2c42026e66959fbdd0a6d14187673d40033",
+      "size": 40598
     },
     "modules/game_analyser/classes/ImpactAnalyser.lua": {
-      "sha256": "fd741987cfc7f44f4321066b999faa7c82b4a02eec06e7219a6c0666925311ba",
-      "size": 32520
+      "sha256": "6b2ffed15ef79d30b8d28245ccfbcf1e0879a4b6a50c3a6b83cc95c59d5baebb",
+      "size": 32453
     },
     "modules/game_analyser/classes/InputAnalyser.lua": {
-      "sha256": "f2b4b5ca6b3dd297e0281878649d0af0b24b21de8509fdb75b232bb2ecb2f77c",
-      "size": 26324
+      "sha256": "8db004a31db1a424fb1a1f49567d7118027f5e0b3b20be11eb590589ececab2c",
+      "size": 26303
     },
     "modules/game_analyser/classes/LootAnalyser.lua": {
       "sha256": "1e6f7c65eb1640ffa327097d6bcb2373b53fab4e85fd2c0b8df3a9b23f51eb07",
@@ -55094,8 +55094,8 @@
       "size": 20441
     },
     "modules/game_analyser/classes/XPAanalyser.lua": {
-      "sha256": "c4f396dacc817c81df89987ffe2954b95c1b9303421e8571365a6cda2694c5d6",
-      "size": 19966
+      "sha256": "e0bed1f1abbf6a976097f8e4a372d7dba6e323ce112959ec149f97f0947e911d",
+      "size": 19946
     },
     "modules/game_analyser/styles/boss.otui": {
       "sha256": "ac2499a851cdb5a27f66e62a93685e36e871f77d570bc417c04450ee0e3dc672",
@@ -55178,8 +55178,8 @@
       "size": 850
     },
     "modules/game_battle/battle.lua": {
-      "sha256": "0e19173fc1b22da6b6c59842cb6a7ec298c576d547416e1e3c71ec91dda01dea",
-      "size": 90720
+      "sha256": "41732483a2778977ba8bedb184359467b89a28505dc6b32ba72f397bf0d9f640",
+      "size": 90963
     },
     "modules/game_battle/battle.otmod": {
       "sha256": "6e093b601563a1fb8a2b3e141f7aebffc0d0736ef7cde580b7baa40498194bf8",
@@ -56962,8 +56962,8 @@
       "size": 319
     },
     "modules/game_notifications/game_notifications.lua": {
-      "sha256": "4e0e5a7793b584ff684d9631c976535fe987458881064efc531f61aefbbeba10",
-      "size": 508
+      "sha256": "10e1999d207c812f94e4355824bc6393c2d937b3849ca6031aedb771e598422a",
+      "size": 776
     },
     "modules/game_notifications/game_notifications.otmod": {
       "sha256": "47c0c917c1fb6f56f8dfc8f469680a72cd926d0ba5b8dbe88cf662c61e03c103",
@@ -57094,8 +57094,8 @@
       "size": 4429
     },
     "modules/game_notifications/controllers/infobanner.lua": {
-      "sha256": "34cefbe76114ef6f642430db225789f907873fbf884f2f32cf5190d0d4fa5131",
-      "size": 21811
+      "sha256": "36c66cc286a5ab6610c478b37ae5f1db4c7f9777280d2b4cbacf9777e6cf871f",
+      "size": 21888
     },
     "modules/game_notifications/controllers/screenshot.lua": {
       "sha256": "0652d02c8bc5511accfd135ccc807b8d2c2600da04f16a290a2f180638b5f627",
@@ -58202,8 +58202,8 @@
       "size": 4605
     },
     "modules/game_store/game_store.lua": {
-      "sha256": "a15063aa8036b4a00558de73d7c399ed2bee8d03287d4b974247e3fe64510f7a",
-      "size": 59563
+      "sha256": "15b259e68cdbb28d18b0f1c6e66c351b652f9c7852cb89aa2947d87cd1e62326",
+      "size": 59562
     },
     "modules/game_store/game_store.otmod": {
       "sha256": "588e9544f3dcefaecdbbd963e89bfd8ff7d9684f6066d8c562d2730a23e5f430",
@@ -61990,7 +61990,7 @@
       "size": 964
     }
   },
-  "launcher_version": "1.3.5",
-  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.5/DavOTLauncher.exe",
-  "launcher_sha256": "6dc85f9ceefd22cea8c238be37db5653771c153399e6c79f8394fcf4612a67c2"
+  "launcher_version": "1.3.6",
+  "launcher_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/launcher-v1.3.6/DavOTLauncher.exe",
+  "launcher_sha256": "45e29815ca0b3fcf544b21b8168ae1d827349c22f3cef2d13968a31da6fe4297"
 }
