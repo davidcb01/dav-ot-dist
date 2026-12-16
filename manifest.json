@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261215.2048",
-  "updated_at": "2026-12-15T20:48:43",
-  "changelog": "Exportar/importar hunts, auto-inserir magias, tecla por perfil, Boss Cooldowns, novo bot\u00e3o do helper, corre\u00e7\u00f5es",
+  "version": "15.25.261215.2213",
+  "updated_at": "2026-12-15T22:13:25",
+  "changelog": "Proficiencia: armas de knight mostram o maximo certo de XP",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -59582,8 +59582,8 @@
       "size": 17736
     },
     "modules/game_proficiency/proficiency_data.lua": {
-      "sha256": "c672660c9aeb4eb76af2b475f2b649ac4a169168ab541d49f4b35b3ca8524505",
-      "size": 31158
+      "sha256": "d8c53bd0a87f1fc51d4ab0c6edf48bf7b8bdbca6c596d13fafdd1115e0954922",
+      "size": 31737
     },
     "modules/game_proficiency/images/augment-icons.png": {
       "sha256": "df757785cdfe6d65afd2373e2faca6fc0a67f03cb3719400f632d9a1e70969ee",
