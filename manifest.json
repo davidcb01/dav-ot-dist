@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261216.2153",
-  "updated_at": "2026-12-16T21:53:41",
-  "changelog": "15.25: magias novas e posturas (borda dourada na action bar), pocoes novas, ajustes no helper, Reset no som, log do cliente sempre ligado",
+  "version": "15.25.261217.0010",
+  "updated_at": "2026-12-17T00:10:59",
+  "changelog": "Wheel of Destiny nova (15.25), magias antigas reformuladas, novos achievements e itens",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -59130,8 +59130,8 @@
       "size": 6749
     },
     "modules/game_inventory/inventory.lua": {
-      "sha256": "50c8e174dbf23cc129fee2ac799e7a1f000b47cbf71da2e6dec9e395e80f1dad",
-      "size": 20433
+      "sha256": "943cec39083c9de4f7395aa28ba63611af6dd736a44bbc149cc996e12d611630",
+      "size": 21230
     },
     "modules/game_inventory/inventory.otmod": {
       "sha256": "cc0f3d4e1b65844378245656c76dcaae1352eb934f8ba71cbbcac4af45542f72",
@@ -64158,8 +64158,8 @@
       "size": 5595
     },
     "modules/game_wheel/classes/bonus.lua": {
-      "sha256": "64661ad63866555a9813250eaaae50cc21318587c31765ee275a75fa3628ed85",
-      "size": 86818
+      "sha256": "9c7d67405fcf8353cf73e35743ebfb02b2c1ed31c097210032ff053ea1655896",
+      "size": 86933
     },
     "modules/game_wheel/classes/buttons.lua": {
       "sha256": "c151ef78e9744cafa98d677d763a9f62979230e1fe49bfd2699088ab5c38ffbd",
@@ -64258,8 +64258,8 @@
       "size": 8456
     },
     "modules/gamelib/spells.lua": {
-      "sha256": "3701d0e5eaed35c0bb82390b45c6b64e5800f6d1d3e85d7685036e3c7bf15e2b",
-      "size": 83513
+      "sha256": "8f18da088783e9cc528ed9b8e64768ed7489c0dd6fa8169175615ce0d281036d",
+      "size": 83510
     },
     "modules/gamelib/textmessages.lua": {
       "sha256": "2b2c4fe4ef12a4bd65b968306b8e1fbd2b024a317b6b6d0be791460b8a33163e",
