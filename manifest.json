@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261217.1111",
-  "updated_at": "2026-12-17T11:11:35",
-  "changelog": "Wheel: Druid com magias na posi\u00e7\u00e3o do global (Forked/Heal Friend/Strong Ice Wave), textos e \u00edcones das fatias; invent\u00e1rio com tooltips e layout novo",
+  "version": "15.25.261217.1206",
+  "updated_at": "2026-12-17T12:06:05",
+  "changelog": "Wheel: descricoes corrigidas, icones novos e valores do balanceamento de julho",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -3038,8 +3038,8 @@
       "size": 28034
     },
     "data/images/game/wheel/icons-skillwheel-mediumperks.png": {
-      "sha256": "4b9a63b3af47386da8ce9a6617d05182c290cda3f96288fe8d31f95e7f57be6d",
-      "size": 81934
+      "sha256": "6e046f4b7f0194f37b0da4d8046df14f2e16290ac9795dd42519636c3d912c50",
+      "size": 84165
     },
     "data/images/game/wheel/icons-skillwheel-smallperks.png": {
       "sha256": "de1e730ce14ab464e611818a77e9b85807f90e3830fe8624184fe46f57643a62",
@@ -64158,8 +64158,8 @@
       "size": 5595
     },
     "modules/game_wheel/classes/bonus.lua": {
-      "sha256": "72a53ee28ffefaa7d815d1983df6b80dfa1b49338d892fb61c3d3a5a47ad67d8",
-      "size": 88555
+      "sha256": "ccafd412e6e1b04dfc34c7c40bd47a2f8f449563b06cd43ba4b91a3690b3c97a",
+      "size": 90051
     },
     "modules/game_wheel/classes/buttons.lua": {
       "sha256": "c151ef78e9744cafa98d677d763a9f62979230e1fe49bfd2699088ab5c38ffbd",
@@ -64174,12 +64174,12 @@
       "size": 1360
     },
     "modules/game_wheel/classes/icons.lua": {
-      "sha256": "c2f71c966e0b4a72b067f5ea263aaae851de378a26ce1ba1e2e91c477457d4a8",
+      "sha256": "e7265a827780d30fbe0130a967df11021aaea86b650ae044b1be11223b63d542",
       "size": 49245
     },
     "modules/game_wheel/classes/wheelclass.lua": {
-      "sha256": "c31b3086fa170c73c8944b036ec7c3c432c53964c36afe826be77b8ae69d272e",
-      "size": 118942
+      "sha256": "409c6b6170512352adcf75fd7b7aa7f351eea4efa4b7e25f476e83f5035200ae",
+      "size": 119756
     },
     "modules/game_wheel/classes/wheelnode.lua": {
       "sha256": "d91b45cc25048bd47265cfbff870985086dd35a82858e604aa83f0c33b47b075",
@@ -64258,8 +64258,8 @@
       "size": 8456
     },
     "modules/gamelib/spells.lua": {
-      "sha256": "8f18da088783e9cc528ed9b8e64768ed7489c0dd6fa8169175615ce0d281036d",
-      "size": 83510
+      "sha256": "bb4daa5b55c669e6ce33aa8e4ae43bb98f350abd626b92401760bf06c866c086",
+      "size": 83511
     },
     "modules/gamelib/textmessages.lua": {
       "sha256": "2b2c4fe4ef12a4bd65b968306b8e1fbd2b024a317b6b6d0be791460b8a33163e",
