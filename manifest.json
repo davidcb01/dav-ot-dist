@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261217.0010",
-  "updated_at": "2026-12-17T00:10:59",
-  "changelog": "Wheel of Destiny nova (15.25), magias antigas reformuladas, novos achievements e itens",
+  "version": "15.25.261217.0020",
+  "updated_at": "2026-12-17T00:20:21",
+  "changelog": "Ajustes 15.25: numeros oficiais da wheel e curas de knight",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -64158,8 +64158,8 @@
       "size": 5595
     },
     "modules/game_wheel/classes/bonus.lua": {
-      "sha256": "9c7d67405fcf8353cf73e35743ebfb02b2c1ed31c097210032ff053ea1655896",
-      "size": 86933
+      "sha256": "5f09c4f26445b06bf01df20a01782c4b51589782e3de53437bf91c0adf34839a",
+      "size": 86932
     },
     "modules/game_wheel/classes/buttons.lua": {
       "sha256": "c151ef78e9744cafa98d677d763a9f62979230e1fe49bfd2699088ab5c38ffbd",
