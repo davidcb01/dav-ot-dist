@@ -1,8 +1,8 @@
 {
   "server": "DavOT",
-  "version": "15.25.261219.1945",
-  "updated_at": "2026-12-19T19:45:12",
-  "changelog": "Reformula\u00e7\u00e3o no launcher e adicionadas algumas fun\u00e7\u00f5es.",
+  "version": "15.25.261220.1741",
+  "updated_at": "2026-12-20T17:41:52",
+  "changelog": "Reformula\u00e7\u00e3o da hunt undead seal primeira parte.",
   "base_release_url": "https://github.com/davidcb01/dav-ot-dist/releases/download/base-1525/base_pack.zip",
   "files": {
     "cacert.pem": {
@@ -2506,12 +2506,12 @@
       "size": 1930
     },
     "data/images/game/spells/spell-icons-20x20.png": {
-      "sha256": "0f2bf7813bbbe254e5abcd16ca41ae894aa0b1d8bbf9e7758b7e461dea8ee9da",
-      "size": 234839
+      "sha256": "9b3fdb89e01fb4c246fb57b408d399525b240f013edc7bff69816b027cb2e4b3",
+      "size": 236097
     },
     "data/images/game/spells/spell-icons-32x32.png": {
-      "sha256": "259ba50315f33359a18e5b75e57128a0cbef13ad406eb43f580d43734aff4a7f",
-      "size": 475549
+      "sha256": "aa3c2b01f9640b8f60a5cef1e62a633e955925e7e1879f711d4218beda1a9a6f",
+      "size": 476892
     },
     "data/images/game/spells/spellgroup-icons-20x20.png": {
       "sha256": "cd8e6eb69692b7c60bbee9ef1ddf2a7fc488c5859f4b3b84ccf2b5896a6d5443",
@@ -64262,7 +64262,7 @@
       "size": 8456
     },
     "modules/gamelib/spells.lua": {
-      "sha256": "bb4daa5b55c669e6ce33aa8e4ae43bb98f350abd626b92401760bf06c866c086",
+      "sha256": "51199c860bd8163e7f58d5fb47d1634fb75ab2bba85515b5bfcde482d346a983",
       "size": 83511
     },
     "modules/gamelib/textmessages.lua": {
