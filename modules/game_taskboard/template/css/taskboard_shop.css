@@ -164,3 +164,11 @@
     right: -2px;
     bottom: 0;
 }
+
+.shopSmallIconWidget {
+    width: 32px;
+    height: 32px;
+    position: absolute;
+    left: 16px;
+    top: 16px;
+}

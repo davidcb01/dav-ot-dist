@@ -45,6 +45,7 @@
 }
 
 .weeklyPreview {
+    position: relative;
     width: 66px;
     height: 66px;
     display: inline-block;

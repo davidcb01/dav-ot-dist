@@ -102,6 +102,8 @@
 }
 
 .taskBackdrop {
+    position: relative;
+    --image-source: /game_taskboard/assets/images/backdrop-bounty-tasks;
     width: 279px;
     height: 38px;
     display: block;
@@ -166,6 +168,7 @@
 }
 
 .taskRewardTitle {
+    text-align: left;
     display: block;
     margin-left: 10px;
     margin-bottom: 2px;
@@ -174,6 +177,7 @@
 }
 
 .taskRewardRow {
+    text-align: left;
     display: block;
     height: 15px;
     margin: 2px 10px 0 14px;
@@ -323,4 +327,61 @@
     font: verdana-11px-antialised;
     color: #555555;
     margin-top: 2px;
+}
+
+/* Elite Bounty */
+.eliteIcon {
+    display: inline-block;
+    vertical-align: middle;
+    width: 28px;
+    height: 30px;
+    margin-left: 6px;
+    margin-top: -5px;
+}
+
+.eliteCheck {
+    display: inline-block;
+    vertical-align: middle;
+    width: 56px;
+    height: 12px;
+    margin-left: 6px;
+    margin-right: 6px;
+    color: #c0c0c0;
+}
+
+.taskShield {
+    position: absolute;
+    left: 24px;
+    top: 1px;
+    width: 33px;
+    height: 43px;
+}
+
+.taskShieldBonus {
+    --image-source: /game_taskboard/assets/images/icon-bounty-task-bonus-chance;
+}
+
+.taskBestiary {
+    position: absolute;
+    left: 3px;
+    top: 2px;
+    width: 20px;
+    height: 16px;
+    --image-source: /game_taskboard/assets/images/icon-bestiary-finished;
+}
+
+.taskEliteIcon {
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+    margin-left: 2px;
+    vertical-align: middle;
+}
+
+.taskDustIcon {
+    width: 9px;
+    height: 6px;
+    display: inline-block;
+    margin-left: 2px;
+    vertical-align: middle;
 }
